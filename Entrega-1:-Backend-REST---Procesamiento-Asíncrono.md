@@ -1,6 +1,6 @@
 # Entrega 1: Backend REST + Procesamiento Asíncrono
 
-## Backend REST + Procesamiento Asíncrono - Descripción de la Aplicación Web 
+## Backend REST + Procesamiento Asíncrono - Descripción de la Aplicación Web
 
 La **International FPV Drone Racing League (IDRL)** es una organización líder dedicada a promover y avanzar en el emocionante deporte de las carreras de drones en Primera Persona (FPV) a nivel global. La tecnología FPV permite a los pilotos obtener visuales en tiempo real desde una cámara instalada en el dron, ofreciendo una experiencia de carrera inmersiva y emocionante como ninguna otra. Con un compromiso de fomentar el talento y la innovación dentro de la comunidad FPV, IDRL se enorgullece en anunciar el lanzamiento de una iniciativa innovadora: **FPV Enthusiast Tour - IDRL**.
 
@@ -8,7 +8,7 @@ El **FPV Enthusiast Tour - IDRL** es una serie de eventos que abarca ocho paíse
 
 A fin de facilitar el proceso de clasificación al FPV Enthusiast Tour - IDRL, la IDRL requiere el desarrollo de una plataforma web de vanguardia. Tal plataforma servirá como un portal centralizado donde los pilotos aficionados pueden cargar sus mejores videos de carreras de drones FPV, al mismo tiempo que le facilitará al público general votar por sus presentaciones favoritas. Los autores de los vídeos con el mayor número de votos asegurarán un lugar entre los 24 mejores pilotos que competirán para representar a su país en la etapa posterior.
 
-## Objetivos del proyecto general 
+## Objetivos del Proyecto General
 
 - Crear una plataforma web fácil de usar para que los pilotos aficionados de drones exhiban sus videos de carreras FPV.
 - Implementar un sistema de votación robusto para que los espectadores emitan sus votos por los videos que más los impresione.
@@ -16,10 +16,10 @@ A fin de facilitar el proceso de clasificación al FPV Enthusiast Tour - IDRL, l
 - Fomentar la participación y el compromiso dentro de la comunidad FPV en América Latina.
 - Posicionar a IDRL como un líder en la escena internacional de carreras de drones FPV.
 
-## Objetivos de la entrega 1 
-* Desarrollar una aplicación web que involucre el uso de servidores web y procesos en batch.
-* Diseñar escenarios de prueba que permitan medir la capacidad máxima que pueden soportar algunos componentes del sistema.
+## Objetivos de la Entrega 1
 
+- Desarrollar una aplicación web que involucre el uso de servidores web y procesos en batch.
+- Diseñar escenarios de prueba que permitan medir la capacidad máxima que pueden soportar algunos componentes del sistema.
 
 ## Funciones Clave
 
@@ -33,20 +33,21 @@ _Nota: Dado que se debe evitar que el usuario se quede esperando a que sus video
 
 ## Implementación del Backend REST
 
-Se implementa backend REST de la aplicación web para habilitar a los usuarios interesados en explorar la plataforma. Las actividades definidas incluyen el desarrollo de servicios REST para la creación de cuentas de usuario, inicio de sesión, listado de tareas de edición, subida y edición de vídeos, obtención de información de tareas específicas y borrado de videos.
+Se implementa el backend REST de la aplicación web para habilitar a los usuarios interesados en explorar la plataforma. Las actividades definidas incluyen el desarrollo de servicios REST para la creación de cuentas de usuario, inicio de sesión, listado de tareas de edición, subida y edición de vídeos, obtención de información de tareas específicas y borrado de videos.
 
-### Actividades: 
-* Desarrollar y exponer un servicio REST (POST) para crear una cuenta de usuario en la aplicación.
-* Desarrollar y exponer un servicio REST (POST) para iniciar sesión en la aplicación web.
-* Desarrollar y exponer un servicio REST (GET) para listar todas las tareas de edición que pertenecen a un usuario.
-* Desarrollar y exponer un servicio REST (POST) para subir y editar un vídeo. * * * Desarrollar y exponer un servicio REST (GET) para obtener la información de una tarea de edición específica. 
-* Desarrollar y exponer un servicio REST (DELETE)
-* Despliegue de la aplicación (Docker o Máquina Virtual)
-* Documento de arquitectura de la aplicación
-* Colecciones, documentación y escenarios de pruebas en Postman.
+### Actividades
 
+- Desarrollar y exponer un servicio REST (POST) para crear una cuenta de usuario en la aplicación.
+- Desarrollar y exponer un servicio REST (POST) para iniciar sesión en la aplicación web.
+- Desarrollar y exponer un servicio REST (GET) para listar todas las tareas de edición que pertenecen a un usuario.
+- Desarrollar y exponer un servicio REST (POST) para subir y editar un vídeo.
+- Desarrollar y exponer un servicio REST (GET) para obtener la información de una tarea de edición específica.
+- Desarrollar y exponer un servicio REST (DELETE) para borrar el video original y el video editado de un usuario, si y solo si el estado del proceso indica que se halla disponible.
+- Despliegue de la aplicación (Docker o Máquina Virtual).
+- Documento de arquitectura de la aplicación: **E1-Arquitectura de la Aplicación**.
+- Colecciones, documentación y escenarios de pruebas en Postman: **E1-Plan de Análisis de Capacidad**.
 
-## Especificación del API REST 
+## Especificación del API REST
 
 Se crearon los siguientes endpoints para el API REST:
 
@@ -55,7 +56,7 @@ Se crearon los siguientes endpoints para el API REST:
 - **/api/tasks:** GET, para listar todas las tareas de edición de un usuario autorizado.
 - **/api/tasks:** POST, para crear una nueva tarea de edición de video.
 - **/api/tasks/<int:id_task>:** GET, para obtener la información de una tarea específica y descargar el video procesado.
-- **/api/tasks/<int:id_task>:** DELETE, para borrar el video original y el video editado de un usuario, si y sólo si el estado del proceso indica que se halla disponible.
+- **/api/tasks/<int:id_task>:** DELETE, para borrar el video original y el video editado de un usuario, si y solo si el estado del proceso indica que se halla disponible.
 
 Cada endpoint requiere parámetros específicos y, en algunos casos, un token de autorización para garantizar la seguridad y la autenticidad de las solicitudes. Los detalles de implementación y los parámetros requeridos se definen en la documentación técnica asociada a la API REST.
 
@@ -72,7 +73,5 @@ Para validar los servicios, se diseña un conjunto de escenarios de prueba autom
 
 ## Análisis de Capacidad
 
-Se realiza un análisis de capacidad para conocer la especificación del análisis que debe realizar a la aplicación. El único ítem de calificación es el siguiente:
-
-- Plan de análisis de capacidad. E1-Plan de análisis de capacidad. 
-
+Se realiza un análisis de capacidad para conocer la especificación del análisis que debe realizar a la aplicación consulte: 
+- **Plan de análisis de capacidad:** **E1-Plan de Análisis de Capacidad**.
