@@ -71,7 +71,8 @@ Estas funcionalidades se ofrecen desde una única aplicación web y se ejecutan 
 
 Para validar los servicios, se diseña un conjunto de escenarios de prueba automatizados con Postman. Postman proporciona diversas utilidades, incluida la documentación de los endpoints de un API REST. Se crea un workspace para el equipo de trabajo del proyecto, donde colaboran para crear una colección de endpoints, delimitando los parámetros mínimos para emplear adecuadamente el API. Se documenta cada una de las rutas, generando su respectivo escenario de ejemplo, y se publica el resultado. La URL de la documentación se anexa al informe de arquitectura de la aplicación.
 
-## Análisis de Capacidad
+## [Análisis de Capacidad](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-An%C3%A1lisis-de-Capacidad)
 
 Se realiza un análisis de capacidad para conocer la especificación del análisis que debe realizar a la aplicación consulte: 
-- **Plan de análisis de capacidad:** **E1-Plan de Análisis de Capacidad**.
+- [**Documento E1: Plan de análisis de capacidad:**]()
+- [**Pagina de Wiki E1-Plan de Análisis de Capacidad**]()
