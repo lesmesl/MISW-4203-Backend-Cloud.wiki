@@ -36,7 +36,7 @@
   * Configuración del entorno de desarrollo y despliegue en un servidor tradicional.
   * Documentación en Postman de la API REST
     * [Código](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
-    * [Pagina WIKI Entrega 1: Documentación en Postman](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+    * [Pagina WIKI Entrega 1: Documentación en Postman](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Documentaci%C3%B3n-en-Postman-de-la-API-REST)
 * Arquitectura de la Aplicación 
   * [Documento E1 - Arquitectura de la Aplicación]()
   * [Pagina Wiki E1- Arquitectura de la Aplicación]()
