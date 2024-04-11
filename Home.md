@@ -15,7 +15,7 @@
 ## Enlaces al Repositorio del Proyecto
 * [README](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/README.md)
 * [WIKI](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki) 
-* [Diseño de Arquitectura]()
+* [Diseño de Arquitectura](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:--International-FPV-Drone-Racing-League-(IDRL))
 * [Código General](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main) 
 * [Sustentaciones en Video]()
 * [Documentación]()
@@ -26,26 +26,21 @@
 ## Semanas 1 – 2: Entrega 1 - Aplicaciones Web Escalables en un Entorno Tradicional
 
 ### Entregables:
-
 * Aplicación web con funcionalidades básicas implementadas.
-* Backend REST desarrollado para la aplicación.
-* Procesos asíncronos para la edición de videos implementados.
-
-### Requerimientos:
-- Desarrollo de una aplicación web con funcionalidades de registro de usuarios, presentación de videos, ajuste de videos, votación pública y tabla de posiciones.
-- Implementación del backend REST para habilitar la exploración de la plataforma por parte de los usuarios.
-- Ejecución de procesos asíncronos para la edición de videos.
-
-- Desarrollo de la interfaz de usuario básica para la carga y visualización de videos.
-- Implementación inicial del sistema de votación.
-- Configuración del entorno de desarrollo y despliegue en un servidor tradicional.
-
-### Documentación:
-- E1 - Arquitectura de la Aplicación 
-- E1 - Plan de Análisis de Capacidad 
-- Documentación del diseño de la interfaz de usuario y el sistema de votación.
-- Instrucciones de configuración del entorno de desarrollo y despliegue.
-
-### Evaluación:
-- Funcionalidad de la interfaz de usuario y el sistema de votación.
-- Documentación de la configuración del entorno y el despliegue.
+  * Backend REST desarrollado para la aplicación.
+    * [Código](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+    * [Pagina WIKI Entrega 1: Backend REST + Procesamiento Asíncrono ](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+  * Procesos asíncronos para la edición de videos implementados.
+    * [Código](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+    * [Pagina WIKI Entrega 1: Backend REST + Procesamiento Asíncrono ](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+  * Configuración del entorno de desarrollo y despliegue en un servidor tradicional.
+* Documentación en Postman de la API REST
+    * [Código](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+    * [Pagina WIKI Entrega 1: Documentación en Postman](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+* Arquitectura de la Aplicación 
+  * Documento E1 - Arquitectura de la Aplicación 
+  * Pagina Wiki E1- Arquitectura de la Aplicación 
+* Análisis de Capacidad 
+  * Documento E1 - Plan de Análisis de Capacidad
+  * Pagina Wiki E1 - Plan de Análisis de Capacidad 
+* Manual de configuración del entorno de desarrollo y despliegue.
