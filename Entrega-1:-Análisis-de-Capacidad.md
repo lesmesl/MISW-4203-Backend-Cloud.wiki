@@ -37,7 +37,7 @@ El principal objetivo de las pruebas de ramp-up es identificar cómo se comporta
 
 Todos los escenarios se validarán 3 veces con el fin de evitar sesgos estacionales.
 
-## Infraestructura Requerida para las Pruebas
+### Infraestructura Requerida para las Pruebas
 
 Utilizaremos una instancia de cómputo en Amazon EC2, configurada con capacidades adecuadas de CPU, memoria y disco, para ejecutar nuestras pruebas de carga. Esta infraestructura actuará como cliente simulado, generando la carga necesaria para evaluar el rendimiento de nuestra aplicación.
 
