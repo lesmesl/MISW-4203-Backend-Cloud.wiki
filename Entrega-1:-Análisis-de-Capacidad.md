@@ -7,9 +7,11 @@
 
 ## Análisis de Capacidad
 
-Por restricción del sistema se determina que la capacidad máxima del video a procesar será de 100MB y se estima que el tamaño promedio de los videos será de 50MB.
+El plan de análisis de capacidad para la aplicación web desarrollada para la International FPV Drone Racing League (IDRL) tiene como objetivo garantizar que la aplicación pueda soportar la carga esperada sin degradar su rendimiento.
 
-Las pruebas de estrés evalúan la capacidad de procesamiento, los tiempos de respuesta y la utilización de recursos. Estas métricas son indispensables para diseñar experimentos efectivos y exhaustivos:
+Para las pruebas de Carga por restricción del sistema se determina que la capacidad máxima del video a procesar será de 100MB y se estima que el tamaño promedio de los videos será de 50MB.
+
+Las pruebas de estrés evalúaran la capacidad de procesamiento, los tiempos de respuesta y la utilización de recursos. Estas métricas son indispensables para diseñar experimentos efectivos y exhaustivos:
 
 - **Capacidad de Procesamiento (Throughput):** Cantidad de trabajo efectuado en un periodo definido de tiempo, como transacciones por minuto. Con un video de un tamaño de 50MB, determinar el número máximo de transacciones por unidad de tiempo del sistema. Con un video del tamaño máximo, determinar el número máximo de transacciones por unidad de tiempo del sistema.
 - **Tiempo de Respuesta (Response Time):** Tiempo que transcurre desde que el usuario envía una transacción hasta que recibe la respuesta completa. El primer set de pruebas con un video de 50MB y el segundo set de pruebas con un video de 100MB.
