@@ -13,14 +13,13 @@
 
 
 ## Enlaces al Repositorio del Proyecto
-* README
-* WIKI 
-* Diseño de Arquitectura
-* Código General 
-* Resultados de Pruebas 
-* Sustentaciones en Video 
-* Documentación 
-* Projects
+* [README](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/README.md)
+* [WIKI](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki) 
+* [Diseño de Arquitectura]()
+* [Código General](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main) 
+* [Sustentaciones en Video]()
+* [Documentación]()
+* [Projects]()
 
 ## Entregas del Proyecto
 
