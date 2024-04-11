@@ -17,15 +17,15 @@ Las pruebas de estrés evalúaran la capacidad de procesamiento, los tiempos de 
 - **Tiempo de Respuesta (Response Time):** Tiempo que transcurre desde que el usuario envía una transacción hasta que recibe la respuesta completa. El primer set de pruebas con un video de 50MB y el segundo set de pruebas con un video de 100MB.
 - **Utilización (Utilization):** Porcentaje que representa qué tan ocupado se encuentra un recurso (CPU, Mem, I/O, etc) en un momento específico.
 
-## Diseño de la Carga Efectiva
+### Diseño de la Carga Efectiva
 
-### Escenarios de prueba
+#### Escenarios de prueba
 
 1. **Pruebas con un video de tamaño promedio:** Evaluar la capacidad de procesamiento, el tiempo de respuesta y la utilización con videos de 50MB.
 2. **Pruebas con un video de tamaño máximo:** Evaluar el rendimiento del sistema con videos de 100MB para probar los límites de capacidad del sistema y determinar si puede manejar cargas más pesadas sin degradación significativa del rendimiento.
 3. **Prueba especial con un video de un tamaño 1GB:** Realizar una prueba de estrés adicional con un video de tamaño considerablemente mayor para evaluar la robustez del sistema ante cargas extremas.
 
-### Esquema de concurrencia
+#### Esquema de concurrencia
 
 El principal objetivo de las pruebas de ramp-up es identificar cómo se comporta la aplicación durante varios niveles de carga y encontrar los puntos en los cuales su rendimiento comienza a degradarse. Las áreas claves que se evalúan incluyen:
 
@@ -33,12 +33,12 @@ El principal objetivo de las pruebas de ramp-up es identificar cómo se comporta
 - **Puntos de Fallo:** Identificar errores producto de la carga que indisponibilizan el sistema.
 - **Comportamiento bajo Estrés:** Observar cómo se comporta el sistema bajo una carga continua, especialmente en términos de uso de recursos como CPU, memoria y red.
 
-### Ratificación de resultados
+#### Ratificación de resultados
 
 Todos los escenarios se validarán 3 veces con el fin de evitar sesgos estacionales.
 
-### Infraestructura Requerida para las Pruebas
+#### Infraestructura Requerida para las Pruebas
 
 Utilizaremos una instancia de cómputo en Amazon EC2, configurada con capacidades adecuadas de CPU, memoria y disco, para ejecutar nuestras pruebas de carga. Esta infraestructura actuará como cliente simulado, generando la carga necesaria para evaluar el rendimiento de nuestra aplicación.
 
-## [Documento E1 - Plan de Análisis de Capacidad]()
+### [Documento E1 - Plan de Análisis de Capacidad]()
