@@ -50,6 +50,29 @@ La planificación se organiza en un Backlog consúltelo a través del siguiente 
    - [Vista de Información]()
    - [Vista de Concurrencia]()
 
+## [Desarrollo e Implementación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+* Aplicación web con funcionalidades básicas implementadas.
+  * Backend REST desarrollado para la aplicación.
+    * [Código](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+    * [Pagina WIKI Entrega 1: Backend REST + Procesamiento Asíncrono ](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+  * Procesos asíncronos para la edición de videos implementados.
+    * [Código](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+    * [Pagina WIKI Entrega 1: Backend REST + Procesamiento Asíncrono](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+  * Configuración del entorno de desarrollo y despliegue en un servidor tradicional.
+  * Documentación en Postman de la API REST
+    * [Código]()
+    * [Pagina WIKI Entrega 1: Documentación en Postman]()
+
+## [Pruebas de Carga y Análisis de Capacidad](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-An%C3%A1lisis-de-Capacidad)
+* [Análisis de Capacidad](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-An%C3%A1lisis-de-Capacidad)
+  * [Documento E1 - Plan de Análisis de Capacidad]()
+  * [Pagina Wiki E1 - Plan de Análisis de Capacidad](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-An%C3%A1lisis-de-Capacidad)
+
+## Despliegue y Sustentación
+* [Manual de configuración del entorno de desarrollo y despliegue]()
+* [Sustentación y videos]()
+
+
 ## Gestión de Cambios 
 | ID  | Tipo          | Cambio                                             | Impacto                                           | Decisión                                             |
 |-----|---------------|----------------------------------------------------|---------------------------------------------------|------------------------------------------------------|
