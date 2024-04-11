@@ -7,14 +7,31 @@
 
 ## Análisis de Capacidad
 
-Para las pruebas de carga, presentamos Apache JMeter como una herramienta de referencia, aunque se puede optar por otros programas como Apache Benchmark, Gatling o Locust, según las preferencias y experiencia. Apache JMeter, desarrollado en Java, está diseñado para efectuar pruebas de estrés de aplicaciones web HTTP, simulando la carga que representarían cientos de usuarios en un aplicativo.
+Para las pruebas de carga, presentamos Apache JMeter como una herramienta de referencia_ [No lo incluiría]`, aunque se puede optar por otros programas como Apache Benchmark, Gatling o Locust, según las preferencias y experiencia. `_Apache JMeter, desarrollado en Java, está diseñado para efectuar pruebas de estrés de aplicaciones web HTTP, simulando la carga que representarían cientos de usuarios en un aplicativo.
 
-Apache Bench (ab) es otra herramienta de prueba de carga simple de usar, adecuada para usuarios principiantes e intermedios, que permite obtener resultados rápidos desde la línea de comandos.
+[No lo incluiría]Apache Bench (ab) es otra herramienta de prueba de carga simple de usar, adecuada para usuarios principiantes e intermedios, que permite obtener resultados rápidos desde la línea de comandos.
+
+Por restricción del sistema se determina que la capacidad máxima del video a procesar será de 100MB (Definir) y se estima que el tamaño promedio de los videos será de 50MB. 
 
 Las pruebas de estrés evalúan la capacidad de procesamiento, los tiempos de respuesta y la utilización de recursos. Estas métricas son indispensables para diseñar experimentos efectivos y exhaustivos:
-- **Capacidad de Procesamiento (Throughput):** Cantidad de trabajo efectuado en un periodo definido de tiempo, como transacciones por minuto.
-- **Tiempo de Respuesta (Response Time):** Tiempo que transcurre desde que el usuario envía una transacción hasta que recibe la respuesta completa.
-- **Utilización (Utilization):** Porcentaje que representa qué tan ocupado se encuentra un recurso (CPU, Mem, I/O, etc) en un momento específico.
+- **Capacidad de Procesamiento (Throughput):** Cantidad de trabajo efectuado en un periodo definido de tiempo, como transacciones por minuto. Con un video de un tamaño de 50MB, determinar el número máximo de transacciones por unidad de tiempo del sistema. Con un video del tamaño máximo, determinar el número máximo de transacciones por unidad de tiempo del sistema.    
+- **Tiempo de Respuesta (Response Time):** Tiempo que transcurre desde que el usuario envía una transacción hasta que recibe la respuesta completa. El primer set de pruebas con un video de 50MB y el segundo set de pruebas con un video de 100MB. 
+- **Utilización (Utilization):** Porcentaje que representa qué tan ocupado se encuentra un recurso (CPU, Mem, I/O, etc) en un momento específico. 
+
+**Escenarios de prueba**
+1. Pruebas con un video de tamaño promedio.
+2. Pruebas con un video de tamaño máximo.
+3. Prueba especial con un video de un tamaño 1GB
+
+**Esquema de concurrencia**
+El principal objetivo de las pruebas de ramp-up es identificar cómo se comporta la aplicación durante varios niveles de carga y encontrar los puntos en los cuales su rendimiento comienza a degradarse. Las áreas claves que se evalúan incluyen:
+
+Capacidad de Carga: Determinar hasta qué punto puede aumentar la carga antes de que el sistema falle o su rendimiento se deteriore significativamente.
+Puntos de Fallo: Errores producto de la carga que indisponibilizan el sistema.
+Comportamiento bajo Estrés: Observar cómo se comporta el sistema bajo una cargacontínuo, especialmente en términos de uso de recursos como CPU, memoria y red.
+
+**Ratificación de resultados**
+Todos los escenarios se validarán 3 veces con el fin evitar sesgos estacionales. 
 
 Las pruebas de estrés deben responder a interrogantes como: ¿la aplicación responde rápidamente? ¿cuál es el volumen de usuarios que puede atender la aplicación con la infraestructura que actualmente la soporta?
 
