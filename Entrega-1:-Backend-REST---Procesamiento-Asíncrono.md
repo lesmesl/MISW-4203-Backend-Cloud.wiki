@@ -75,4 +75,4 @@ Para validar los servicios, se diseña un conjunto de escenarios de prueba autom
 
 Se realiza un análisis de capacidad para conocer la especificación del análisis que debe realizar a la aplicación consulte: 
 - [**Documento E1: Plan de análisis de capacidad:**]()
-- [**Pagina de Wiki E1-Plan de Análisis de Capacidad**]()
+- [**Pagina de Wiki E1-Plan de Análisis de Capacidad**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-An%C3%A1lisis-de-Capacidad)
