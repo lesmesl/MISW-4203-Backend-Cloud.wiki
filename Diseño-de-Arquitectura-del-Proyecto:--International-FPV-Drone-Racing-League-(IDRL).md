@@ -43,23 +43,15 @@ Como parte del desarrollo, es necesario implementar el backend REST de la aplica
 ## Planificación
 La planificación se organiza en un Backlog consúltelo a través del siguiente enlace al Link: - [**Backlog - Enlace a Project** ]()
 
-## Diseño de Arquitectura 
-
-#### [**Visión de Arquitectura Inicial - Semana 1-2** ]()
-   - [Modelo de Contexto]()
-   - [Modelo de Dominio]()
-   - [Modelo de Componentes]() 
-   - [Modelo de Despliegue]() 
-
 ## [Diseño de la Arquitectura]() 
 - Desarrollo de un backend REST para la aplicación web que soporte la escalabilidad necesaria.
 - Integración de tecnologías como Flask, SQLAlchemy, RESTful, Marshmallow, Celery, Redis/RabbitMQ, Kafka (opcional), JWT, Werkzeug, PostgreSQL, Gunicorn y Nginx.
 
-- [Pagina Wiki de Diseño de Arquitectura Escalabilidad]()()
+- [Pagina Wiki de Diseño de Arquitectura]()()
 - [Documento: E1 - Arquitectura de la Aplicación ]()
    - [Vista Funcional (Estilo Microservicios)]()
    - [Vista de Despliegue]()
-   - [Vista de Información](h)
+   - [Vista de Información]()
    - [Vista de Concurrencia]()
 
 
@@ -73,8 +65,8 @@ La planificación se organiza en un Backlog consúltelo a través del siguiente 
 - Análisis del comportamiento de la aplicación y su infraestructura ante diversos niveles de carga de usuarios.
 
 ## Despliegue y Sustentación
-- Despliegue de la aplicación web en un ambiente de producción utilizando Gunicorn y Nginx.
-- Realización de ajustes y optimizaciones basados en los resultados de las pruebas de carga y el feedback de los usuarios.
+- Despliegue de la aplicación web
+- Realización de ajustes y optimizaciones basados en los resultados de las pruebas de carga
 
 ## Gestión de Cambios 
 | ID  | Tipo          | Cambio                                             | Impacto                                           | Decisión                                             |
