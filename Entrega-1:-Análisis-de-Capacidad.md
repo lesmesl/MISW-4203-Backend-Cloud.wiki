@@ -3,7 +3,7 @@
 ## Objetivos
 
 - Diseñar escenarios de prueba que permitan medir la capacidad máxima que pueden soportar algunos componentes del sistema. Los resultados se expresarán en el documento del plan de análisis de capacidad, simulando el acceso, la carga, el estrés y la utilización de la aplicación.
-- Seleccionar una herramienta para ejecutar las pruebas de estrés que, apoyándose en el plan de pruebas, permitirá dimensionar la capacidad de una aplicación y su infraestructura de soporte.
+- Dimensionar la capacidad de una aplicación y su infraestructura de soporte.
 
 ## Análisis de Capacidad
 
