@@ -28,19 +28,18 @@
 ### Entregables:
 * Aplicación web con funcionalidades básicas implementadas.
   * Backend REST desarrollado para la aplicación.
-    * [Código](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+    * [Código API.py](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/api.py)
     * [Pagina WIKI Entrega 1: Backend REST + Procesamiento Asíncrono ](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
   * Procesos asíncronos para la edición de videos implementados.
-    * [Código](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+    * [Código de ]()
     * [Pagina WIKI Entrega 1: Backend REST + Procesamiento Asíncrono ](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
-  * Configuración del entorno de desarrollo y despliegue en un servidor tradicional.
-  * Documentación en Postman de la API REST
-    * [Código](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+  * [Documentación en Postman de la API REST](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Documentaci%C3%B3n-en-Postman-de-la-API-REST)
+    * [Código de Colecciones Postman](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/Flask%20API%20Collection.postman_collection.json)
     * [Pagina WIKI Entrega 1: Documentación en Postman](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Documentaci%C3%B3n-en-Postman-de-la-API-REST)
-* Arquitectura de la Aplicación 
+* Arquitectura de la Aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:--International-FPV-Drone-Racing-League-(IDRL))
   * [Documento E1 - Arquitectura de la Aplicación]()
-  * [Pagina Wiki E1- Arquitectura de la Aplicación]()
-* Análisis de Capacidad
+  * [Pagina Wiki E1- Arquitectura de la Aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:--International-FPV-Drone-Racing-League-(IDRL))
+* [Análisis de Capacidad](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-An%C3%A1lisis-de-Capacidad)
   * [Documento E1 - Plan de Análisis de Capacidad]()
   * [Pagina Wiki E1 - Plan de Análisis de Capacidad]()
 * [Manual de configuración del entorno de desarrollo y despliegue]()
