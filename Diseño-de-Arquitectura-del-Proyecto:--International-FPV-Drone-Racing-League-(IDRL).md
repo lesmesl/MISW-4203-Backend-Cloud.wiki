@@ -13,13 +13,7 @@
 
 
 ## Contexto del Problema
-La IDRL es una organización líder en el ámbito de las carreras de drones FPV, buscando promover el talento y la innovación a nivel global. Para ello, ha lanzado el FPV Enthusiast Tour - IDRL, una serie de eventos en ocho países de América Latina que brindan a los pilotos aficionados la oportunidad de competir internacionalmente. La clasificación para este tour requiere una plataforma web avanzada que permita a los pilotos cargar sus videos de carreras y al público votar por sus favoritos.
-
-Los objetivos de negocio de la plataforma incluyen la creación de un portal fácil de usar para la presentación de videos, la implementación de un sistema de votación robusto, la selección de los 24 mejores pilotos de cada país participante y el fomento de la participación en la comunidad FPV en América Latina.
-
-Las funciones técnicas clave de la plataforma abarcan la presentación y ajuste de videos, la votación pública, una tabla de posiciones dinámica y el registro de usuarios. Es crucial que la edición de videos se realice a través de tareas asíncronas o en batch para evitar tiempos de espera en el procesamiento.
-
-Como parte del desarrollo, es necesario implementar el backend REST de la aplicación web, con un enfoque en la escalabilidad para soportar varios cientos de miles de usuarios. Las pruebas de carga son esenciales para evaluar la capacidad de procesamiento, tiempos de respuesta y concurrencia de usuarios, asegurando que la plataforma responda rápidamente y maneje adecuadamente la carga esperada.
+La IDRL busca promover el deporte de carreras de drones FPV a nivel global. Para facilitar la clasificación al FPV Enthusiast Tour - IDRL, se requiere desarrollar una plataforma web donde los pilotos puedan cargar sus videos y el público vote por sus favoritos. La solución debe ser escalable para soportar cientos de miles de usuarios y proporcionar una experiencia de usuario óptima.
 
 - [Wiki del Proyecto](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki)
 - [Readme](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/README.md)
@@ -29,7 +23,8 @@ Como parte del desarrollo, es necesario implementar el backend REST de la aplica
   - Crear una plataforma fácil de usar para la presentación de videos de carreras de drones.
   - Implementar un sistema de votación para que los espectadores puedan votar por sus videos favoritos.
   - Seleccionar los 24 mejores pilotos de cada país participante basado en los resultados de la votación.
-
+  - Fomentar la participación y el compromiso dentro de la comunidad FPV en América Latina.
+  - Posicionar a IDRL como un líder en la escena internacional de carreras de drones FPV.
 
 ### **Funciones Técnicas Clave:**
 
@@ -43,30 +38,17 @@ Como parte del desarrollo, es necesario implementar el backend REST de la aplica
 ## Planificación
 La planificación se organiza en un Backlog consúltelo a través del siguiente enlace al Link: - [**Backlog - Enlace a Project** ]()
 
-## [Diseño de la Arquitectura]() 
+## [Diseño de la Arquitectura](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:--International-FPV-Drone-Racing-League-(IDRL)#despliegue-y-sustentaci%C3%B3n) 
 - Desarrollo de un backend REST para la aplicación web que soporte la escalabilidad necesaria.
-- Integración de tecnologías como Flask, SQLAlchemy, RESTful, Marshmallow, Celery, Redis/RabbitMQ, Kafka (opcional), JWT, Werkzeug, PostgreSQL, Gunicorn y Nginx.
-
-- [Pagina Wiki de Diseño de Arquitectura]()()
-- [Documento: E1 - Arquitectura de la Aplicación ]()
+- Integración de tecnologías como Flask, SQLAlchemy, RESTful, Marshmallow, Celery, Redis/RabbitMQ, JWT, Werkzeug, PostgreSQL, etc.
+* [Arquitectura de la Aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:--International-FPV-Drone-Racing-League-(IDRL)#despliegue-y-sustentaci%C3%B3n)  
+  * [Documento E1 - Arquitectura de la Aplicación]()
+  * [Pagina Wiki E1- Arquitectura de la Aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:--International-FPV-Drone-Racing-League-(IDRL)#despliegue-y-sustentaci%C3%B3n)
+  * Diagramas
    - [Vista Funcional (Estilo Microservicios)]()
    - [Vista de Despliegue]()
    - [Vista de Información]()
    - [Vista de Concurrencia]()
-
-
-## Desarrollo e Implementación
-- Implementación del backend REST utilizando el stack tecnológico definido.
-- Desarrollo de funcionalidades para la presentación y ajuste de videos, votación pública, tabla de posiciones y registro de usuarios.
-- Implementación de tareas asíncronas o en batch para la edición de videos.
-
-## Pruebas de Carga y Análisis de Capacidad
-- Ejecución de pruebas de carga para evaluar métricas como capacidad de procesamiento, tiempos de respuesta y concurrencia de usuarios.
-- Análisis del comportamiento de la aplicación y su infraestructura ante diversos niveles de carga de usuarios.
-
-## Despliegue y Sustentación
-- Despliegue de la aplicación web
-- Realización de ajustes y optimizaciones basados en los resultados de las pruebas de carga
 
 ## Gestión de Cambios 
 | ID  | Tipo          | Cambio                                             | Impacto                                           | Decisión                                             |
