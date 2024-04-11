@@ -63,4 +63,4 @@ Para facilitar el uso de la API en Postman, se recomienda utilizar variables de 
 
 ### Pruebas y Validaciones
 
-- [**Script de Pruebas Colecciones Postman **](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/Flask%20API%20Collection.postman_collection.json)
+- [**Script de Pruebas Colecciones Postman**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/Flask%20API%20Collection.postman_collection.json)
