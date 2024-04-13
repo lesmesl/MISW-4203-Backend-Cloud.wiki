@@ -1,29 +1,53 @@
-# Entrega 1 - Análisis de Capacidad: Aplicaciones Web Escalables en un Entorno Tradicional
+# Entrega 1 - Análisis de Capacidad: Aplicaciones Web IDRL Escalables en un Entorno Tradicional
 
 ## Objetivos
 
-- Diseñar escenarios de prueba que permitan medir la capacidad máxima que pueden soportar algunos componentes del sistema. Los resultados se expresarán en el documento del plan de análisis de capacidad, simulando el acceso, la carga, el estrés y la utilización de la aplicación.
-- Dimensionar la capacidad de una aplicación y su infraestructura de soporte.
+- **Diseñar escenarios de prueba** que permitan medir la capacidad máxima que pueden soportar algunos componentes del sistema. El resultado debe expresarse en este documento del plan de análisis de capacidad, simulando el acceso, la carga, el estrés y la utilización de la aplicación.
+- **Seleccionar una herramienta para ejecutar las pruebas de estrés** que permitirán, apoyándose en el plan de pruebas, dimensionar la capacidad de una aplicación y su infraestructura de soporte.
 
 ## Análisis de Capacidad
 
-El plan de análisis de capacidad para la aplicación web desarrollada para la International FPV Drone Racing League (IDRL) tiene como objetivo garantizar que la aplicación pueda soportar la carga esperada sin degradar su rendimiento.
+El plan de análisis de capacidad busca garantizar que la aplicación web, desarrollada para la International FPV Drone Racing League (IDRL), soporte la carga esperada sin sufrir degradación en su rendimiento.
 
-Para las pruebas de Carga por restricción del sistema se determina que la capacidad máxima del video a procesar será de 100MB y se estima que el tamaño promedio de los videos será de 50MB.
+Para las pruebas de carga, el sistema establece que la capacidad máxima del video a procesar será de 100MB, mientras que el tamaño promedio de los videos oscilará entre 6 y 30MB.
 
-Las pruebas de estrés evalúaran la capacidad de procesamiento, los tiempos de respuesta y la utilización de recursos. Estas métricas son indispensables para diseñar experimentos efectivos y exhaustivos:
+### Herramienta para Análisis de Capacidad
 
-- **Capacidad de Procesamiento (Throughput):** Cantidad de trabajo efectuado en un periodo definido de tiempo, como transacciones por minuto. Con un video de un tamaño de 50MB, determinar el número máximo de transacciones por unidad de tiempo del sistema. Con un video del tamaño máximo, determinar el número máximo de transacciones por unidad de tiempo del sistema.
-- **Tiempo de Respuesta (Response Time):** Tiempo que transcurre desde que el usuario envía una transacción hasta que recibe la respuesta completa. El primer set de pruebas con un video de 50MB y el segundo set de pruebas con un video de 100MB.
-- **Utilización (Utilization):** Porcentaje que representa qué tan ocupado se encuentra un recurso (CPU, Mem, I/O, etc) en un momento específico.
+**Herramienta Seleccionada:** Apache JMeter
+
+Apache JMeter, desarrollada en Java como una aplicación de código abierto, efectúa pruebas de estrés en aplicaciones web HTTP. JMeter simula peticiones a nivel del protocolo HTTP, lo que facilita la representación de la carga de cientos de usuarios en una aplicación. Esta herramienta fue seleccionada por su capacidad para simular múltiples tipos de solicitudes y transacciones de manera simultánea, proporcionando análisis detallados de rendimiento y capacidad.
+
+### Entorno de Prueba
+
+El entorno de prueba incluye:
+- **Infraestructura:** Servidores basados en Amazon EC2 dentro de AWS Academy, configurados específicamente para este proyecto.
+- **Hardware:** Instancias con 8 vCPUs y 16GB de RAM.
+- **Red:** Conectividad de alta velocidad para simular accesos concurrentes sin cuellos de botella de red.
+
+### Criterios de Aceptación
+
+Las pruebas de estrés evaluarán activamente la capacidad de procesamiento, los tiempos de respuesta y la utilización de recursos del sistema. Estas métricas resultan críticas para diseñar y ejecutar experimentos que sean efectivos y exhaustivos:
+
+- **Capacidad de Procesamiento (Throughput):** Esta métrica mide la cantidad de trabajo que el sistema puede procesar en un periodo definido, como transacciones por minuto. El sistema determinará el número máximo de transacciones que puede manejar por unidad de tiempo con videos de 50MB y de 100MB. Se espera que el sistema sostenga un mínimo de 100 transacciones por segundo bajo estas condiciones.
+- **Tiempo de Respuesta (Response Time):** Mide el intervalo desde que el usuario inicia una transacción hasta que el sistema entrega una respuesta completa. Las pruebas se realizarán en dos series: una con videos de tamaño entre 6MB y 30MB, y otra con videos de 100MB. El sistema deberá mantener el tiempo de respuesta por debajo de los 3 segundos, incluso con una carga de hasta 1000 usuarios simultáneos.
+- **Utilización (Utilization):** Esta métrica indica el porcentaje de ocupación de recursos críticos del sistema como la CPU, memoria y operaciones de entrada/salida, en un momento dado. La CPU del sistema no excederá el 70% de su capacidad durante las pruebas de carga pico, asegurando capacidad suficiente para escalarse eficientemente sin comprometer el rendimiento.
 
 ### Diseño de la Carga Efectiva
 
 #### Escenarios de prueba
 
-1. **Pruebas con un video de tamaño promedio:** Evaluar la capacidad de procesamiento, el tiempo de respuesta y la utilización con videos de 50MB.
-2. **Pruebas con un video de tamaño máximo:** Evaluar el rendimiento del sistema con videos de 100MB para probar los límites de capacidad del sistema y determinar si puede manejar cargas más pesadas sin degradación significativa del rendimiento.
-3. **Prueba especial con un video de un tamaño 1GB:** Realizar una prueba de estrés adicional con un video de tamaño considerablemente mayor para evaluar la robustez del sistema ante cargas extremas.
+1. **Pruebas con un video de tamaño promedio:**
+   - **Objetivo:** Evaluar la capacidad de procesamiento, el tiempo de respuesta y la utilización con videos de 6MB y 50MB.
+   - **Metodología:** Cargar videos de 6MB y 50MB en la plataforma para medir tiempos de carga y procesamiento.
+   - **Métricas a Monitorear:** Throughput, tiempo de respuesta, y utilización de recursos.
+2. **Pruebas con un video de tamaño máximo:**
+   - **Objetivo:** Evaluar el rendimiento del sistema con videos de 100MB para determinar si puede manejar cargas pesadas sin degradación.
+   - **Metodología:** Cargar un video de 100MB y monitorear el rendimiento del sistema.
+   - **Métricas a Monitorear:** Tiempo de respuesta, throughput y utilización de la CPU y memoria.
+3. **Prueba especial con un video de 1GB:**
+   - **Objetivo:** Probar la robustez del sistema ante cargas extremas con un video de 1GB.
+   - **Metodología:** Cargar y procesar un video de 1GB, observando la capacidad del sistema para manejar sin errores.
+   - **Métricas a Monitorear:** Capacidad de procesamiento, tiempo de respuesta, y utilización del sistema.
 
 #### Esquema de concurrencia
 
@@ -37,8 +61,18 @@ El principal objetivo de las pruebas de ramp-up es identificar cómo se comporta
 
 Todos los escenarios se validarán 3 veces con el fin de evitar sesgos estacionales.
 
+### Parámetros de Configuración
+
+- **Configuración de JMeter:** Se configurarán varios thread groups en JMeter para simular diferentes niveles de carga, desde 100 hasta 1000 usuarios concurrentes.
+- **Monitoreo de Rendimiento:** Utilización de AWS y herramientas APM para monitorear la utilización de recursos en tiempo real.
+
 #### Infraestructura Requerida para las Pruebas
 
+- **Instancia de Cómputo:** Amazon EC2, seleccionada por su capacidad para escalar según las necesidades del proyecto.
+- **CPU:** Instancias con 8 vCPUs serán utilizadas para las pruebas.
+- **Memoria:** 16GB de RAM para asegurar la capacidad de manejo de las aplicaciones y los datos procesados.
+
 Utilizaremos una instancia de cómputo en Amazon EC2, configurada con capacidades adecuadas de CPU, memoria y disco, para ejecutar nuestras pruebas de carga. Esta infraestructura actuará como cliente simulado, generando la carga necesaria para evaluar el rendimiento de nuestra aplicación.
+
 
 ### [Documento E1 - Plan de Análisis de Capacidad]()
