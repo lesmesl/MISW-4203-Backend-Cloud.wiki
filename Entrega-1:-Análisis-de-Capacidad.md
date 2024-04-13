@@ -48,6 +48,14 @@ Las pruebas de estrés evaluarán activamente la capacidad de procesamiento, los
    - **Objetivo:** Probar la robustez del sistema ante cargas extremas con un video de 1GB.
    - **Metodología:** Cargar y procesar un video de 1GB, observando la capacidad del sistema para manejar sin errores.
    - **Métricas a Monitorear:** Capacidad de procesamiento, tiempo de respuesta, y utilización del sistema.
+4. **Pruebas en la Capa de Procesamiento de Videos:**
+   - **Objetivo:** Verificar la capacidad del sistema para manejar cargas altas durante la subida y procesamiento de videos, simulando un evento en vivo con múltiples cargas simultáneas.
+   - **Metodología:** Utilizar JMeter para simular múltiples usuarios que suben y procesan videos de diferentes tamaños de manera concurrente.
+   - **Métricas a Monitorear:** Throughput, tiempo de respuesta y utilización de recursos (CPU, memoria y disco).
+5. **Pruebas en la Capa de Autenticación y Manejo de Usuarios:**
+   - **Objetivo:** Evaluar la capacidad del sistema para gestionar un alto número de solicitudes de autenticación y registro de usuarios.
+   - **Metodología:** Generar solicitudes masivas a los endpoints `/api/auth/signup` para registro y `/api/auth/login` para autenticación con JMeter.
+   - **Métricas a Monitorear:** Throughput de solicitudes atendidas por unidad de tiempo, tiempo de respuesta, y tasa de errores.
 
 #### Esquema de concurrencia
 
