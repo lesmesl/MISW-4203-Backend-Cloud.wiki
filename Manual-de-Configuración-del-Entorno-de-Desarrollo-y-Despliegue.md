@@ -2,19 +2,6 @@
 
 A continuación se proporcionan instrucciones detalladas para configurar el entorno de desarrollo y despliegue para el proyecto utilizando tecnologías como Docker, RabbitMQ y PostgreSQL. Por lo tanto, se gestiona una configuración consistente y reproducible. El código fuente se encuentra disponible en el [repositorio de GitHub](https://github.com/lesmesl/MISW-4203-Backend-Cloud).
 
-## Índice
-
-- [Requisitos Previos](#requisitos-previos)
-- [Configuración del Entorno de Desarrollo](#configuración-del-entorno-de-desarrollo)
-  - [Instalación de Dependencias](#instalación-de-dependencias)
-  - [Configuración de la Base de Datos](#configuración-de-la-base-de-datos)
-  - [Servicio de Mensajería con RabbitMQ](#servicio-de-mensajería-con-rabbitmq)
-- [Despliegue de la Aplicación](#despliegue-de-la-aplicación)
-  - [Uso de Docker Compose](#uso-de-docker-compose)
-  - [Verificación de Servicios](#verificación-de-servicios)
-- [Mantenimiento y Actualizaciones](#mantenimiento-y-actualizaciones)
-- [Solución de Problemas](#solución-de-problemas)
-- [Información Adicional y Comandos Útiles](#información-adicional-y-comandos-útiles)
 
 ## Requisitos Previos
 
