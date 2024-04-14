@@ -1,4 +1,4 @@
-# Diseño de Arquitectura del Proyecto: International FPV Drone Racing League (IDRL) 
+# Entrega 1: Arquitectura de la Aplicación: International FPV Drone Racing League (IDRL)
 
 ## Objetivo
 * Documentar la estrategia de arquitectura para la aplicación web de la International FPV Drone Racing League (IDRL), garantizando una solución escalable, segura y eficiente.
