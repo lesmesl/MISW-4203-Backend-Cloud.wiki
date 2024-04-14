@@ -29,7 +29,7 @@ A fin de facilitar el proceso de clasificación al FPV Enthusiast Tour - IDRL, l
 - **Votación pública:** Los visitantes pueden ver y votar por sus videos favoritos, influenciando el proceso de selección.
 - **Tabla de posiciones:** Una tabla de posiciones dinámica mantendrá los videos mejor clasificados basados en los votos del público.
 
-_Nota: Dado que se debe evitar que el usuario se quede esperando a que sus videos sean procesados según las características mencionadas, la edición se efectúa a través de tareas asíncronas o en batch. Una vez culminado el procesamiento, el estado del archivo se modifica._
+_Nota: Dado que se debe evitar que el usuario se quede esperando a que sus videos sean procesados según las características mencionadas, la edición se efectúa a través de tareas asíncronas. Una vez culminado el procesamiento, el estado del archivo se modifica._
 
 ## Implementación del Backend REST
 
@@ -49,10 +49,14 @@ Se implementa el backend REST de la aplicación web para habilitar a los usuario
 - Colecciones, documentación y escenarios de pruebas en Postman:[**Página WIKI Entrega 1: Documentación en Postman**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Documentaci%C3%B3n-en-Postman-de-la-API-REST), [**Código de Colecciones Postman: IDRL API.postman_collection.json**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/IDRL%20API.postman_collection.json), [**Código de Environment backend Cloud.postman_environment.json**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/Environment%20backend%20Cloud.postman_environment.json)
 - [**Video de demostracion de Proyecto - API + Procesos asíncronos y Colecciones en Postman, Arquitectura y Análisis de Capacidad**](https://www.youtube.com/watch?v=IJIeDC9ll08)
 
+##  Diseño de la Arquitectura
+* **Arquitectura de la Aplicación**
+    * [**Página Wiki E1- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:--International-FPV-Drone-Racing-League-(IDRL))
+     * [**E1 - Arquitectura de la Aplicación.pdf**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/14971628/E1.-.Arquitectura.de.la.Aplicacion.pdf)
 
 ## Especificación del API REST
 
-El código de la aplicación general se encuentra en el [Enlace](https://github.com/lesmesl/MISW-4203-Backend-Cloud/tree/main). El archivo [api.py](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/api.py) configura y ejecuta una aplicación Flask para gestionar operaciones relacionadas con usuarios, autenticación, y manejo de videos en la plataforma web de la International FPV Drone Racing League (IDRL). Utiliza PostgreSQL para el almacenamiento de datos, JWT para la autenticación, y RabbitMQ para la comunicación asíncrona de mensajes.
+El código fuente completo de la aplicación está disponible en el siguiente [Enlace](https://github.com/lesmesl/MISW-4203-Backend-Cloud/tree/main). El archivo [**api.py**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/api.py) configura y ejecuta una aplicación Flask para gestionar operaciones relacionadas con usuarios, autenticación, y manejo de videos en la plataforma web de la International FPV Drone Racing League (IDRL). Utiliza PostgreSQL para el almacenamiento de datos, JWT para la autenticación, y RabbitMQ para la comunicación asíncrona de mensajes, optimizando así la interacción y el rendimiento del sistema.
 
 
 ### Configuración Inicial
@@ -69,40 +73,41 @@ El código de la aplicación general se encuentra en el [Enlace](https://github.
 
 Se crearon los siguientes endpoints para el API REST:
 
-* /api/auth/signup: POST, para crear una cuenta de usuario.
-* /api/auth/login: POST, para iniciar sesión y obtener un token de autorización.
-* /api/tasks: GET, para listar todas las tareas de edición de un usuario autorizado.
-* /api/tasks: POST, para subir un video y crear una nueva tarea de edición de video.
-* /api/tasks/int:task_id: GET, para obtener la información de una tarea específica.
-* /api/tasks/int:task_id: DELETE, para eliminar una tarea de edición específica.
-* /api/videos: GET, para obtener todos los videos.
-* /api/videos/top: GET, para listar los videos mejor valorados.
-* /api/videos/int:video_id/vote: POST, para votar por un video.
+* `/api/auth/signup`: POST, para crear una cuenta de usuario.
+* `/api/auth/login`: POST, para iniciar sesión y obtener un token de autorización.
+* `/api/tasks`: GET, para listar todas las tareas de edición de un usuario autorizado.
+* `/api/tasks`: POST, para subir un video y crear una nueva tarea de edición de video.
+* `/api/tasks/int:task_id`: GET, para obtener la información de una tarea específica.
+* `/api/tasks/int:task_id`: DELETE, para eliminar una tarea de edición específica.
+* `/api/videos`: GET, para obtener todos los videos.
+* `/api/videos/top`: GET, para listar los videos mejor valorados.
+* `/api/videos/int:video_id/vote`: POST, para votar por un video.
 
 Cada uno de estos endpoints está diseñado para facilitar la interacción con la plataforma IDRL, asegurando la gestión eficiente de usuarios, tareas de edición de video y la participación de la comunidad a través de votaciones.
 
 
 ## Procesamiento Asíncrono y Validación de Servicios
 
-El aplicativo implementa procesos asíncronos para manejar operaciones intensivas, como la edición de videos. Utiliza RabbitMQ como broker de mensajes para gestionar estas tareas de forma no bloqueante, asegurando que la interfaz de usuario permanezca responsiva durante el procesamiento de video. Este esquema de procesamiento incluye los siguientes pasos para cada archivo en estado uploaded (cargado):
+El aplicativo implementa procesos asíncronos para manejar operaciones intensivas, como la edición de videos. Utiliza **RabbitMQ** como broker de mensajes para gestionar estas tareas de forma no bloqueante, asegurando que la interfaz de usuario permanezca responsiva durante el procesamiento de video. Este esquema de procesamiento incluye los siguientes pasos para cada archivo en estado `uploaded` `(cargado)`:
 
-Edición de Video: Utiliza ffmpeg para adaptar el video a las especificaciones requeridas, realizando acciones como recortes, escalados y adición de marcas de agua.
-Almacenamiento del Video Procesado: Guarda el video convertido en un sistema de archivos sin eliminar el original y cambia su estado a processed (procesado).
-Estas funcionalidades son gestionadas desde una única aplicación web y se ejecutan de modo asíncrono para mejorar la eficiencia y el rendimiento del sistema. En esta primera iteración del producto, se centra en la robustez del procesamiento de video y la gestión de tareas.
+- **Edición de Video**: Utiliza `ffmpeg` para adaptar el video a las especificaciones requeridas, realizando acciones como recortes, escalados y adición de marcas de agua.
+- **Almacenamiento del Video Procesado**: Guarda el video convertido en un sistema de archivos sin eliminar el original y cambia su estado a `processed` `(procesado)`.
+Estas funcionalidades son gestionadas desde la aplicación y se ejecutan de modo asíncrono para mejorar la eficiencia y el rendimiento del sistema. En esta primera iteración del producto, se centra en la robustez del procesamiento de video y la gestión de tareas.
 
 Para asegurar la calidad y la correcta integración de los servicios, se desarrolla un conjunto de pruebas con Postman:
   * **Documentación en Postman de la API REST**
     * [**Página WIKI Entrega 1: Documentación en Postman**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Documentaci%C3%B3n-en-Postman-de-la-API-REST)
     * [**Código de Colecciones Postman: IDRL API.postman_collection.json**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/IDRL%20API.postman_collection.json)
     * [**Código de Environment backend Cloud.postman_environment.json**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/Environment%20backend%20Cloud.postman_environment.json)
-    * [**Video de demostracion de Proyecto - API + Procesos asíncronos y Colecciones en Postman**](https://www.youtube.com/watch?v=IJIeDC9ll08)
 
 ## Seguridad
 
 La plataforma utiliza JWT para la autenticación de usuarios, asegurando que todas las transacciones y el acceso a los recursos sensibles estén debidamente protegidos. Además, se implementan políticas de CORS para controlar el acceso de recursos a dominios externos, y se utiliza HTTPS para cifrar la comunicación entre el cliente y el servidor.
 
-## [Análisis de Capacidad](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-An%C3%A1lisis-de-Capacidad)
+##  Análisis de Capacidad
 * **Análisis de Capacidad**
      * [**Pagina Wiki E1 - Plan de Análisis de Capacidad**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-An%C3%A1lisis-de-Capacidad)
      * [**E1 - Plan de Análisis de Capacidad.pdf**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/14971625/E1.-.Plan.de.Analisis.de.Capacidad.pdf)
-     * [**Video de demostracion de Proyecto - API + Procesos asíncronos y Colecciones en Postman, Arquitectura y Análisis de Capacidad**](https://www.youtube.com/watch?v=IJIeDC9ll08)
+
+##  Sustentación de Aplicación 
+     * [**Video de sustentación de Proyecto - API + Procesos asíncronos y Colecciones en Postman, Arquitectura y Análisis de Capacidad**](https://www.youtube.com/watch?v=IJIeDC9ll08)
