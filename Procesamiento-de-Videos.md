@@ -22,7 +22,7 @@ Un consumidor en RabbitMQ espera mensajes, activando el procesamiento de vídeos
   - Recorte del vídeo a 20 segundos.
   - Escalado a resolución.
   - Combinación de segmentos de logo IDRL al inicio y final.
-- **Verificación de Procesamiento**: Se confirma la existencia del archivo editado y se actualiza el estado de la tarea según el resultado del procesamiento.
+- **Verificación de Procesamiento**: Se confirma la existencia del archivo editado y se actualiza el estado de la tarea  "completado" según el resultado del procesamiento. En caso de error durante el procesamiento, se registra y actualiza el estado de la tarea acorde a la naturaleza del problema.
 
 ## 4. Gestión de Tareas y Vídeos
 
