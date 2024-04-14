@@ -70,7 +70,7 @@ _Nota: Dado que se debe evitar que el usuario se quede esperando a que sus video
 
 ## Despliegue y Sustentación
 * [Manual de configuración del entorno de desarrollo y despliegue]()
-* [Sustentación y videos]()
+* [Video Sustentación Semanas 1 – 2: Entrega 1 Aplicaciones Web Escalables en un Entorno Tradicional](https://www.youtube.com/watch?v=IJIeDC9ll08) ](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Sustentaciones-en-Video)
 
 
 ## Gestión de Cambios 
