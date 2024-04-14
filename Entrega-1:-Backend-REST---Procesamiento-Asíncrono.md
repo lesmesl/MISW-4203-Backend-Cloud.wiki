@@ -37,36 +37,35 @@ Se implementa el backend REST de la aplicación web para habilitar a los usuario
 
 ### Actividades
 
-- Desarrollar y exponer un servicio REST (POST) para crear una cuenta de usuario en la aplicación.
-- Desarrollar y exponer un servicio REST (POST) para iniciar sesión en la aplicación web.
-- Desarrollar y exponer un servicio REST (GET) para listar todas las tareas de edición que pertenecen a un usuario.
-- Desarrollar y exponer un servicio REST (POST) para subir y editar un vídeo.
-- Desarrollar y exponer un servicio REST (GET) para obtener la información de una tarea de edición específica.
-- Desarrollar y exponer un servicio REST (DELETE) para borrar el video original y el video editado de un usuario, si y solo si el estado del proceso indica que se halla disponible.
-- [Despliegue de la aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/api.py)
+- Desarrollar y exponer un servicio REST (POST) para crear una cuenta de usuario en la aplicación. [Ver código de la API](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/api.py)
+- Desarrollar y exponer un servicio REST (POST) para iniciar sesión en la aplicación web. [Ver código de la API](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/api.py)
+- Desarrollar y exponer un servicio REST (GET) para listar todas las tareas de edición que pertenecen a un usuario. [Ver código de la API](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/api.py)
+- Desarrollar y exponer un servicio REST (POST) para subir y editar un vídeo. [Ver código de la API](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/api.py)
+- Desarrollar y exponer un servicio REST (GET) para obtener la información de una tarea de edición específica. [Ver código de la API](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/api.py)
+- Desarrollar y exponer un servicio REST (DELETE) para borrar el video original y el video editado de un usuario, si y solo si el estado del proceso indica que se halla disponible. [Ver código de la API](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/api.py)
+- [Despliegue de la aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/tree/main)
 - Documento de arquitectura de la aplicación: [**Página Wiki E1- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:--International-FPV-Drone-Racing-League-(IDRL)) y [**E1 - Arquitectura de la Aplicación.pdf**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/14971628/E1.-.Arquitectura.de.la.Aplicacion.pdf).
 - Documento de Analisis de Capacidad: [**Pagina Wiki E1 - Plan de Análisis de Capacidad**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-An%C3%A1lisis-de-Capacidad) y [**E1 - Plan de Análisis de Capacidad.pdf**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/14971625/E1.-.Plan.de.Analisis.de.Capacidad.pdf)
 - Colecciones, documentación y escenarios de pruebas en Postman:[**Página WIKI Entrega 1: Documentación en Postman**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Documentaci%C3%B3n-en-Postman-de-la-API-REST), [**Código de Colecciones Postman: IDRL API.postman_collection.json**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/IDRL%20API.postman_collection.json), [**Código de Environment backend Cloud.postman_environment.json**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/Environment%20backend%20Cloud.postman_environment.json)
 - [**Video de demostracion de Proyecto - API + Procesos asíncronos y Colecciones en Postman, Arquitectura y Análisis de Capacidad**](https://www.youtube.com/watch?v=IJIeDC9ll08)
 
 
-
 ## Especificación del API REST
 
-El archivo api.py configura y ejecuta una aplicación Flask para gestionar operaciones relacionadas con usuarios, autenticación, y manejo de videos en la plataforma web de la International FPV Drone Racing League (IDRL). Utiliza PostgreSQL para el almacenamiento de datos, JWT para la autenticación, y RabbitMQ para la comunicación asíncrona de mensajes.
+El código de la aplicación general se encuentra en el [Enlace](https://github.com/lesmesl/MISW-4203-Backend-Cloud/tree/main). El archivo [api.py](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/api.py) configura y ejecuta una aplicación Flask para gestionar operaciones relacionadas con usuarios, autenticación, y manejo de videos en la plataforma web de la International FPV Drone Racing League (IDRL). Utiliza PostgreSQL para el almacenamiento de datos, JWT para la autenticación, y RabbitMQ para la comunicación asíncrona de mensajes.
 
 
 ### Configuración Inicial
-Flask y SQLAlchemy: Se inicia la aplicación Flask y se configura la conexión con PostgreSQL usando SQLAlchemy para gestionar las operaciones de base de datos.
-CORS: Se configura el soporte de CORS para permitir peticiones de cualquier origen.
-JWT: Se establece una clave secreta para el manejo de JSON Web Tokens, asegurando la autenticación en las rutas protegidas.
-Logging: Configuración de los logs para registrar actividades y errores.
+- **Flask y SQLAlchemy**: Se inicia la aplicación Flask y se configura la conexión con PostgreSQL usando SQLAlchemy para gestionar las operaciones de base de datos.
+- **CORS**: Se configura el soporte de CORS para permitir peticiones de cualquier origen.
+- **JWT**: Se establece una clave secreta para el manejo de JSON Web Tokens, asegurando la autenticación en las rutas protegidas.
+- **Logging**: Configuración de los logs para registrar actividades y errores.
 
 
 ### Modelos de Datos
-User: Modelo para gestionar los datos de los usuarios.
-Video: Modelo para almacenar información sobre los videos subidos.
-Task: Modelo para registrar tareas asociadas a los videos, como la edición o procesamiento.
+- **User**: Modelo para gestionar los datos de los usuarios.
+- **Video**: Modelo para almacenar información sobre los videos subidos.
+- **Task**: Modelo para registrar tareas asociadas a los videos, como la edición o procesamiento.
 
 Se crearon los siguientes endpoints para el API REST:
 
@@ -91,12 +90,16 @@ Edición de Video: Utiliza ffmpeg para adaptar el video a las especificaciones r
 Almacenamiento del Video Procesado: Guarda el video convertido en un sistema de archivos sin eliminar el original y cambia su estado a processed (procesado).
 Estas funcionalidades son gestionadas desde una única aplicación web y se ejecutan de modo asíncrono para mejorar la eficiencia y el rendimiento del sistema. En esta primera iteración del producto, se centra en la robustez del procesamiento de video y la gestión de tareas.
 
-Para asegurar la calidad y la correcta integración de los servicios, se desarrolla un conjunto de pruebas con Postman. Este entorno permite:
+Para asegurar la calidad y la correcta integración de los servicios, se desarrolla un conjunto de pruebas con Postman:
   * **Documentación en Postman de la API REST**
     * [**Página WIKI Entrega 1: Documentación en Postman**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Documentaci%C3%B3n-en-Postman-de-la-API-REST)
     * [**Código de Colecciones Postman: IDRL API.postman_collection.json**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/IDRL%20API.postman_collection.json)
     * [**Código de Environment backend Cloud.postman_environment.json**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/Environment%20backend%20Cloud.postman_environment.json)
     * [**Video de demostracion de Proyecto - API + Procesos asíncronos y Colecciones en Postman**](https://www.youtube.com/watch?v=IJIeDC9ll08)
+
+## Seguridad
+
+La plataforma utiliza JWT para la autenticación de usuarios, asegurando que todas las transacciones y el acceso a los recursos sensibles estén debidamente protegidos. Además, se implementan políticas de CORS para controlar el acceso de recursos a dominios externos, y se utiliza HTTPS para cifrar la comunicación entre el cliente y el servidor.
 
 ## [Análisis de Capacidad](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-An%C3%A1lisis-de-Capacidad)
 * **Análisis de Capacidad**
