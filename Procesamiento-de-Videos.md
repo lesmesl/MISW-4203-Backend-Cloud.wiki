@@ -4,50 +4,31 @@
 
 Como parte del desarrollo para la International FPV Drone Racing League (IDRL), implementamos un proceso automatizado de edición de videos. Este proceso asegura que cada video cumpla con los requisitos específicos de la plataforma: una duración máxima de 20 segundos, una relación de aspecto de 16:9 y la inclusión del logo de la IDRL al inicio y final de cada video.
 
-## Construcción del Entorno con Dockerfile
+## 1. Procedimiento de Carga de Vídeo
 
-Utilizamos un `Dockerfile` para crear un entorno controlado que incluye Ubuntu 18.04 y FFmpeg, una herramienta de línea de comandos crucial para la edición de video.
+Usuarios autenticados inician la carga de vídeos a través del endpoint `/api/tasks`, donde se valida la extensión del archivo y se almacena en el servidor. Cada vídeo se registra en la base de datos en la entidad `Video`, y simultáneamente, se crea una instancia de `Task` con estado "uploaded".
 
-- **Imagen Base**: Seleccionamos `ubuntu:18.04` por su estabilidad y compatibilidad.
-- **Dependencias**: Instalamos FFmpeg para manipular y procesar archivos de video.
-- **Directorio de Trabajo**: Establecemos `/scripts` como el directorio de trabajo en nuestro contenedor de Docker.
+## 2. Publicación de Mensajes en RabbitMQ
 
-## Orquestación con Docker Compose
+Posterior al almacenamiento del vídeo, se publica un mensaje en RabbitMQ conteniendo información crucial como nombre del archivo, ruta, ID del usuario, y ID de la tarea, facilitando el procesamiento futuro del vídeo.
 
-En `docker-compose.yml`, definimos la configuración necesaria para construir y correr nuestro contenedor que se encarga del procesamiento de videos:
+## 3. Consumo y Procesamiento del Vídeo
 
-- **Servicio**: Nuestro servicio `ffmpeg-container` se construye según el contexto proporcionado en el `Dockerfile`.
-- **Volúmenes**: Configuramos un volumen que sincroniza un directorio local con el directorio en el contenedor para acceder a los scripts y videos necesarios.
-- **Comando**: Iniciamos el contenedor ejecutando `procesar_videos.sh` a través de bash.
+Un consumidor en RabbitMQ espera mensajes, activando el procesamiento de vídeos al recibir uno. El procesamiento incluye:
 
-## Automatización con Bash: `procesar_videos.sh`
+- **Validación de Audio**: Se verifica la presencia de audio.
+- **Operaciones con ffmpeg**:
+  - Transformación de imágenes en vídeo.
+  - Recorte del vídeo a 20 segundos.
+  - Escalado a resolución.
+  - Combinación de segmentos de logo IDRL al inicio y final.
+- **Verificación de Procesamiento**: Se confirma la existencia del archivo editado y se actualiza el estado de la tarea según el resultado del procesamiento.
 
-El script `procesar_videos.sh` maneja la automatización:
+## 4. Gestión de Tareas y Vídeos
 
-1. Comprobamos la disponibilidad de FFmpeg.
-2. Especificamos las rutas para el logo y los directorios de los videos originales y procesados.
-3. Creamos el directorio de salida para los videos procesados, si no existe previamente.
-4. Procesamos los videos, incorporando el logo y ajustando el formato según nuestras especificaciones.
-5. Almacenamos los videos procesados en la ubicación designada.
+La aplicación provee funcionalidades para la gestión de tareas y vídeos a través de rutas RESTful que permiten listar, visualizar, editar y eliminar tareas y vídeos.
 
-### Edición con FFmpeg
+## 5. Autenticación de Usuarios
 
-La instrucción de FFmpeg incluida en el script ejecuta las siguientes operaciones:
+Se implementa seguridad mediante tokens JWT para asegurar que solo usuarios autenticados puedan acceder a las funcionalidades de la aplicación, manteniendo la integridad y seguridad de las operaciones.
 
-- Incorpora el logo de la IDRL a los videos.
-- Recorta la duración de los videos a 20 segundos.
-- Ajusta la resolución a 360p y modifica las dimensiones para cumplir con la relación de aspecto de 16:9, preservando la calidad visual en un formato estándar.
-
-## Procedimiento de Ejecución
-
-El proceso se inicia con `docker-compose up --build`, lo que lleva a la construcción de la imagen de Docker y la ejecución del contenedor. Dentro del contenedor, se ejecuta `procesar_videos.sh`, procesando los videos en masa y generando las versiones finales en el directorio de salida.
-
-## Comandos para la Ejecución
-
-Para iniciar el proceso, ejecutamos:
-
-```bash
-docker-compose up --build
-```
-
-Este comando construye la imagen de Docker y arranca el contenedor, que posteriormente procesa los videos de acuerdo con el script procesar_videos.sh.
