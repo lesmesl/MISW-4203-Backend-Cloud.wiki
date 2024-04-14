@@ -92,7 +92,7 @@ El aplicativo implementa procesos asíncronos para manejar operaciones intensiva
 
 - **Edición de Video**: Utiliza `ffmpeg` para adaptar el video a las especificaciones requeridas, realizando acciones como recortes, escalados y adición de marcas de agua.
 - **Almacenamiento del Video Procesado**: Guarda el video convertido en un sistema de archivos sin eliminar el original y cambia su estado a `processed` `(procesado)`.
-Estas funcionalidades son gestionadas desde la aplicación y se ejecutan de modo asíncrono para mejorar la eficiencia y el rendimiento del sistema. En esta primera iteración del producto, se centra en la robustez del procesamiento de video y la gestión de tareas.
+Estas funcionalidades son gestionadas desde la aplicación y se ejecutan de modo asíncrono para mejorar la eficiencia y el rendimiento del sistema. En esta primera iteración del producto, se centra en la robustez del procesamiento de video y la gestión de tareas. Consulte el siguiente [enlace](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Procesamiento-de-Videos) para saber mas del procesamiento de videos .
 
 Para asegurar la calidad y la correcta integración de los servicios, se desarrolla un conjunto de pruebas con Postman:
   * **Documentación en Postman de la API REST**
@@ -110,4 +110,4 @@ La plataforma utiliza JWT para la autenticación de usuarios, asegurando que tod
      * [**E1 - Plan de Análisis de Capacidad.pdf**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/14971625/E1.-.Plan.de.Analisis.de.Capacidad.pdf)
 
 ##  Sustentación de Aplicación 
-     * [**Video de sustentación de Proyecto - API + Procesos asíncronos y Colecciones en Postman, Arquitectura y Análisis de Capacidad**](https://www.youtube.com/watch?v=IJIeDC9ll08)
+* [**Video de sustentación de Proyecto - API + Procesos asíncronos y Colecciones en Postman, Arquitectura y Análisis de Capacidad**](https://www.youtube.com/watch?v=IJIeDC9ll08)
