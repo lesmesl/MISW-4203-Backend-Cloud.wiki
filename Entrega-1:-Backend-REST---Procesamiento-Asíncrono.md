@@ -44,14 +44,14 @@ Se implementa el backend REST de la aplicación web para habilitar a los usuario
 - Desarrollar y exponer un servicio REST (GET) para obtener la información de una tarea de edición específica. [Ver código de la API](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/api.py)
 - Desarrollar y exponer un servicio REST (DELETE) para borrar el video original y el video editado de un usuario, si y solo si el estado del proceso indica que se halla disponible. [Ver código de la API](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/api.py)
 - [Despliegue de la aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/tree/main)
-- Documento de arquitectura de la aplicación: [**Página Wiki E1- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:--International-FPV-Drone-Racing-League-(IDRL)) y [**E1 - Arquitectura de la Aplicación.pdf**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/14971628/E1.-.Arquitectura.de.la.Aplicacion.pdf).
+- Documento de arquitectura de la aplicación: [**Página Wiki E1- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Arquitectura-de-la-Aplicaci%C3%B3n:--International-FPV-Drone-Racing-League-(IDRL)) y [**E1 - Arquitectura de la Aplicación.pdf**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/14971628/E1.-.Arquitectura.de.la.Aplicacion.pdf).
 - Documento de Analisis de Capacidad: [**Pagina Wiki E1 - Plan de Análisis de Capacidad**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-An%C3%A1lisis-de-Capacidad) y [**E1 - Plan de Análisis de Capacidad.pdf**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/14971625/E1.-.Plan.de.Analisis.de.Capacidad.pdf)
 - Colecciones, documentación y escenarios de pruebas en Postman:[**Página WIKI Entrega 1: Documentación en Postman**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Documentaci%C3%B3n-en-Postman-de-la-API-REST), [**Código de Colecciones Postman: IDRL API.postman_collection.json**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/IDRL%20API.postman_collection.json), [**Código de Environment backend Cloud.postman_environment.json**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/Environment%20backend%20Cloud.postman_environment.json)
 - [**Video de demostracion de Proyecto - API + Procesos asíncronos y Colecciones en Postman, Arquitectura y Análisis de Capacidad**](https://www.youtube.com/watch?v=IJIeDC9ll08)
 
 ##  Diseño de la Arquitectura
 * **Arquitectura de la Aplicación**
-    * [**Página Wiki E1- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:--International-FPV-Drone-Racing-League-(IDRL))
+    * [**Página Wiki E1- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Arquitectura-de-la-Aplicaci%C3%B3n:--International-FPV-Drone-Racing-League-(IDRL))
      * [**E1 - Arquitectura de la Aplicación.pdf**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/14971628/E1.-.Arquitectura.de.la.Aplicacion.pdf)
 
 ## Especificación del API REST
