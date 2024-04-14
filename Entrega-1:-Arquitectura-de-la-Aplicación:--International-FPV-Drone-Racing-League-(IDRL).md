@@ -44,12 +44,12 @@ La IDRL busca promover el deporte de carreras de drones FPV a nivel global. Para
 _Nota: Dado que se debe evitar que el usuario se quede esperando a que sus videos sean procesados según las características mencionadas, la edición se efectúa a través de tareas asíncronas o en batch. Una vez culminado el procesamiento, el estado del archivo se modifica._
 
 
-## [Diseño de la Arquitectura](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:--International-FPV-Drone-Racing-League-(IDRL)#despliegue-y-sustentaci%C3%B3n) 
+## [Diseño de la Arquitectura](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Arquitectura-de-la-Aplicaci%C3%B3n:--International-FPV-Drone-Racing-League-(IDRL)) 
 - Desarrollo de un backend REST para la aplicación web que soporte la escalabilidad necesaria.
 - Integración de tecnologías como Flask, SQLAlchemy, RESTful, Marshmallow, RabbitMQ, JWT, Werkzeug, PostgreSQL, etc.
 
 * **Arquitectura de la Aplicación**
-    * [**Página Wiki E1- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:--International-FPV-Drone-Racing-League-(IDRL))
+    * [**Página Wiki E1- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Arquitectura-de-la-Aplicaci%C3%B3n:--International-FPV-Drone-Racing-League-(IDRL))
      * [**E1 - Arquitectura de la Aplicación.pdf**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/14971628/E1.-.Arquitectura.de.la.Aplicacion.pdf)
      * [**Video de demostracion de Proyecto - API + Procesos asíncronos y Colecciones en Postman, Arquitectura y Análisis de Capacidad**](https://www.youtube.com/watch?v=IJIeDC9ll08)
 
@@ -89,7 +89,7 @@ _Nota: Dado que se debe evitar que el usuario se quede esperando a que sus video
      * [**Video de demostracion de Proyecto - API + Procesos asíncronos y Colecciones en Postman, Arquitectura y Análisis de Capacidad**](https://www.youtube.com/watch?v=IJIeDC9ll08)
 
 ## Despliegue y Sustentación
-* [Manual de configuración del entorno de desarrollo y despliegue]()
+* [Manual de configuración del entorno de desarrollo y despliegue](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Manual-de-Configuraci%C3%B3n-del-Entorno-de-Desarrollo-y-Despliegue)
 * [Video Sustentación Semanas 1 – 2: Entrega 1 Aplicaciones Web Escalables en un Entorno Tradicional](https://www.youtube.com/watch?v=IJIeDC9ll08)
 
 
