@@ -21,7 +21,7 @@ Apache JMeter, desarrollada en Java como una aplicación de código abierto, efe
 
 El entorno de prueba incluye:
 - **Infraestructura:** Inicialmente: Los contenedores se ejecutarán localmente y las pruebas se realizarán desde el mismo entorno local. 
-- **Hardware:** Equipo de uno de los miembros del equipo: Apple M1 Pro 16 GB en Memoria. 
+- **Hardware:** Equipo de uno de los miembros del equipo: Apple M1 Pro 16 GB en Memoria RAM. 
 - **Red:** Conectividad de alta velocidad para simular accesos concurrentes sin cuellos de botella de red. Cabe anotar que las primeras pruebas locales NO requerirán de red. 
 
 ### Criterios de Aceptación
