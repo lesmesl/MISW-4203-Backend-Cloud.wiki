@@ -57,10 +57,10 @@ La planificación se organiza en un Backlog consúltelo a través del siguiente 
 ## [Desarrollo e Implementación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
 * Aplicación web con funcionalidades básicas implementadas.
   * Backend REST desarrollado para la aplicación.
-    * [Código](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+    * [Código](https://github.com/lesmesl/MISW-4203-Backend-Cloud)
     * [Pagina WIKI Entrega 1: Backend REST + Procesamiento Asíncrono ](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
   * Procesos asíncronos para la edición de videos implementados.
-    * [Código](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+    * [Código](https://github.com/lesmesl/MISW-4203-Backend-Cloud)
     * [Pagina WIKI Entrega 1: Backend REST + Procesamiento Asíncrono](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
   * Configuración del entorno de desarrollo y despliegue en un servidor tradicional.
   * Documentación en Postman de la API REST
