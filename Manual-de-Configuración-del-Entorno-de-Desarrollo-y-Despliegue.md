@@ -1,6 +1,6 @@
 # Manual de Configuración del Entorno de Desarrollo y Despliegue
 
-A continuación se proporcionan instrucciones detalladas para configurar el entorno de desarrollo y despliegue para el proyecto utilizando tecnologías como Docker, RabbitMQ y PostgreSQL. Por lo tanto, se gestiona una configuración consistente y reproducible, facilitando así el desarrollo y la colaboración entre los miembros del equipo. El código fuente se encuentra disponible en el [repositorio de GitHub](https://github.com/lesmesl/MISW-4203-Backend-Cloud).
+A continuación se proporcionan instrucciones detalladas para configurar el entorno de desarrollo y despliegue para el proyecto utilizando tecnologías como Docker, RabbitMQ y PostgreSQL. Por lo tanto, se gestiona una configuración consistente y reproducible. El código fuente se encuentra disponible en el [repositorio de GitHub](https://github.com/lesmesl/MISW-4203-Backend-Cloud).
 
 ## Índice
 
