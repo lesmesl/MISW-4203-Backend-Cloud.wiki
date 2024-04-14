@@ -18,7 +18,7 @@
 * [Diseño de Arquitectura](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:--International-FPV-Drone-Racing-League-(IDRL))
 * [Código General de Aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main) 
 * [Sustentaciones en Video](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Sustentaciones-en-Video)
-* [Documentación PDF del Proyecto]()
+* [Documentos PDF del Proyecto](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Documentos-PDF-del-Proyecto--IDRL)
 
 
 ## Entregas del Proyecto
