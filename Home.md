@@ -16,30 +16,37 @@
 * [README](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/README.md)
 * [WIKI](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki) 
 * [Diseño de Arquitectura](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:--International-FPV-Drone-Racing-League-(IDRL))
-* [Código General de Aplicacion](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main) 
+* [Código General de Aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main) 
 * [Sustentaciones en Video](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Sustentaciones-en-Video)
-* [Documentación]()
-* [Projects]()
+* [Documentación PDF del Proyecto]()
+
 
 ## Entregas del Proyecto
 
 ## Semanas 1 – 2: Entrega 1 - Aplicaciones Web Escalables en un Entorno Tradicional
 
 ### Entregables:
-* Aplicación web con funcionalidades básicas implementadas.
-  * Backend REST desarrollado para la aplicación.
-    * [Código API.py](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/api.py)
-    * [Pagina WIKI Entrega 1: Backend REST + Procesamiento Asíncrono ](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
-  * Procesos asíncronos para la edición de videos implementados.
-    * [Código de ]()
-    * [Pagina WIKI Entrega 1: Backend REST + Procesamiento Asíncrono ](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
-  * [Documentación en Postman de la API REST](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Documentaci%C3%B3n-en-Postman-de-la-API-REST)
-    * [Código de Colecciones Postman](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/Flask%20API%20Collection.postman_collection.json)
-    * [Pagina WIKI Entrega 1: Documentación en Postman](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Documentaci%C3%B3n-en-Postman-de-la-API-REST)
-* [Arquitectura de la Aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:--International-FPV-Drone-Racing-League-(IDRL))
-  * [Documento E1 - Arquitectura de la Aplicación]()
-  * [Pagina Wiki E1- Arquitectura de la Aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:--International-FPV-Drone-Racing-League-(IDRL))
-* [Análisis de Capacidad](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-An%C3%A1lisis-de-Capacidad)
-  * [Documento E1 - Plan de Análisis de Capacidad]()
-  * [Pagina Wiki E1 - Plan de Análisis de Capacidad]()
+* **Aplicación web con funcionalidades básicas implementadas**.
+  * **Backend REST desarrollado para la aplicación**.
+    * [**Pagina WIKI Entrega 1: Backend REST + Procesamiento Asíncrono**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+    * [**Código API.py**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/api.py)
+    * [**Video de demostracion de Proyecto - API**](https://www.youtube.com/watch?v=IJIeDC9ll08)
+  * **Procesos asíncronos para la edición de videos implementados**.
+    * [**Página WIKI Entrega 1: Backend REST + Procesamiento Asíncrono**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+    * [**Código de API.py + Procesos asíncronos**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/api.py)
+    * [**Video de demostracion de Proyecto - API + Procesos asíncronos**](https://www.youtube.com/watch?v=IJIeDC9ll08)
+  * **Documentación en Postman de la API REST**
+    * [**Página WIKI Entrega 1: Documentación en Postman**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Documentaci%C3%B3n-en-Postman-de-la-API-REST)
+    * [**Código de Colecciones Postman: IDRL API.postman_collection.json**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/IDRL%20API.postman_collection.json)
+    * [**Código de Environment backend Cloud.postman_environment.json**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/Environment%20backend%20Cloud.postman_environment.json)
+    * [**Video de demostracion de Proyecto - API + Procesos asíncronos y Colecciones en Postman**](https://www.youtube.com/watch?v=IJIeDC9ll08)
+* **[Arquitectura de la Aplicación**
+  * [**Página Wiki E1- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:--International-FPV-Drone-Racing-League-(IDRL))
+  * [**Documento E1 - Arquitectura de la Aplicación**]()
+    * [**Video de demostracion de Proyecto - API + Procesos asíncronos y Colecciones en Postman, Arquitectura y Análisis de Capacidad **](https://www.youtube.com/watch?v=IJIeDC9ll08)
+* **Análisis de Capacidad**
+  * [**Pagina Wiki E1 - Plan de Análisis de Capacidad**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-An%C3%A1lisis-de-Capacidad)
+  * [**Documento E1 - Plan de Análisis de Capacidad**]()
+    * [**Video de demostracion de Proyecto - API + Procesos asíncronos y Colecciones en Postman, Arquitectura y Análisis de Capacidad **](https://www.youtube.com/watch?v=IJIeDC9ll08)
+
 * [Manual de configuración del entorno de desarrollo y despliegue]()
