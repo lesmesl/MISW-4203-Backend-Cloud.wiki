@@ -47,7 +47,8 @@ La planificación se organiza en un Backlog consúltelo a través del siguiente 
   * Diagramas
    - Vista Funcional: 
 
-<img width="946" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/8bd29062-e3bd-4509-8f09-bb4dce21709b">
+<img width="1054" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/78b516c6-ab82-43e4-9a8e-67de17aa9970">
+
 
 
    - Vista de Despliegue: 
