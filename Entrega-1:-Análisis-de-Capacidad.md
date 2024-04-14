@@ -9,7 +9,7 @@
 
 El plan de análisis de capacidad busca garantizar que la aplicación web, desarrollada para la International FPV Drone Racing League (IDRL), soporte la carga esperada sin sufrir degradación en su rendimiento.
 
-Para las pruebas de carga, el sistema establece que la capacidad máxima del video a procesar será de 100MB, mientras que el tamaño promedio de los videos oscilará entre 6 y 30MB.
+Para las pruebas de carga, el sistema establece que la capacidad máxima del video a procesar será de 100MB, mientras que el tamaño promedio de los videos oscilará entre 5,68MB y 23,6MB.
 
 ### Herramienta para Análisis de Capacidad
 
