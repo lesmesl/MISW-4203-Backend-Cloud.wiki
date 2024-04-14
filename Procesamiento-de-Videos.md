@@ -1,4 +1,4 @@
-# Informe de Procesamiento de Videos con Docker y FFmpeg
+# Informe de Procesamiento de Videos
 
 ## Visión General
 
