@@ -45,19 +45,14 @@ La planificación se organiza en un Backlog consúltelo a través del siguiente 
   * [Documento E1 - Arquitectura de la Aplicación]()
   * [Pagina Wiki E1- Arquitectura de la Aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:--International-FPV-Drone-Racing-League-(IDRL)#despliegue-y-sustentaci%C3%B3n)
   * Diagramas
-   - [Vista Funcional (Estilo Microservicios)]()
+   - Vista Funcional: 
 
 <img width="946" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/8bd29062-e3bd-4509-8f09-bb4dce21709b">
 
 
-   - [Vista de Despliegue]()
+   - Vista de Despliegue: 
 
 <img width="668" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/10b0403e-305b-4727-9343-b86ad3803150">
-
-
-
-   - [Vista de Información]()
-   - [Vista de Concurrencia]()
 
 ## [Desarrollo e Implementación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
 * Aplicación web con funcionalidades básicas implementadas.
