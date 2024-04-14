@@ -75,4 +75,4 @@ Todos los escenarios se validarán 3 veces con el fin de evitar sesgos estaciona
 - **Monitoreo de Rendimiento:** Validación con las herramientas del sistema y Jmeter
 
 
-### [Documento E1 - Plan de Análisis de Capacidad]()
+### [Documento E1 - Plan de Análisis de Capacidad.pdf](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/14972139/E1.-.Plan.de.Analisis.de.Capacidad.pdf)
