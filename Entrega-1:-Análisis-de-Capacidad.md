@@ -20,25 +20,26 @@ Apache JMeter, desarrollada en Java como una aplicación de código abierto, efe
 ### Entorno de Prueba
 
 El entorno de prueba incluye:
-- **Infraestructura:** Servidores basados en Amazon EC2 dentro de AWS Academy, configurados específicamente para este proyecto.
-- **Hardware:** Instancias con 8 vCPUs y 16GB de RAM.
-- **Red:** Conectividad de alta velocidad para simular accesos concurrentes sin cuellos de botella de red.
+- **Infraestructura:** Inicialmente: Los contenedores se ejecutarán localmente y las pruebas se realizarán desde el mismo entorno local. 
+- **Hardware:** Equipo de uno de los miembros del equipo: Apple M1 Pro 16 GB en Memoria. 
+- **Red:** Conectividad de alta velocidad para simular accesos concurrentes sin cuellos de botella de red. Cabe anotar que las primeras pruebas locales NO requerirán de red. 
 
 ### Criterios de Aceptación
 
 Las pruebas de estrés evaluarán activamente la capacidad de procesamiento, los tiempos de respuesta y la utilización de recursos del sistema. Estas métricas resultan críticas para diseñar y ejecutar experimentos que sean efectivos y exhaustivos:
 
-- **Capacidad de Procesamiento (Throughput):** Esta métrica mide la cantidad de trabajo que el sistema puede procesar en un periodo definido, como transacciones por minuto. El sistema determinará el número máximo de transacciones que puede manejar por unidad de tiempo con videos de 50MB y de 100MB. Se espera que el sistema sostenga un mínimo de 100 transacciones por segundo bajo estas condiciones.
-- **Tiempo de Respuesta (Response Time):** Mide el intervalo desde que el usuario inicia una transacción hasta que el sistema entrega una respuesta completa. Las pruebas se realizarán en dos series: una con videos de tamaño entre 6MB y 30MB, y otra con videos de 100MB. El sistema deberá mantener el tiempo de respuesta por debajo de los 3 segundos, incluso con una carga de hasta 1000 usuarios simultáneos.
-- **Utilización (Utilization):** Esta métrica indica el porcentaje de ocupación de recursos críticos del sistema como la CPU, memoria y operaciones de entrada/salida, en un momento dado. La CPU del sistema no excederá el 70% de su capacidad durante las pruebas de carga pico, asegurando capacidad suficiente para escalarse eficientemente sin comprometer el rendimiento.
+- **Capacidad de Procesamiento (Throughput):** Esta métrica mide la cantidad de trabajo que el sistema puede procesar en un periodo definido, como transacciones por minuto. El sistema determinará el número máximo de transacciones que puede manejar por unidad de tiempo con videos de de 5,68MB ([video_audio_drones.mp4](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/video_audio_drones.mp4)) el cuál se determina será el tamaño promedio para las pruebas de carga promedio y un video de 23,6MB (video_sin_audio_alargado.mp4
+) para una prueba más exhaustiva. En un ambiente local se determinará cuál es la capacidad máxima soportada por el sistema para procesar correctamente videos promedio, con esta información de base, se reejecutará la prueba con el video de 23,6MB. 
+- **Tiempo de Respuesta (Response Time):** Mide el intervalo desde que el usuario inicia una transacción hasta que el sistema entrega una respuesta completa. Las pruebas se realizarán en dos series: una con videos de tamaño entre 5MB y 24MB. Esta prueba busca determinar un tiempo promedio de respuesta que permita generar acuerdos de nivel de servicio. 
+- **Utilización (Utilization):** Esta métrica indica el porcentaje de ocupación de recursos críticos del sistema como la CPU, memoria y operaciones de entrada/salida, en un momento dado. Un consumo máximo de la CPU del sistema no excederá el 70% de su capacidad durante las pruebas de carga pico, asegurando capacidad suficiente para escalar eficientemente sin comprometer el rendimiento.
 
 ### Diseño de la Carga Efectiva
 
 #### Escenarios de prueba
 
 1. **Pruebas con un video de tamaño promedio:**
-   - **Objetivo:** Evaluar la capacidad de procesamiento, el tiempo de respuesta y la utilización con videos de 6MB y 50MB.
-   - **Metodología:** Cargar videos de 6MB y 50MB en la plataforma para medir tiempos de carga y procesamiento.
+   - **Objetivo:** Evaluar la capacidad de procesamiento, el tiempo de respuesta y la utilización con videos de 5MB y 24MB.
+   - **Metodología:** Cargar videos de 5MB y 24MB.en la plataforma para medir tiempos de carga y procesamiento.
    - **Métricas a Monitorear:** Throughput, tiempo de respuesta, y utilización de recursos.
 2. **Pruebas con un video de tamaño máximo:**
    - **Objetivo:** Evaluar el rendimiento del sistema con videos de 100MB para determinar si puede manejar cargas pesadas sin degradación.
@@ -71,16 +72,8 @@ Todos los escenarios se validarán 3 veces con el fin de evitar sesgos estaciona
 
 ### Parámetros de Configuración
 
-- **Configuración de JMeter:** Se configurarán varios thread groups en JMeter para simular diferentes niveles de carga, desde 100 hasta 1000 usuarios concurrentes.
-- **Monitoreo de Rendimiento:** Utilización de AWS y herramientas APM para monitorear la utilización de recursos en tiempo real.
-
-#### Infraestructura Requerida para las Pruebas
-
-- **Instancia de Cómputo:** Amazon EC2, seleccionada por su capacidad para escalar según las necesidades del proyecto.
-- **CPU:** Instancias con 8 vCPUs serán utilizadas para las pruebas.
-- **Memoria:** 16GB de RAM para asegurar la capacidad de manejo de las aplicaciones y los datos procesados.
-
-Utilizaremos una instancia de cómputo en Amazon EC2, configurada con capacidades adecuadas de CPU, memoria y disco, para ejecutar nuestras pruebas de carga. Esta infraestructura actuará como cliente simulado, generando la carga necesaria para evaluar el rendimiento de nuestra aplicación.
+- **Configuración de JMeter:** Se configurarán varios thread groups en JMeter para simular diferentes niveles de carga, desde 50 hasta 200 usuarios concurrentes. (Previamente se validó el sistema localmente y se encontró que según la configuración de concurrencia el sistema tiene puntos de fallo)
+- **Monitoreo de Rendimiento:** Validación con las herramientas del sistema y Jmeter
 
 
 ### [Documento E1 - Plan de Análisis de Capacidad]()
