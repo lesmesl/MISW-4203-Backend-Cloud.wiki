@@ -1,0 +1,17 @@
+# Documentación Páginas de la wiki del Proyecto  
+
+ * Páginas de la wiki de Documentación Semanas 1 – 2: Entrega 1 Aplicaciones Web Escalables en un Entorno Tradicional
+   * [**README**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/README.md)
+   * [**WIKI**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki) 
+   * **[Entrega 1: Arquitectura de la Aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Arquitectura-de-la-Aplicaci%C3%B3n:--International-FPV-Drone-Racing-League-(IDRL))**
+   * **[Entrega 1: Backend REST - Procesamiento Asíncrono: International FPV Drone Racing League (IDRL)](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)**
+   * **[Entrega 1: Análisis de Capacidad](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-An%C3%A1lisis-de-Capacidad)**
+   * **[Documentación en Postman de la API REST](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Documentaci%C3%B3n-en-Postman-de-la-API-REST)**
+   * **[Manual de Configuración del Entorno de Desarrollo y Despliegue](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Manual-de-Configuraci%C3%B3n-del-Entorno-de-Desarrollo-y-Despliegue)**
+   * **[Procesamiento de Videos](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Procesamiento-de-Videos)**
+
+
+ * Páginas de la wiki de Documentación Semana 3: Entrega 2 - Migración de una Aplicación Web a la Nube Pública
+ * Páginas de la wiki de Documentación Semanas 4 – 5: Entrega 3 - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública – Escalabilidad en la Capa Web
+ * Páginas de la wiki de Documentación Semana 6: Entrega 4 - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública – Escalabilidad en el Background
+ * Páginas de la wiki de Documentación 7 – 8: Entrega 5 - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública
