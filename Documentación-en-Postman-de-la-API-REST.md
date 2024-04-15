@@ -6,6 +6,8 @@ Se desarrolla una API REST para la plataforma web de la International FPV Drone 
 
 Para comenzar, es necesario importar la [**Colección de Postman: IDRL API.postman_collection.json**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/IDRL%20API.postman_collection.json) proporcionada, que contiene las definiciones y ejemplos de los endpoints de la API y el archivo de [**Environment**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/Environment%20backend%20Cloud.postman_environment.json). Puedes hacerlo descargando el archivo JSON de la colección y luego importándolo en Postman.
 
+Consulte el [**Workspace de Colecciones Postman: IDRL API**](https://www.postman.com/speeding-sunset-217733/workspace/public-idrl-api-uniandes/collection/5831053-9e42e5ab-53d2-4fc6-9081-d4d3a481e191)
+
 ## Endpoints de la API
 
 ### Crear Usuario
@@ -84,6 +86,7 @@ El entorno [**Environment backend Cloud**](https://github.com/lesmesl/MISW-4203-
 - **token**: Almacena el token de autenticación JWT para ser utilizado en las peticiones que requieren autenticación.
 
 ### Pruebas y Validaciones
+- [**Workspace de Colecciones Postman: IDRL API**](https://www.postman.com/speeding-sunset-217733/workspace/public-idrl-api-uniandes/collection/5831053-9e42e5ab-53d2-4fc6-9081-d4d3a481e191)
 - [**Script de Colecciones Postman: IDRL API.postman_collection.json**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/IDRL%20API.postman_collection.json)
 - [**Script de Environment backend Cloud.postman_environment.json**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/Environment%20backend%20Cloud.postman_environment.json)
 - [**Video de demostracion de Proyecto - API y Colecciones en Postman, Documentos y Repositorio**](https://www.youtube.com/watch?v=IJIeDC9ll08)
