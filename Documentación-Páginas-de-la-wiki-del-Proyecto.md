@@ -9,7 +9,8 @@
    * **[Documentación en Postman de la API REST](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Documentaci%C3%B3n-en-Postman-de-la-API-REST)**
    * **[Manual de Configuración del Entorno de Desarrollo y Despliegue](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Manual-de-Configuraci%C3%B3n-del-Entorno-de-Desarrollo-y-Despliegue)**
    * **[Procesamiento de Videos](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Procesamiento-de-Videos)**
-
+   * **[Sustentaciones en Videos](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Sustentaciones-en-Video)**
+   * **[Documentos PDF del Proyecto](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Documentos-PDF-del-Proyecto--IDRL)**
 
  * Páginas de la wiki de Documentación Semana 3: Entrega 2 - Migración de una Aplicación Web a la Nube Pública
  * Páginas de la wiki de Documentación Semanas 4 – 5: Entrega 3 - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública – Escalabilidad en la Capa Web
