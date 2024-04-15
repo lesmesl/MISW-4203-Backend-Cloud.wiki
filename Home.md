@@ -11,9 +11,9 @@
 
 Las reuniones de trabajo establecidas son:
 
-Martes: 8:00 p.m. Reunión Inicial
-Jueves: 8:00 p.m. Reunión de Seguimiento para cierre
-Sábado o Domingo: 8:00 p.m. Reunión Opcional para cierre
+* Martes: 8:00 p.m. Reunión Inicial
+* Jueves: 8:00 p.m. Reunión de Seguimiento para cierre
+* Sábado o Domingo: 8:00 p.m. Reunión Opcional para cierre
 El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo]().
 
 
