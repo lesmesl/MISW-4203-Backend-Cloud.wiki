@@ -1,11 +1,11 @@
-### Repositorios
+### Repositorio
 | Nombre                        | Ubicación (URL)                                                                    | Propósito                                        |
 |-------------------------------|-------------------------------------------------------------------------------------|--------------------------------------------------|
 | [MISW-4203-Backend-Cloud](https://github.com/lesmesl/MISW-4203-Backend-Cloud)               | https://github.com/lesmesl/MISW-4203-Backend-Cloud                                 | Backend para la aplicación web IDRL      |
 
 
 ### Flujo
-El Flujo de trabajo sera Gitflow.
+El Flujo de trabajo propuesto para las iteraciones futuras será Gitflow.
 
 ![image](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/d69f1503-fc57-4da1-a17b-ae1938ec2873)
 
@@ -16,8 +16,8 @@ El Flujo de trabajo sera Gitflow.
 | main                    | Rama principal del proyecto donde estará código fuente de la solución. |
 |release   | Esta rama contiene el paquete de funcionalidades listas para ser entregadas al cliente, aquí­ se pueden realizar ajustes menores a la funcionalidad, pruebas o documentación de código.   |
 | develop                 | Rama principal para integrar ramas temporales del proyecto donde estará código fuente de la solución. El Flujo de trabajo sera Gitflow. |
-| ramas de feature        |  feature/numero-de-ticket-nombre-de-la-HU formato a ser utilizado para cada rama de las historias de usuario a ser implementadas. Por ejemplo: feature/08-XXXXX. El nombre de cada rama debe ser escrito sin usar mayúsculas. Estas ramas serán temporales hasta que sean incluidas en la rama main. |
-|ramas de bug             |  proveniente del master bugfix/numero-de-ticket-del-bug formato a ser utilizado para cada rama que resuelvan un bug. Por ejemplo: bugfix/17-revision-bug-XXXX. El nombre de cada rama debe ser escrito sin usar mayúsculas. Estas ramas serán temporales hasta que sean incluidas en la rama main.                                                      |
+| ramas de feature        |  feature/numero-de-ticket-nombre-de-la-tarea formato a ser utilizado para cada rama de las historias de usuario a ser implementadas. Por ejemplo: feature/05-XXXXX. El nombre de cada rama debe ser escrito sin usar mayúsculas. Estas ramas serán temporales hasta que sean incluidas en la rama main. |
+|ramas de bug             |  proveniente del master bugfix/numero-de-ticket-del-bug formato a ser utilizado para cada rama que resuelvan un bug. Por ejemplo: bugfix/10-revision-bug-XXXX. El nombre de cada rama debe ser escrito sin usar mayúsculas. Estas ramas serán temporales hasta que sean incluidas en la rama main.                                                      |
 
 
 ### Acuerdos
@@ -32,5 +32,6 @@ Indicar los acuerdos del equipo para uso de los repositorios y ramas. Incluir ac
 | Realizar Commits | Cada desarrollador | Se debe realizar un commit por cada caso de prueba y se debe generar otro commit con la lógica que dicha prueba pase satisfactoriamente. | Máquina local |
 | Publicar cambios | Cada desarrollador | Cuando se crea un commit se debe subir al repositorio remoto | Máquina local |
 | Mezclar cambios | Cada desarrollador | Cuando se finaliza un desarrollo se debe crear una “pull request” para posteriormente integrar dichos cambios a develop.  El proceso de integración debe hacerse siguiendo la modalidad “squash and merge”. En caso tal se requiere de mezclar los cambios se realizaran de acuerdo a las necesidades del equipo para continuar con el desarrollo, resolviendo cualquier situación. | Máquina local |
+| Desarrollo de Tareas Urgentes de acuerdo a capacidades | Equipo desarrollador | En caso de que se requiera el desarrollo urgente de una tarea, uno o dos desarrolladores se encargarán de esta. Se concentrarán exclusivamente en la tarea hasta su finalización. Una vez completada, se realizará una socialización con el resto del equipo para informar y discutir los detalles y resultados del desarrollo urgente. | Máquina local |
 | Eliminar ramas | Cada desarrollador | Al finalizar el desarrollo de una historia de usuario y luego de ser aprobado e integrado en la rama principal, las ramas temporales remotas no deben ser eliminadas. | Máquina local |
 
