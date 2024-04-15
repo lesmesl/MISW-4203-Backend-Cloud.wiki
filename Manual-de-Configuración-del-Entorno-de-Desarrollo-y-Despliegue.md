@@ -70,29 +70,6 @@ https://medium.com/@ahmadsalahuddeen6017/how-to-resolve-high-ram-usage-by-vmmem-
         "video_id": video.id
     }
 ```
-### Archivo .env
-```json
-SSL_CONNECTION=0
-URI='amqp://admin:admin@localhost:5672'
-CIPHER_KEY='ECDHE+AESGCM:!ECDSA'
-
-PREFETCH_COUNT=1
-PRODUCER_QUEUE=videoPublishQueue
-EXCHANGE_QUEUE=videoExchange
-ROUTING_KEY=videoKey
-
-MAX_CONSUMER_RETRIES = 2
-RETRY_DELEY_CONSUMER = 5
-MAX_CONNECTION_RETRIES = 2
-RETRY_DELAY_CONNECTION = 1
-MAX_PUBLISH_RETRIES = 2
-RETRY_DELAY_PUBLISH = 1
-```
 
 ### Lista de videos verticales
 https://www.pexels.com/video/a-woman-busy-writing-on-a-paper-4778723/
-
-
-
-
-
