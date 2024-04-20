@@ -59,4 +59,63 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
 * [**Manual de configuración del entorno de desarrollo y despliegue**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Manual-de-Configuraci%C3%B3n-del-Entorno-de-Desarrollo-y-Despliegue)
 
 
-## Semanas 3: Entrega 2 - 
+## Semanas 3: Entrega 2 - Despliegue Básico en la Nube - Migración de la Aplicación Web a la Nube Pública en GCP
+
+### Actividades Previas - Backend:
+* **Aplicación web con funcionalidades básicas implementadas**
+  * **Backend REST desarrollado para la aplicación**.
+    * [**Pagina WIKI Entrega 1: Backend REST + Procesamiento Asíncrono**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+    * [**Código API.py**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/api.py)
+    * [**Página WIKI Entrega 1: Documentación en Postman**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Documentaci%C3%B3n-en-Postman-de-la-API-REST)
+     * [**Video de demostracion de Proyecto - API + Procesos asíncronos y Colecciones en Postman, Arquitectura y Análisis de Capacidad**](https://www.youtube.com/watch?v=IJIeDC9ll08)
+
+### Entregables Semana 3:
+* **Migración de la Aplicación a la Nube**
+  * **Actividades requeridas para la migración inicial de la aplicación**
+    * [**Pagina de la wiki Entrega 2: Despliegue Básico en la Nube ‐ Migración de la Aplicación Web a la Nube Pública en GCP**]()
+       * [**Despliegue del componente web, el worker y el sistema de almacenamiento de archivos en tres instancias de cómputo diferentes (máquinas virtuales)**]()
+         * [Instalación, configuración y ejecución de todas las dependencias y herramientas requeridas para desplegar la aplicación web en primera instancia de GCP - **Web Server**]()
+         * [Instalación, configuración y ejecución del componente **worker** que procesa los archivos en segunda instancia de GCP]()
+         * [Instalación, configuración y ejecución de un sistema de archivos de red (NFS) en tercera instancia GCP - **File Server**]()
+       * [**Configuración del servicio Cloud SQL para administrar la base de datos de la aplicación web**]()
+       * [**Aplicación web con requerimientos funcionales del proyecto**]()
+       * [**Video**]()
+
+  * **Formatos entregables de las Actividades realizadas de la migración a la nube de la Semana 3**
+       * [**Aplicación desplegada y en ejecución sobre GCP - Semana 3**]()
+       * [**Documentación de la aplicación, con el conjunto de instrucciones necesarias para su ejecución - Semana 3**]()
+       * [**Release del código fuente - Semana 3**]()
+       * [**Documentación - Semana 3**]() 
+
+* **Arquitectura de la Aplicación**
+    * [**Página Wiki E2- Arquitectura de la Aplicación**]()
+       * [Arquitectura refinada de la aplicación]()
+       * [Conclusiones derivadas de las pruebas de estrés ejecutadas]()
+       * [Consideraciones adicionales para continuar escalando la aplicación]()
+       * [Modificaciones de las características de los recursos empleados]()
+       * [Limitaciones del desarrollo realizado]()
+    * [**E2 - Arquitectura de la Aplicación.pdf**]()
+    * [**Video**]()
+
+
+* **Análisis de Capacidad**
+
+  * **Ajuste del documento del plan de análisis de capacidad**
+     * [**Pagina Wiki E1 - Ajuste del Plan de Análisis de Capacidad**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-An%C3%A1lisis-de-Capacidad)
+     * [**Ajuste E1 - Plan de Análisis de Capacidad.pdf**]()
+
+  * **Ejecución pruebas de estrés sobre el modelo de despliegue Semana 3**
+     * [**Pagina Wiki E2 - Análisis de Capacidad**]()
+       * [Ejecución Pruebas de estrés sobre el modelo Local]()
+       * [Ejecución Pruebas de estrés sobre el modelo de despliegue]()
+       * [Escenarios y los resultados de las pruebas de estrés]()
+         * [Pruebas de estrés, análisis y documentación - Escenario 1]()
+         * [Pruebas de estrés, análisis y documentación - Escenario 1]()
+       * [Análisis y Resultados de las pruebas de estrés]()
+       * [Cuellos de botella que afectan el desempeño de la aplicación]()
+     * [**E2 - Análisis de Capacidad.pdf**]()
+     * [**Video de Prueba de atributos - 1**]()
+     * [**Video de Prueba de atributos - 2**]()
+
+* [**Manual de Migración de la Aplicación y despliegue**]()
+* [**Manual de configuración del entorno de desarrollo y despliegue Entorno local**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Manual-de-Configuraci%C3%B3n-del-Entorno-de-Desarrollo-y-Despliegue)
