@@ -72,7 +72,7 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
 ### Entregables Semana 3:
 * **Migración de la Aplicación a la Nube**
   * **Actividades requeridas para la migración inicial de la aplicación**
-    * [**Pagina de la wiki Entrega 2: Despliegue Básico en la Nube ‐ Migración de la Aplicación Web a la Nube Pública en GCP**]()
+    * [**Pagina de la wiki Entrega 2: Despliegue Básico en la Nube ‐ Migración de la Aplicación Web a la Nube Pública en GCP**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-Despliegue-B%C3%A1sico-en-la-Nube-%E2%80%90-Migraci%C3%B3n-de-la-Aplicaci%C3%B3n-Web-a-la-Nube-P%C3%BAblica-en-GCP)
        * [**Despliegue del componente web, el worker y el sistema de almacenamiento de archivos en tres instancias de cómputo diferentes (máquinas virtuales)**]()
          * [Instalación, configuración y ejecución de todas las dependencias y herramientas requeridas para desplegar la aplicación web en primera instancia de GCP - **Web Server**]()
          * [Instalación, configuración y ejecución del componente **worker** que procesa los archivos en segunda instancia de GCP]()
@@ -88,7 +88,7 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
        * [**Documentación - Semana 3**]() 
 
 * **Arquitectura de la Aplicación**
-    * [**Página Wiki E2- Arquitectura de la Aplicación**]()
+    * [**Página Wiki E2- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
        * [Arquitectura refinada de la aplicación]()
        * [Conclusiones derivadas de las pruebas de estrés ejecutadas]()
        * [Consideraciones adicionales para continuar escalando la aplicación]()
@@ -105,7 +105,7 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
      * [**Ajuste E1 - Plan de Análisis de Capacidad.pdf**]()
 
   * **Ejecución pruebas de estrés sobre el modelo de despliegue Semana 3**
-     * [**Pagina Wiki E2 - Análisis de Capacidad**]()
+     * [**Pagina Wiki E2 - Análisis de Capacidad**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-An%C3%A1lisis-de-capacidad)
        * [Ejecución Pruebas de estrés sobre el modelo Local]()
        * [Ejecución Pruebas de estrés sobre el modelo de despliegue]()
        * [Escenarios y los resultados de las pruebas de estrés]()
