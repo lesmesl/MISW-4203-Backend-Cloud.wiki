@@ -27,27 +27,27 @@ Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos d
 - **Utilización (Utilization)**: Se observó la ocupación de recursos críticos del sistema, asegurando que el consumo máximo de la CPU no excediera el 70% durante las pruebas de carga pico.
 
 
-### Escenarios de Pruebas
+## Escenarios de Pruebas
 
-#### Escenario 1: Carga de videos
+### Escenario 1: Carga de videos
 
-#### Escenario 2: Consulta de Videos 
+### Escenario 2: Consulta de Videos 
 
 
-### Metodología de las Pruebas
+## Metodología de las Pruebas
 Se utilizaron diversas configuraciones de JMeter para simular diferentes niveles de carga, desde 10 hasta 600 usuarios concurrentes, verificando el rendimiento del sistema en cada escenario.
 
 
-### Ejecución de pruebas de Estrés 
+## Ejecución de pruebas de Estrés 
 
-####  Pruebas de Estrés sobre el Modelo Local 
-Pruebas de estrés, análisis y documentación - Escenario 1
-Pruebas de estrés, análisis y documentación - Escenario 2
+###  Pruebas de Estrés sobre el Modelo Local 
+- Pruebas de estrés, análisis y documentación - Escenario 1
+- Pruebas de estrés, análisis y documentación - Escenario 2
 
-####  Pruebas de Estrés sobre el Modelo de Despliegue  
+### Pruebas de Estrés sobre el Modelo de Despliegue  
 
-Pruebas de estrés, análisis y documentación - Escenario 1
-Pruebas de estrés, análisis y documentación - Escenario 2
+- Pruebas de estrés, análisis y documentación - Escenario 1
+- Pruebas de estrés, análisis y documentación - Escenario 2
 
 ## Análisis y Resultados de las pruebas de estrés
 
