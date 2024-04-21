@@ -12,10 +12,12 @@ Apache JMeter, una aplicación de código abierto desarrollada en Java, se emple
 
 ## Entorno de Prueba
 El entorno de prueba consistió en:
-- **Infraestructura**: Ejecución de contenedores localmente, con pruebas realizadas desde el mismo entorno local.
+- **Infraestructura**: Ejecución de contenedores localmente, con pruebas realizadas desde el mismo entorno local e instancia de cómputo independiente en la nube. 
 - **Hardware**: Utilización de un equipo con Apple M1 Pro y 16 GB en Memoria RAM.
 - **Red**: Conexión de alta velocidad utilizada para simular accesos concurrentes, sin requerimiento de red para las pruebas locales iniciales.
 - **Pruebas con Videos de Tamaño Promedio**: Se evaluó la capacidad de procesamiento y el tiempo de respuesta con cargas de videos entre 5MB. 
+- **Restricciones del Escenario** : Los archivos de video durante las pruebas deben tener una relación de aspecto distinta a 16:9 y una duración mínima especificada.
+
 
 ## Criterios de Aceptación
 Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos de respuesta y la utilización de recursos del sistema, enfocándose en:
@@ -24,22 +26,52 @@ Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos d
 - **Tiempo de Respuesta (Response Time)**: Se determinó el tiempo promedio que tarda el sistema en responder durante la carga de videos de 5MB.
 - **Utilización (Utilization)**: Se observó la ocupación de recursos críticos del sistema, asegurando que el consumo máximo de la CPU no excediera el 70% durante las pruebas de carga pico.
 
-## Resultados de las Pruebas de Carga
 
-### Escenarios de Prueba
+### Escenarios de Pruebas
 
 #### Escenario 1: Carga de videos
-- Se centraron las pruebas en la carga y edición de videos con una relación de aspecto no estándar y duraciones mínimas, evaluando cómo afectan estas condiciones al rendimiento del sistema.
-- Los resultados indicaron un throughput satisfactorio y tiempos de respuesta dentro de los límites aceptables para un acuerdo de nivel de servicio.
 
-##### Escenario 2: Consulta de Videos 
+#### Escenario 2: Consulta de Videos 
 
 
 ### Metodología de las Pruebas
 Se utilizaron diversas configuraciones de JMeter para simular diferentes niveles de carga, desde 10 hasta 600 usuarios concurrentes, verificando el rendimiento del sistema en cada escenario.
 
+
+### Ejecución de pruebas de Estrés 
+
+####  Pruebas de Estrés sobre el Modelo Local 
+Pruebas de estrés, análisis y documentación - Escenario 1
+Pruebas de estrés, análisis y documentación - Escenario 2
+
+####  Pruebas de Estrés sobre el Modelo de Despliegue  
+
+Pruebas de estrés, análisis y documentación - Escenario 1
+Pruebas de estrés, análisis y documentación - Escenario 2
+
+## Análisis y Resultados de las pruebas de estrés
+
+
+### Gráficas 
+Comportamiento del sistema a medida que se incrementa el número de usuarios 
+
+### Tabla 
+Número máximo de archivos procesados por unidad de tiempo
+Número de usuarios atendidos por unidad de tiempo,
+
+
+## Cuellos de botella que afectan el desempeño de la aplicación
+
+Identificamos los cuellos de botella que afectan el rendimiento de la aplicación, como la capacidad de la instancia de base de datos para manejar transacciones.
+
+- Cuántas transacciones soporta la instancia de base de datos seleccionada
+- Cuántas transacciones soporta las instancia 
+
 ## Ratificación de Resultados
 Los resultados de cada escenario se validaron tres veces para asegurar consistencia y evitar sesgos estacionales.
 
 ## Conclusiones
-Las pruebas demostraron que la infraestructura actual puede soportar la carga esperada sin sufrir degradación en el rendimiento, cumpliendo con los requisitos del sistema para la International FPV Drone Racing League (IDRL). Se recomienda continuar con el monitoreo y ajuste de la capacidad según sea necesario para futuras expansiones o incrementos en la demanda del usuario.
+Las pruebas demostraron que la infraestructura actual puede soportar la carga esperada sin sufrir degradación en el rendimiento, cumpliendo con los requisitos del sistema para la International FPV Drone Racing League (IDRL). Se recomienda continuar con el ajuste de la capacidad según sea necesario para futuras expansiones o incrementos en la demanda del usuario.
+
+
+## Documentación Relacionada 
