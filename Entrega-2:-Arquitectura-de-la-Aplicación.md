@@ -46,26 +46,28 @@ _Nota: Dado que se debe evitar que el usuario se quede esperando a que sus video
 
 ## Arquitectura de la Solución
 
-### [Diseño de la Arquitectura Inicial](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Arquitectura-de-la-Aplicaci%C3%B3n:--International-FPV-Drone-Racing-League-(IDRL))
-   * Diagramas de Arquitectura Inicial 
-    * [Vista Funcional](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/78b516c6-ab82-43e4-9a8e-67de17aa9970)
-    * [Vista Despliegue](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/10b0403e-305b-4727-9343-b86ad3803150)
+#### [**Diseño de la Arquitectura Inicial Semana 1-2**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Arquitectura-de-la-Aplicaci%C3%B3n:--International-FPV-Drone-Racing-League-(IDRL))
+  * [**Página Wiki E1- Arquitectura de la Aplicación Semana 1-2**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Arquitectura-de-la-Aplicaci%C3%B3n:--International-FPV-Drone-Racing-League-(IDRL))
+  * **Arquitectura Inicial Semana 1-2** 
+   * [Vista Funcional - Semana 1-2](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/78b516c6-ab82-43e4-9a8e-67de17aa9970)
+   * [Vista Despliegue - Semana 1-2](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/10b0403e-305b-4727-9343-b86ad3803150)
 
-### [Diseño de la Arquitectura Semana 3]()
-    * [**Página Wiki E2- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
-       * [Arquitectura refinada de la aplicación]()
-       * [Conclusiones derivadas de las pruebas de estrés ejecutadas]()
-       * [Consideraciones adicionales para continuar escalando la aplicación]()
-       * [Modificaciones de las características de los recursos empleados]()
-       * [Limitaciones del desarrollo realizado]()
-    * [**E2 - Arquitectura de la Aplicación.pdf**]()
-    * [**Video**]()
+### [Diseño de la Arquitectura Semana 3](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
+   * [**Página Wiki E2- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
+      * [Arquitectura refinada de la aplicación]()
+      * [Conclusiones derivadas de las pruebas de estrés ejecutadas]()
+      * [Consideraciones adicionales para continuar escalando la aplicación]()
+      * [Modificaciones de las características de los recursos empleados]()
+      * [Limitaciones del desarrollo realizado]()
+   * [**E2 - Arquitectura de la Aplicación.pdf**]()
+   * [**Video**]()
 
 
 
-#### Arquitectura refinada de la aplicación  
-    * [Vista Funcional]()
-    * [Vista Despliegue]()
+### Arquitectura refinada de la aplicación Semana 3
+   
+  * [Vista Funcional - Semana 3]()
+  * [Vista Despliegue - Semana 3]()
 
 
 ##  Desarrollo e Implementación
