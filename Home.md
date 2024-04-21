@@ -88,7 +88,7 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
        * [**Documentación - Semana 3**]() 
 
 * **Arquitectura de la Aplicación**
-    * [**Página Wiki E2- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
+    * [**Página Wiki E2- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-Arquitectura-de-la-Aplicaci%C3%B3n)
        * [Arquitectura refinada de la aplicación]()
        * [Conclusiones derivadas de las pruebas de estrés ejecutadas]()
        * [Consideraciones adicionales para continuar escalando la aplicación]()
