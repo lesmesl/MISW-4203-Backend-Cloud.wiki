@@ -1,4 +1,4 @@
-# Analisis de Caso Practico: Kluvin Apteeki - Caso de una farmacia en Finlandia
+# Análisis de Caso Práctico: Kluvin Apteeki - Caso de una farmacia en Finlandia
 
 El caso destaca cómo los sistemas AIS basados en la nube permiten una distribución más eficiente del trabajo entre el contador y la empresa cliente, facilitando que múltiples partes trabajen simultáneamente sobre los datos en tiempo real. Esto representa una oportunidad para que los negocios, como la farmacia de Pia, optimicen sus procesos contables y posiblemente externalicen algunas tareas para concentrarse mejor en sus competencias centrales.
 
