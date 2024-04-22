@@ -91,21 +91,6 @@ Ilustración de resultados:
 <img width="1070" alt="Pasted Graphic 98" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/497ec92d-71db-4a6b-a806-3fdc70361da2">
 
 
-
-Configuración de concurrencia:
-
-<img width="316" alt="Thread Properties" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/8d4f3c94-2985-4f3d-843e-7a8d27af6c3c">
-
-Resultados
-
-<img width="1312" alt="Pasted Graphic 95" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/37c335aa-431c-41df-b294-6dde96d822b5">
-
-<img width="1207" alt="Pasted Graphic 97" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/801a6589-5079-4bd5-bbab-c9473c45b3dc">
-
-<img width="1070" alt="Pasted Graphic 98" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/77c19899-3003-4833-b011-01045badc2ac">
-
-<img width="281" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/3e23c44d-270a-472b-98ac-1c94ca2b1067">
-
 El sistema atendió 2,4 transacciones por segundo, que es mayor que el de los experimentos anteriores y tuvo un tiempo de respuesta promedio de 5100 ms cerca de 300ms más que en el experimento2 y cerca de 600ms más que el 1. Así mismo, procesaron 5.28 archivos por minuto, una reducción de cerca de 1 archivo menos por minuto en referencia del experimento 1.  No se presentó ningún error atendiendo las peticiones ni en el consumo recursos.  Hasta el momento podemos concluir que los tiempos de respuesta son estables/predecibles y conforme aumentamos la concurrencia impactamos negativamente el tiempo de respuesta, lo anterior es válido dado que el sistema sujeto a prueba se ejecuta en una infraestructura estática. Así mismo evidenciamos que el número de archivos que el sistema puede procesar por minuto se reduce. En este punto es relevante destacar que el worker atiende una petición de conversión a la vez de tal manera que a mayor frecuencia en la solicitud de conversiones por parte de usuario final, mayor será el tiempo de respuesta total, este particular nuevamente debido al deployment que estamos utilizando, un escenario de optimización consiste en contar con varios workers que atiendan las peticiones de la cola conforme vayan llegando.
 
 Experimento 4: 
