@@ -9,7 +9,6 @@ Los resultados y análisis de una serie de pruebas de estrés diseñadas para ev
 - **Infraestructura de Pruebas**: Despliegue en contenedores en un entorno local con escalado en la nube simulado para pruebas de carga.
 - **Configuraciones de JMeter**: Diversas configuraciones de usuarios concurrentes.
 
-
 ## Ejecución de Pruebas de Estrés sobre el Modelo Local
 
 ### Objetivo
@@ -79,8 +78,6 @@ Evaluar la capacidad en un entorno que simula producción con carga de red real.
 - **Capacidad de Escalado**: Adecuada hasta usuarios, luego degrada.
 - **Recursos Utilizados**: Alta utilización de CPU durante picos.
 
-
-
 # Análisis General de Resultados de los Experimentos de Estrés
 
 En el desarrollo de las pruebas de estrés para la plataforma de la International FPV Drone Racing League (IDRL), se han llevado a cabo varios experimentos para evaluar la capacidad de la aplicación y su infraestructura de soportar diferentes niveles de carga. A continuación, se presenta un análisis detallado de los resultados obtenidos en cada experimento, destacando los tiempos de respuesta, tasas de éxito, latencia, bytes enviados y recibidos, y throughput.
@@ -120,6 +117,6 @@ A partir de los resultados obtenidos, se identificaron varios cuellos de botella
 ## Ratificación de Resultados
 Los resultados se validaron en múltiples ejecuciones para asegurar consistencia y minimizar sesgos.
 
-## Recomendaciones y Conclusión
+## Recomendaciones y Conclusión de la Etapa Inicial 
 
 Para próximos experimentos se recomienda realizar  ajustes en la configuración del servidor y optimizar el manejo de la concurrencia para mejorar el rendimiento. Asimismo, es esencial incorporar una herramienta de monitoreo en tiempo real para observar el uso de CPU, memoria, y red durante los experimentos futuros, lo que permitirá hacer ajustes proactivos y prevenir la degradación del rendimiento bajo cargas altas.
