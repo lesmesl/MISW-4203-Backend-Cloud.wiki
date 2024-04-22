@@ -31,6 +31,10 @@ Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos d
 
 ### Escenario 1: Carga de videos
 
+Vidoe explicativo: https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EWymiLr8sdpOkaJpT0UO60UB7CQ332wuCZSbC4XtM3SBdA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=EtwnG5
+
+
+
 ### Escenario 2: Consulta de Videos 
 
 
