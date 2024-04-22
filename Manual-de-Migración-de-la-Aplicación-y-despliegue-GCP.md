@@ -19,7 +19,7 @@ Para el proyecto International FPV Drone Racing League (IDRL), después de desar
 
 
 ## Detalle y Paso a Paso
-[Detalle y paso a paso](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15056679/Migrando.Proyecto.a.GCP.pdf)
+[**Detalle y paso a paso**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15056679/Migrando.Proyecto.a.GCP.pdf)
 
 ## Paso 1: Configuración del Proyecto en GCP 
 
