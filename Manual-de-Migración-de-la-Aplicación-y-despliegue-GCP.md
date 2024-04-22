@@ -17,6 +17,8 @@ Para el proyecto International FPV Drone Racing League (IDRL), después de desar
   - Para levantar el proyecto localmente realice los pasos del manual de configuracion en la [rama local](https://github.com/lesmesl/MISW-4203-Backend-Cloud/tree/feat/local) 
   - Para levantar el proyecto en GCP realice los pasos del manual de configuracion en la [rama/gcp-migration](https://github.com/lesmesl/MISW-4203-Backend-Cloud/tree/feat/gcp-migration) o en [rama main](https://github.com/lesmesl/MISW-4203-Backend-Cloud/tree/main) 
 
+
+## Detalle y Paso a Paso
 [Detalle y paso a paso](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15056679/Migrando.Proyecto.a.GCP.pdf)
 
 ## Paso 1: Configuración del Proyecto en GCP 
