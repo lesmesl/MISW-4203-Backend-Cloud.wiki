@@ -27,98 +27,82 @@ Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos d
 - **Utilización (Utilization)**: Se observó la ocupación de recursos críticos del sistema, asegurando que el consumo máximo de la CPU no excediera el 70% durante las pruebas de carga pico.
 
 
-## Escenarios de Pruebas y Ejecución de pruebas de Estrés
+# Escenarios de Pruebas y Ejecución de pruebas de Estrés
 
-### Escenario 1: Carga de videos Local
+## Escenario 1: Carga de videos Local
 
 [Archivo JMX para JMeter](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/ERDaEjy1PPNJuyncFd8P0VgBHHd7WUsKvweJbnYV7PjZ_Q?e=oUrpUg)
 
 
-**Experimento 1:**
+### **Experimento 1:**
 [Video ilustrativo](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EWymiLr8sdpOkaJpT0UO60UB7CQ332wuCZSbC4XtM3SBdA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=EtwnG5)
 
-Configuración de concurrencia: 
+- **Configuración de concurrencia**: 
 
 <img width="265" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/b0638a91-6a77-4714-99be-17850198ce0e">
 
-Ilustración de resultados: 
+* Ilustración de resultados: 
+  * <img width="1312" alt="Pasted Graphic 87" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/297a6c12-93b5-4733-bc84-037f41bb3f01">
+  * <img width="1203" alt="Pasted Graphic 88" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/7c388ccf-81b4-4b65-8ec1-86a938c608db">
+  * <img width="1064" alt="Pasted Graphic 90" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/0c2ad4c9-ae42-4fa4-9bf0-520fe3af0580">
+  * <img width="271" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/ed4209ca-9b24-4916-8021-8a86842dfddd">
 
-<img width="1312" alt="Pasted Graphic 87" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/297a6c12-93b5-4733-bc84-037f41bb3f01">
-
-<img width="1203" alt="Pasted Graphic 88" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/7c388ccf-81b4-4b65-8ec1-86a938c608db">
-
-<img width="1064" alt="Pasted Graphic 90" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/0c2ad4c9-ae42-4fa4-9bf0-520fe3af0580">
-
-<img width="271" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/ed4209ca-9b24-4916-8021-8a86842dfddd">
-
-El sistema atendió 2.2 transacciones por segundo y tuvo un tiempo de respuesta promedio de 4542 ms. Así mismo, procesó 6 archivos por minuto. No se presentó ningún error en el consumo de recursos. 
+- **Conclusión**: El sistema atendió 2.2 transacciones por segundo y tuvo un tiempo de respuesta promedio de 4542 ms. Así mismo, procesó 6 archivos por minuto. No se presentó ningún error en el consumo de recursos. 
 
 
-**Experimento 2:** [Video ilustrativo 1](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ER8hRpsWIVpBnNRb_61JedIBZp8Fj2IV9N8VT_w3Z9NUGg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=693ErO). [Video ilustrativo 2](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EaRRtknXbk9Ho8KA1NlvE1UBhdFNMQw8oKoBEkcLfuhBuA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=OABY29)
+### **Experimento 2:** 
+
+* [Video ilustrativo 1](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ER8hRpsWIVpBnNRb_61JedIBZp8Fj2IV9N8VT_w3Z9NUGg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=693ErO). 
+* [Video ilustrativo 2](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EaRRtknXbk9Ho8KA1NlvE1UBhdFNMQw8oKoBEkcLfuhBuA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=OABY29)
 
 
-Configuración de concurrencia: 
+- **Configuración de concurrencia**: 
 
-<img width="327" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/2a6d23a0-3bd8-460e-91f3-cd9a2346c349">
+  * <img width="327" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/2a6d23a0-3bd8-460e-91f3-cd9a2346c349">
 
-Ilustración de resultados: 
+* Ilustración de resultados: 
+  * <img width="1312" alt="Pasted Graphic 93" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/4cf66107-b071-448b-839e-2187a0ef14a6">
+  * <img width="1202" alt="Pasted Graphic 91" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/5410267c-0adc-4edb-b3e8-8d09f6b688c3">
+  * <img width="272" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/466449e6-b3f5-4060-ab3d-99ac4dad30bd">
+  * <img width="748" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/bb5ea5d4-43ba-4510-bfae-22760310ce64">
 
-<img width="1312" alt="Pasted Graphic 93" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/4cf66107-b071-448b-839e-2187a0ef14a6">
+* **Conclusión**: El sistema atendió 2 transacciones por segundo y tuvo un tiempo de respuesta promedio de 4858 ms cerca de 300ms más que en el experimento1. Así mismo, procesaron 5.96 archivos por minuto. No se presentó ningún error atendiendo las peticiones ni en el consumo recursos. 
 
-<img width="1202" alt="Pasted Graphic 91" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/5410267c-0adc-4edb-b3e8-8d09f6b688c3">
+### **Experimento 3**  
+* [Video ilustrativo](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EYOlB-U8YRhBg-RgB6NoIVEBQy3zH8tOsia5ftN7ddzUgw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Hlm2Dl)
 
-<img width="272" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/466449e6-b3f5-4060-ab3d-99ac4dad30bd">
-
-￼
-<img width="748" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/bb5ea5d4-43ba-4510-bfae-22760310ce64">
-
-El sistema atendió 2 transacciones por segundo y tuvo un tiempo de respuesta promedio de 4858 ms cerca de 300ms más que en el experimento1. Así mismo, procesaron 5.96 archivos por minuto. No se presentó ningún error atendiendo las peticiones ni en el consumo recursos. 
-
-**Experimento 3**  [Video ilustrativo](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EYOlB-U8YRhBg-RgB6NoIVEBQy3zH8tOsia5ftN7ddzUgw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Hlm2Dl)
-
-Configuración de concurrencia: 
-
-<img width="316" alt="Thread Properties" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/aaf7fb0d-9f7e-491d-a8c3-2c5e0dfcd80b">
+* Configuración de concurrencia: 
+   * <img width="316" alt="Thread Properties" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/aaf7fb0d-9f7e-491d-a8c3-2c5e0dfcd80b">
 
 
-Ilustración de resultados: 
+* Ilustración de resultados: 
 
 <img width="1312" alt="Pasted Graphic 95" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/21e8ed02-b9f6-4b45-9444-a8cdfaa504cc">
-
-
 <img width="1207" alt="Pasted Graphic 97" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a02356ee-48fd-4063-9734-c7dd3ea9a94b">
-
 <img width="1070" alt="Pasted Graphic 98" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/497ec92d-71db-4a6b-a806-3fdc70361da2">
-
 <img width="285" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/db53be9e-b5db-48d0-8010-c4bb9447d7d8">
 
+- Conclusión: El sistema atendió 2 transacciones por segundo y tuvo un tiempo de respuesta promedio de 5100 ms cerca de 300ms más que en el experimento2 y cerca de 600ms más que el 1. Así mismo, procesaron 5.28 archivos por minuto, una reducción de cerca de 1 archivo menos por minuto en referencia del experimento 1.  No se presentó ningún error atendiendo las peticiones ni en el consumo recursos.  Hasta el momento podemos concluir que los tiempos de respuesta son estables/predecibles y conforme aumentamos la concurrencia impactamos negativamente el tiempo de respuesta, lo anterior es válido dado que el sistema sujeto a prueba se ejecuta en una infraestructura estática. Así mismo evidenciamos que el número de archivos que el sistema puede procesar por minuto se reduce. En este punto es relevante destacar que el worker atiende una petición de conversión a la vez de tal manera que a mayor frecuencia en la solicitud de conversiones por parte de usuario final, mayor será el tiempo de respuesta total, este particular nuevamente debido al deployment que estamos utilizando, un escenario de optimización consiste en contar con varios workers que atiendan las peticiones de la cola conforme vayan llegando.
+
+### Experimento 4: 
+
+* [Video ilustrativo](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ETDqmBj6q3hKqVCRrTUL5Y0Bt_rF9i5-RKmulm_j7m1ewg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Ud7DSB)
+
+* Configuración de concurrencia
+
+  * <img width="260" alt="Thread Properties" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/04f088d8-f3f3-4818-9705-cf8fdd3d36c9">
+
+* Ilustración de resultados
+
+ * <img width="1312" alt="Pasted Graphic 99" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/6621749c-95cb-4b35-a250-ab1f50ebc44e">
+ * <img width="1200" alt="Pasted Graphic 101" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/ca4b8f68-948a-41b7-98d9-a07b459a4f2f">
+* <img width="708" alt="Memory usage 618 4MB  7 66GB" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/5d5165c9-5eae-4550-8935-97ec20abbdad">
+* <img width="284" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/8110507a-ad1b-4901-bcd6-b9e492822cc3">
+
+* Conclusión:  En este experimento encontramos un punto de fallo, donde si bien el throughput se elevó a 2,4 transacciones por segundo, se encuentra un cuello de botella en el acceso al recurso conexión de base de datos del pool de conexiones hacia postgresql. Actualmente configurado con 5 conexiones concurrentes, máximo hasta 10 y un tiempo de espera de hasta 30 segundos para asignar la conexión.  En la medición realizada se lograron procesar 4.74 archivos por minuto confirmando que ante el aumente de la concurrencia se reduce la capacidad de procesamiento de archivos por minuto. 
 
 
-
-El sistema atendió 2 transacciones por segundo y tuvo un tiempo de respuesta promedio de 5100 ms cerca de 300ms más que en el experimento2 y cerca de 600ms más que el 1. Así mismo, procesaron 5.28 archivos por minuto, una reducción de cerca de 1 archivo menos por minuto en referencia del experimento 1.  No se presentó ningún error atendiendo las peticiones ni en el consumo recursos.  Hasta el momento podemos concluir que los tiempos de respuesta son estables/predecibles y conforme aumentamos la concurrencia impactamos negativamente el tiempo de respuesta, lo anterior es válido dado que el sistema sujeto a prueba se ejecuta en una infraestructura estática. Así mismo evidenciamos que el número de archivos que el sistema puede procesar por minuto se reduce. En este punto es relevante destacar que el worker atiende una petición de conversión a la vez de tal manera que a mayor frecuencia en la solicitud de conversiones por parte de usuario final, mayor será el tiempo de respuesta total, este particular nuevamente debido al deployment que estamos utilizando, un escenario de optimización consiste en contar con varios workers que atiendan las peticiones de la cola conforme vayan llegando.
-
-Experimento 4: [Video ilustrativo](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ETDqmBj6q3hKqVCRrTUL5Y0Bt_rF9i5-RKmulm_j7m1ewg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Ud7DSB)
-
-Configuración de concurrencia
-
-<img width="260" alt="Thread Properties" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/04f088d8-f3f3-4818-9705-cf8fdd3d36c9">
-
-Ilustración de resultados
-
-<img width="1312" alt="Pasted Graphic 99" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/6621749c-95cb-4b35-a250-ab1f50ebc44e">
-
-
-<img width="1200" alt="Pasted Graphic 101" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/ca4b8f68-948a-41b7-98d9-a07b459a4f2f">
-
-
-<img width="708" alt="Memory usage 618 4MB  7 66GB" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/5d5165c9-5eae-4550-8935-97ec20abbdad">
-
-<img width="284" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/8110507a-ad1b-4901-bcd6-b9e492822cc3">
-
-￼En este experimento encontramos un punto de fallo, donde si bien el throughput se elevó a 2,4 transacciones por segundo, se encuentra un cuello de botella en el acceso al recurso conexión de base de datos del pool de conexiones hacia postgresql. Actualmente configurado con 5 conexiones concurrentes, máximo hasta 10 y un tiempo de espera de hasta 30 segundos para asignar la conexión.  En la medición realizada se lograron procesar 4.74 archivos por minuto confirmando que ante el aumente de la concurrencia se reduce la capacidad de procesamiento de archivos por minuto. 
-
-
-### Escenario 2: Consulta de Videos Local
+## Escenario 2: Consulta de Videos Local
 
 [Archivo JMX para JMeter](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EZ2kWETHYHxIhrwweDltgeABjyEt1dzDhBzkdG0q0GQ8iQ?e=5BX7pk)
 
