@@ -331,14 +331,6 @@ Dado el comportamiento anterior donde NO solo se presentaron errores sino que lo
   * <img width="931" alt="Pasted Graphic 86" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/36d8fa7c-9909-42d1-b615-769f192ed104">
 
 
-### Gráficas 
-Comportamiento del sistema a medida que se incrementa el número de usuarios 
-
-### Tabla 
-Número máximo de archivos procesados por unidad de tiempo
-Número de usuarios atendidos por unidad de tiempo,
-
-
 ## Cuellos de botella que afectan el desempeño de la aplicación
 
 Identificamos los cuellos de botella que afectan el rendimiento de la aplicación, como la capacidad de la instancia de base de datos para manejar transacciones.
