@@ -90,7 +90,8 @@ Ilustración de resultados:
 
 <img width="1070" alt="Pasted Graphic 98" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/497ec92d-71db-4a6b-a806-3fdc70361da2">
 
-<img width="282" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/02633190-132f-4e8e-8ae1-dfc964fa3ca2">
+<img width="285" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/db53be9e-b5db-48d0-8010-c4bb9447d7d8">
+
 
 
 
