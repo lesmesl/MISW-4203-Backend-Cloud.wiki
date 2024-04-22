@@ -29,7 +29,7 @@ Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos d
 
 ## Escenarios de Pruebas
 
-### Escenario 1: Carga de videos
+### Escenario 1: Carga de videos Local
 
 [Archivo JMX para JMeter](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/ERDaEjy1PPNJuyncFd8P0VgBHHd7WUsKvweJbnYV7PjZ_Q?e=oUrpUg)
 
@@ -117,7 +117,45 @@ Ilustración de resultados
 ￼En este experimento encontramos un punto de fallo, donde si bien el throughput se elevó a 2,4 transacciones por segundo, se encuentra un cuello de botella en el acceso al recurso conexión de base de datos del pool de conexiones hacia postgresql. Actualmente configurado con 5 conexiones concurrentes, máximo hasta 10 y un tiempo de espera de hasta 30 segundos para asignar la conexión.  En la medición realizada se lograron procesar 4.74 archivos por minuto confirmando que ante el aumente de la concurrencia se reduce la capacidad de procesamiento de archivos por minuto. 
 
 
-### Escenario 2: Consulta de Videos 
+### Escenario 2: Consulta de Videos Local
+
+[Archivo JMX para JMeter](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EZ2kWETHYHxIhrwweDltgeABjyEt1dzDhBzkdG0q0GQ8iQ?e=5BX7pk)
+
+**Experimento 1: **
+
+Base de datos con 3850 registros de tareas. 
+
+Configuración de concurrencia:
+
+<img width="253" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/fa4d6e06-ee34-47fc-b38b-a0f514159425">
+
+
+Ilustración de resultados
+
+<img width="1312" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/cb2ab48c-ba68-47ac-a301-ca966a53a77a">
+
+<img width="1202" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a9d37700-fece-486c-9487-b82d21769062">
+
+
+<img width="1080" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/9a69c952-aa31-483a-8575-4984e5237d59">
+
+
+Monitor en la base de datos
+
+<img width="437" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/3c309b05-765a-4999-b3e1-349d7075fa56">
+
+
+
+En este experimentos cabe destacar la capacidad del sistema para ejecutar las consultas hacia la base de datos. El sistema tuvo una capacidad cerca a las 3.5 transacciones de consulta por segundo lo cuál es muy interesante teniendo cuenta que la base de datos tiene 3850 tareas. Este último factor es relevante tenerlo en cuenta, un sistema en internet puede escalar en número de tareas de forma significativa de tal manera que este servicio NO debería ser expuesto al público al menos en la forma actual para evitar contigencias en la base de datos y en el consumo de red, al respecto existen varias sugerencias:
+
+- Contar con una base de datos exclusiva para lectura
+- Contar con una restricción en el número máximo de registros que se entregarán vía consultas paginadas
+- Contar con un mecanismo de throttling en la capa de api para acordar un número máximo de consultas soportadas.
+- En caso de tener que soportar una carga muy elevada de consultas, validar estrategia de caché.
+
+
+
+
 
 
 ## Metodología de las Pruebas
