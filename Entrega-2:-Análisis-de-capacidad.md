@@ -74,7 +74,23 @@ Ilustración de resultados:
 
 El sistema atendió 2 transacciones por segundo y tuvo un tiempo de respuesta promedio de 4858 ms cerca de 300ms más que en el experimento1. Así mismo, procesaron 5.96 archivos por minuto. No se presentó ningún error atendiendo las peticiones ni en el consumo recursos. 
 
-**Experimento 3**
+**Experimento 3**  [Video ilustrativo](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EYOlB-U8YRhBg-RgB6NoIVEBQy3zH8tOsia5ftN7ddzUgw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Hlm2Dl)
+
+Configuración de concurrencia: 
+
+<img width="316" alt="Thread Properties" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/aaf7fb0d-9f7e-491d-a8c3-2c5e0dfcd80b">
+
+
+Ilustración de resultados: 
+
+<img width="1312" alt="Pasted Graphic 95" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/21e8ed02-b9f6-4b45-9444-a8cdfaa504cc">
+
+
+<img width="1207" alt="Pasted Graphic 97" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a02356ee-48fd-4063-9734-c7dd3ea9a94b">
+
+<img width="1070" alt="Pasted Graphic 98" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/497ec92d-71db-4a6b-a806-3fdc70361da2">
+
+
 
 Configuración de concurrencia:
 
@@ -92,7 +108,7 @@ Resultados
 
 El sistema atendió 2,4 transacciones por segundo, que es mayor que el de los experimentos anteriores y tuvo un tiempo de respuesta promedio de 5100 ms cerca de 300ms más que en el experimento2 y cerca de 600ms más que el 1. Así mismo, procesaron 5.28 archivos por minuto, una reducción de cerca de 1 archivo menos por minuto en referencia del experimento 1.  No se presentó ningún error atendiendo las peticiones ni en el consumo recursos.  Hasta el momento podemos concluir que los tiempos de respuesta son estables/predecibles y conforme aumentamos la concurrencia impactamos negativamente el tiempo de respuesta, lo anterior es válido dado que el sistema sujeto a prueba se ejecuta en una infraestructura estática. Así mismo evidenciamos que el número de archivos que el sistema puede procesar por minuto se reduce. En este punto es relevante destacar que el worker atiende una petición de conversión a la vez de tal manera que a mayor frecuencia en la solicitud de conversiones por parte de usuario final, mayor será el tiempo de respuesta total, este particular nuevamente debido al deployment que estamos utilizando, un escenario de optimización consiste en contar con varios workers que atiendan las peticiones de la cola conforme vayan llegando.
 
-
+Experimento 4: 
 
 ￼
 
