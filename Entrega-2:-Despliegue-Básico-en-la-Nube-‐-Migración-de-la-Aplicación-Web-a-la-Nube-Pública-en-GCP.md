@@ -18,9 +18,7 @@ Analizamos documentación técnica y guías de implementación proporcionadas po
 
 * [Documento de escenarios y resultados de las pruebas de estrés](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-An%C3%A1lisis-de-capacidad)
      
-* Documento de la arquitectura de la aplicación
-      * Página Wiki E1- Arquitectura de la Aplicación]()
-      * [E2-Arquitectura de la aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/22087913/6e1475a1-95b5-46d9-82fb-88ae11dfc438)
+* [E2-Arquitectura de la aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/22087913/6e1475a1-95b5-46d9-82fb-88ae11dfc438)
 
 
 Otras actividades: 
