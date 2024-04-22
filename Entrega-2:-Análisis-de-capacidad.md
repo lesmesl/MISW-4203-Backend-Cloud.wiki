@@ -48,7 +48,7 @@ Ilustración de resultados:
 
 <img width="271" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/ed4209ca-9b24-4916-8021-8a86842dfddd">
 
-El sistema atendió 2.2 transacciones por segundo y tuvo un tiempo de respuesta promedio de 4542 ms. Así mismo, procesó 5.9 archivos por minuto. No se presentó ningún error en el consumo de recursos. 
+El sistema atendió 2.2 transacciones por segundo y tuvo un tiempo de respuesta promedio de 4542 ms. Así mismo, procesó 6 archivos por minuto. No se presentó ningún error en el consumo de recursos. 
 
 
 **Experimento 2:**
@@ -59,6 +59,7 @@ El sistema atendió 2.2 transacciones por segundo y tuvo un tiempo de respuesta 
 
 
 Configuración de concurrencia: 
+
 <img width="327" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/2a6d23a0-3bd8-460e-91f3-cd9a2346c349">
 
 Ilustración de resultados: 
