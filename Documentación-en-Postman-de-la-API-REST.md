@@ -87,6 +87,7 @@ El entorno [**Environment backend Cloud**](https://github.com/lesmesl/MISW-4203-
 
 ### Pruebas y Validaciones
 - [**Workspace de Colecciones Postman: IDRL API**](https://www.postman.com/speeding-sunset-217733/workspace/public-idrl-api-uniandes/collection/5831053-9e42e5ab-53d2-4fc6-9081-d4d3a481e191)
+- **[Link en Postman Actualizado](https://www.postman.com/speeding-sunset-217733/workspace/public-idrl-api-uniandes/request/5831053-6dffd3de-621a-4b7d-8412-abee0b6061e2)**
 - [**Script de Colecciones Postman: IDRL API.postman_collection.json**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/IDRL%20API.postman_collection.json)
 - [**Script de Environment backend Cloud.postman_environment.json**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/Environment%20backend%20Cloud.postman_environment.json)
 - [**Video de demostracion de Proyecto - API y Colecciones en Postman, Documentos y Repositorio**](https://www.youtube.com/watch?v=IJIeDC9ll08)
