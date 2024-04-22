@@ -27,7 +27,7 @@ Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos d
 - **Utilización (Utilization)**: Se observó la ocupación de recursos críticos del sistema, asegurando que el consumo máximo de la CPU no excediera el 70% durante las pruebas de carga pico.
 
 
-## Escenarios de Pruebas
+## Escenarios de Pruebas y Ejecución de pruebas de Estrés
 
 ### Escenario 1: Carga de videos Local
 
