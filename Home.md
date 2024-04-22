@@ -76,10 +76,7 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
       
 * **Arquitectura de la Aplicación**
     * [**Página Wiki E2- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-Arquitectura-de-la-Aplicaci%C3%B3n)
-    * [**E2 - Arquitectura de la Aplicación.pdf**]()
-    * [**Video**]()
-
-
+    
 * **Análisis de Capacidad**
 
   * **Ajuste del documento del plan de análisis de capacidad**
