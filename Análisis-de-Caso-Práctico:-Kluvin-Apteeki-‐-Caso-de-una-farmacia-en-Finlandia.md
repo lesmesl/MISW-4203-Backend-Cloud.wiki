@@ -136,4 +136,4 @@ Seleccionando esta solución basada en la nube que ofrece un equilibrio entre co
 
 - [Analisis de Caso Practico Kluvin Apteekki Finlandia.pdf](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15057450/Analisis.de.Caso.Practico.Kluvin.Apteekki.Finlandia.pdf)
 
-- [** Video Sustentación del Caso**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EU9lU0f19ENFqnyTcOKODS0BKJvarij5OsrZKlnIwgDkJg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=BQZRiC)
+- [**Video Sustentación del Caso**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EU9lU0f19ENFqnyTcOKODS0BKJvarij5OsrZKlnIwgDkJg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=BQZRiC)
