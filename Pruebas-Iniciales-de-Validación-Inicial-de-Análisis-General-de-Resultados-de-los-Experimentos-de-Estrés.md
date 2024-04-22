@@ -1,4 +1,4 @@
-# Análisis de Capacidad - Migración de una Aplicación Web a la Nube Pública
+# Pruebas Iniciales de Validación Inicial de Análisis General de Resultados de los Experimentos de Estrés
 
 ## Contexto General
 Los resultados y análisis de una serie de pruebas de estrés diseñadas para evaluar la capacidad de la infraestructura de la International FPV Drone Racing League (IDRL) en un entorno de nube pública. Las pruebas fueron orientadas a entender cómo la aplicación maneja diferentes cargas y qué mejoras se pueden implementar para optimizar el rendimiento y la escalabilidad.
