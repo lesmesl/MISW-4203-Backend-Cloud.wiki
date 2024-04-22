@@ -12,16 +12,16 @@ Para el proyecto International FPV Drone Racing League (IDRL), después de desar
 
 - Cuenta de Google Cloud Platform configurada.
 - Acceso a Google Cloud SDK instalado localmente.
-- Código fuente de la aplicación https://github.com/lesmesl/MISW-4203-Backend-Cloud.git
+- [Repositorio del Código fuente de la aplicación] (https://github.com/lesmesl/MISW-4203-Backend-Cloud.git)
 - Seguir los pasos del manual de configuracion para levantar el proyecto https://github.com/lesmesl/MISW-4203-Backend-Cloud/commit/d24bdad34af9b5c69796f7fdb72333267bb0d13d
-- Para levantar el proyecto localmente realice los pasos del manual de configuracion en la rama https://github.com/lesmesl/MISW-4203-Backend-Cloud/tree/feat/local 
-- Para levantar el proyecto en GCP realice los pasos del manual de configuracion en la rama https://github.com/lesmesl/MISW-4203-Backend-Cloud/tree/feat/gcp-migration
+- Para levantar el proyecto localmente realice los pasos del manual de configuracion en la [rama local](https://github.com/lesmesl/MISW-4203-Backend-Cloud/tree/feat/local) 
+- Para levantar el proyecto en GCP realice los pasos del manual de configuracion en la [rama/gcp-migration](https://github.com/lesmesl/MISW-4203-Backend-Cloud/tree/feat/gcp-migration) o en [rama main](https://github.com/lesmesl/MISW-4203-Backend-Cloud/tree/main) 
 
 #### Paso 1: Configuración del Proyecto en GCP 
 
 1. **Establecer el proyecto GCP:**
    ```bash
-   gcloud config set project [uniandes-420701](http://34.168.200.80/)
+   gcloud config set project **uniandes-420701**
 
 
 2. Crear una red VPC:
@@ -58,4 +58,4 @@ Utilizar el Cloud SQL Proxy o configurar el acceso directo a través de IPs auto
 Paso 4: Integración y Pruebas
 Se actualizó para que la aplicación web y el worker utilicen las nuevas direcciones del servidor NFS y Cloud SQL. Se realizaron pruebas de conectividad y funcionalidad, verificando que todos los componentes se comuniquen correctamente.
 
-Paso 5: Documentación
+
