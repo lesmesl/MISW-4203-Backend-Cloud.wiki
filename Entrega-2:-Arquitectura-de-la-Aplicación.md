@@ -55,10 +55,9 @@ _Nota: Dado que se debe evitar que el usuario se quede esperando a que sus video
    * [Vista Funcional - Semana 1-2](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/78b516c6-ab82-43e4-9a8e-67de17aa9970)
    * [Vista Despliegue - Semana 1-2](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/10b0403e-305b-4727-9343-b86ad3803150)
 
-### [Diseño de la Arquitectura Semana 3](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
-   * [**Página Wiki E2- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
-   * [**E2 - Arquitectura de la Aplicación.pdf**]()
-   * [**Video**]()
+### Arquitectura Semana 3
+[Video Explicativo](https://www.loom.com/share/450b37fd483f436c989ddeb7b741f849?sid=e89b60f6-928b-4302-a11d-c4e66d307e0a)
+[Diagrama de despliegue](https://github-production-user-asset-6210df.s3.amazonaws.com/22087913/324313640-6e1475a1-95b5-46d9-82fb-88ae11dfc438.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240422%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240422T045759Z&X-Amz-Expires=300&X-Amz-Signature=dd0b7bcbea2cfb3c662404d13d0fd08ab3e4d94ea383f1cd66b34b5825eb37ef&X-Amz-SignedHeaders=host&actor_id=142738381&key_id=0&repo_id=784406232)
 
 
 
