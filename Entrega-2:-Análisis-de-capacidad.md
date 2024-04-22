@@ -174,7 +174,7 @@ Monitor de la base de datos
 
 <img width="446" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/7c384ce2-efdd-4d83-a7f8-160f994e5be0">
 
-
+Producto de esta prueba, se concluye que el throughput fué de 5.5 transacciones por segundo, con una rata de error del 4,89% y un tiempo de respuesta promedio de 18 segundos. 
 
 
 
