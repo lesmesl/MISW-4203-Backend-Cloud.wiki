@@ -330,14 +330,6 @@ Dado el comportamiento anterior donde NO solo se presentaron errores sino que lo
   * <img width="1208" alt="Pasted Graphic 84" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/d51c1358-3cbd-4221-b4d7-3c030b73108e">
   * <img width="931" alt="Pasted Graphic 86" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/36d8fa7c-9909-42d1-b615-769f192ed104">
 
-
-## Cuellos de botella que afectan el desempeño de la aplicación
-
-Identificamos los cuellos de botella que afectan el rendimiento de la aplicación, como la capacidad de la instancia de base de datos para manejar transacciones.
-
-- Cuántas transacciones soporta la instancia de base de datos seleccionada
-- Cuántas transacciones soporta las instancia 
-
 ## Ratificación de Resultados
 Los resultados de cada escenario se validaron tres veces para asegurar consistencia y evitar sesgos estacionales.
 
