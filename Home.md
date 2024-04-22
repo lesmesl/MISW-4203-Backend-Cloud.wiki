@@ -73,9 +73,7 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
 * **Migración de la Aplicación a la Nube**
   * **Actividades requeridas para la migración inicial de la aplicación**
     * [**Pagina de la wiki Entrega 2: Despliegue Básico en la Nube ‐ Migración de la Aplicación Web a la Nube Pública en GCP**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-Despliegue-B%C3%A1sico-en-la-Nube-%E2%80%90-Migraci%C3%B3n-de-la-Aplicaci%C3%B3n-Web-a-la-Nube-P%C3%BAblica-en-GCP)
-       * [**Aplicación web con requerimientos funcionales del proyecto**]()
-       * [**Video**]()
-
+      
 * **Arquitectura de la Aplicación**
     * [**Página Wiki E2- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-Arquitectura-de-la-Aplicaci%C3%B3n)
     * [**E2 - Arquitectura de la Aplicación.pdf**]()
