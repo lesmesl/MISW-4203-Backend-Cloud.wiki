@@ -154,7 +154,7 @@ En este experimentos cabe destacar la capacidad del sistema para ejecutar las co
 - Contar con un mecanismo de throttling en la capa de api para acordar un número máximo de consultas soportadas.
 - En caso de tener que soportar una carga muy elevada de consultas, validar estrategia de caché.
 
-**Experimento 2:**: Video ilustrativo
+**Experimento 2:**: [Video ilustrativo](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ETu6qvnqYkVIhdn69cl2WKMBzSAD30Rf5As1BWL3irwHcw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=TnWYvI)
 
 Configuración de concurrencia
 
