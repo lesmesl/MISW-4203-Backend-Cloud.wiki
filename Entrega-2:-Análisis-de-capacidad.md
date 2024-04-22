@@ -54,11 +54,7 @@ Ilustración de resultados:
 El sistema atendió 2.2 transacciones por segundo y tuvo un tiempo de respuesta promedio de 4542 ms. Así mismo, procesó 6 archivos por minuto. No se presentó ningún error en el consumo de recursos. 
 
 
-**Experimento 2:**
-
-[Video ilustrativo 1](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ER8hRpsWIVpBnNRb_61JedIBZp8Fj2IV9N8VT_w3Z9NUGg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=693ErO)
-
-[Video ilustrativo 2](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EaRRtknXbk9Ho8KA1NlvE1UBhdFNMQw8oKoBEkcLfuhBuA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=OABY29)
+**Experimento 2:** [Video ilustrativo 1](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ER8hRpsWIVpBnNRb_61JedIBZp8Fj2IV9N8VT_w3Z9NUGg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=693ErO). [Video ilustrativo 2](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EaRRtknXbk9Ho8KA1NlvE1UBhdFNMQw8oKoBEkcLfuhBuA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=OABY29)
 
 
 Configuración de concurrencia: 
