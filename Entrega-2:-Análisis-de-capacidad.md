@@ -177,6 +177,165 @@ Monitor de la base de datos
 Producto de esta prueba, se concluye que el throughput fué de 5.5 transacciones por segundo, con una rata de error del 4,89% y un tiempo de respuesta promedio de 18 segundos. 
 
 
+### Escenario 3: Carga de videos en la Nube
+
+**Experimento 1:**
+
+Configuración de concurrencia
+
+<img width="292" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/910f878c-235a-4ca7-a42f-bbbd75874d9d">
+ 
+Ilustración de resultados
+
+<img width="1311" alt="Pasted Graphic 69" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/01234b1d-d558-494e-b9aa-e0ca9c727960">
+
+<img width="1202" alt="Pasted Graphic 67" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/1116ca57-50be-40f2-87fd-b0f4db0200ba">
+
+<img width="926" alt="Pasted Graphic 68" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/c3b693d2-053e-4b72-89bf-ba92fff57411">
+
+
+**Experimento 2:**
+
+Configuración de concurrencia
+
+<img width="300" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/7a31f4f7-2041-4a15-b6fd-9ae91f918fa7">
+
+
+Ilustración de resultados
+
+<img width="1311" alt="Pasted Graphic 63" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a0296431-f9c4-40ef-a42a-a505be974b05">
+
+
+<img width="1197" alt="Pasted Graphic 65" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/8d0ee652-62aa-4446-9834-ceb4698d5b0e">
+
+Similar que el error encontrado en local
+
+Errores asociados con acceso a la base de datos (similar que en local)
+{
+  "data": null,
+  "error": "QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/20/3o7r)",
+  "message": "algo fall\u00f3"
+}
+
+<img width="1197" alt="Pasted Graphic 65" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a5a4578a-9cc1-452d-962f-a5bf1ebd0916">
+
+<img width="932" alt="Pasted Graphic 64" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a7e0826f-abcc-44b2-a79a-d84679455a65">
+
+
+
+**Experimento 3:**
+
+Configuración de concurrencia
+
+<img width="274" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/aebe4b1a-bcaa-4ca2-8dd2-925cf8512427">
+
+
+Ilustración de resultados
+
+<img width="1311" alt="Pasted Graphic 72" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/9f7a025a-fd00-4714-9eba-ab8ec98f3cf4">
+
+<img width="1203" alt="Pasted Graphic 70" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/7648bf2b-6dc8-45bd-8e77-6a4004c6b82d">
+
+<img width="936" alt="Pasted Graphic 71" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/ea8c1235-ff98-4e65-a54d-0c74043e280f">
+
+
+### Escenario 4: Consulta de Videos en la Nube
+
+**Experimento 1: **
+
+Configuración de concurrencia 
+
+<img width="220" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/68afedb1-3585-4125-8ca0-3a19c01d1bf0">
+
+Ilustración de resultados
+
+<img width="1312" alt="Pasted Graphic 74" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/84c861df-c0ce-4059-bbef-eb7a35fa01f1">
+
+Similar que en local 
+
+`Error`
+`Thread Name:Configuración Concurrencia 1-256`
+`Sample Start:2024-04-21 00:40:53 COT`
+`Load time:12345`
+`Connect Time:4285`
+`Latency:0`
+`Size in bytes:2601`
+`Sent bytes:0`
+`Headers size in bytes:0`
+`Body size in bytes:2601`
+`Sample Count:1`
+`Error Count:1`
+`Data type ("text"|"bin"|""):text`
+`Response code:Non HTTP response code: java.net.SocketException`
+`Response message:Non HTTP response message: Connection reset`
+`HTTPSampleResult fields:`
+`ContentType: `
+`DataEncoding: null`
+
+<img width="1024" alt="Response Time Graph" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/3553151b-7bda-4b18-adc8-9139378bd26d">
+
+
+<img width="935" alt="Pasted Graphic 76" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/29941d1a-a574-4c53-88d8-52e18c29efe4">
+
+
+
+**Experimento 2:**
+
+Configuración de concurrencia
+
+<img width="252" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/64c565ad-fa86-4b52-bb7f-98caf47e50ac">
+
+
+Ilustración de resultados
+
+<img width="1312" alt="Pasted Graphic 81" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/2c419cc0-5dde-4909-88b7-61164da501f0">
+
+<img width="1202" alt="Pasted Graphic 80" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/7f45cc41-2d4f-4690-823e-25d29949e4ae">
+
+<img width="1236" alt="0000000" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/15143a70-f15e-4808-8b25-eeb56721e52d">
+
+
+
+
+**Experimento 3:**
+
+Configuración de concurrencia
+
+<img width="245" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/17fac596-51c8-4892-a690-acaec22875c3">
+
+
+Ilustración de resultados
+
+<img width="1312" alt="Pasted Graphic 85" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/2356fdd7-b40f-4269-ba4f-e3f23d870c1c">
+
+
+Error
+
+`Thread Name:Configuración Concurrencia 1-149`
+`Sample Start:2024-04-21 01:01:32 COT`
+`Load time:72409`
+`Connect Time:4150`
+`Latency:0`
+`Size in bytes:2601`
+`Sent bytes:0`
+`Headers size in bytes:0`
+`Body size in bytes:2601`
+`Sample Count:1`
+`Error Count:1`
+`Data type ("text"|"bin"|""):text`
+`Response code:Non HTTP response code: java.net.SocketException`
+`Response message:Non HTTP response message: Connection reset`
+`HTTPSampleResult fields:`
+`ContentType: `
+`DataEncoding: null`
+
+<img width="1208" alt="Pasted Graphic 84" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/d51c1358-3cbd-4221-b4d7-3c030b73108e">
+
+
+<img width="931" alt="Pasted Graphic 86" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/36d8fa7c-9909-42d1-b615-769f192ed104">
+
+
+
 
 ## Metodología de las Pruebas
 Se utilizaron diversas configuraciones de JMeter para simular diferentes niveles de carga, desde 10 hasta 600 usuarios concurrentes, verificando el rendimiento del sistema en cada escenario.
