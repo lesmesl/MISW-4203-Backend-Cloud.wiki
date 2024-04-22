@@ -194,6 +194,8 @@ Ilustración de resultados
 
 <img width="926" alt="Pasted Graphic 68" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/c3b693d2-053e-4b72-89bf-ba92fff57411">
 
+En este caso el equipo encontró que los tiempos de respuesta del API fueron muy amplios en comparación con local, para este escenario con un promedio de respuesta cercano a los 19 segundos y un throughput de 31,6 transacciones por minuto. Con relación al uso de recursos el 95% de las veces el porcesador de la máquina tuvo una carga del 58%.  Recordemos que en el escenario local docker indicaba un consumo del 600% - 700% haciendo alusión al uso de todos los núcleos disponibles por el procesador Apple M1.  
+
 
 **Experimento 2:**
 
@@ -222,9 +224,17 @@ Errores asociados con acceso a la base de datos (similar que en local)
 
 <img width="932" alt="Pasted Graphic 64" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a7e0826f-abcc-44b2-a79a-d84679455a65">
 
+Con el aumento de los usuarios concurrentes aparecieron algunos errores en las peticiones asociados al uso de las conexiones del pool de conexiones de la aplicación. Este comportamiento también se evidenció en local, sin embargo la configuración de conurrencia era de 50 usuarios en 1 segundo. Esto ratifica que el despliegue en nube impactó negativamente la respuesta de la aplicación, la hipótesis es que este deterioro se debe a :
 
+- Conexión de red para el transporte de los videos
+- Máquina utilizada para atender el api y postgresql
+- Arquitectura de la aplicación NO optimizada para nube.
+
+Adicionalmente, se observó un incremento en el uso de CPU en la máquina sobre el 70%. 
 
 **Experimento 3:**
+
+Dado el comportamiento anterior donde NO solo se presentaron errores sino que los tiempos de respuesta se incrementaron, buscamos éste escenario en donde se recibe una transacción cada 1,5 segundos. 
 
 Configuración de concurrencia
 
@@ -238,6 +248,8 @@ Ilustración de resultados
 <img width="1203" alt="Pasted Graphic 70" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/7648bf2b-6dc8-45bd-8e77-6a4004c6b82d">
 
 <img width="936" alt="Pasted Graphic 71" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/ea8c1235-ff98-4e65-a54d-0c74043e280f">
+
+En este experimento se logró establecer que con la carga mencionada el sistema NO presentó errores, en promedio respondió en 27290 ms y la solución tuvo un throughput de 31,5 transacciones por minuto.  
 
 
 ### Escenario 4: Consulta de Videos en la Nube
