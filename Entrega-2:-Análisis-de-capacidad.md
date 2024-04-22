@@ -93,7 +93,22 @@ Ilustración de resultados:
 
 El sistema atendió 2 transacciones por segundo y tuvo un tiempo de respuesta promedio de 5100 ms cerca de 300ms más que en el experimento2 y cerca de 600ms más que el 1. Así mismo, procesaron 5.28 archivos por minuto, una reducción de cerca de 1 archivo menos por minuto en referencia del experimento 1.  No se presentó ningún error atendiendo las peticiones ni en el consumo recursos.  Hasta el momento podemos concluir que los tiempos de respuesta son estables/predecibles y conforme aumentamos la concurrencia impactamos negativamente el tiempo de respuesta, lo anterior es válido dado que el sistema sujeto a prueba se ejecuta en una infraestructura estática. Así mismo evidenciamos que el número de archivos que el sistema puede procesar por minuto se reduce. En este punto es relevante destacar que el worker atiende una petición de conversión a la vez de tal manera que a mayor frecuencia en la solicitud de conversiones por parte de usuario final, mayor será el tiempo de respuesta total, este particular nuevamente debido al deployment que estamos utilizando, un escenario de optimización consiste en contar con varios workers que atiendan las peticiones de la cola conforme vayan llegando.
 
-Experimento 4: 
+Experimento 4: [Video ilustrativo](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ETDqmBj6q3hKqVCRrTUL5Y0Bt_rF9i5-RKmulm_j7m1ewg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Ud7DSB)
+
+Configuración de concurrencia
+<img width="260" alt="Thread Properties" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/04f088d8-f3f3-4818-9705-cf8fdd3d36c9">
+
+Ilustración de resultados
+
+<img width="1312" alt="Pasted Graphic 99" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/6621749c-95cb-4b35-a250-ab1f50ebc44e">
+
+
+<img width="1200" alt="Pasted Graphic 101" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/ca4b8f68-948a-41b7-98d9-a07b459a4f2f">
+
+
+<img width="708" alt="Memory usage 618 4MB  7 66GB" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/5d5165c9-5eae-4550-8935-97ec20abbdad">
+
+<img width="284" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/8110507a-ad1b-4901-bcd6-b9e492822cc3">
 
 ￼
 
