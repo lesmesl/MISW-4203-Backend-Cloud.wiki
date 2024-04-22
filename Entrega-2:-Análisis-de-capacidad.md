@@ -10,6 +10,9 @@
 **Herramienta Utilizada: Apache JMeter**
 Apache JMeter, una aplicación de código abierto desarrollada en Java, se empleó para efectuar pruebas de estrés en la aplicación web. JMeter simuló peticiones a nivel del protocolo HTTP para representar la carga de cientos de usuarios concurrentemente, proporcionando un análisis detallado de rendimiento y capacidad.
 
+## Metodología de las Pruebas
+Se utilizaron diversas configuraciones de JMeter para simular diferentes niveles de carga, desde 10 hasta 600 usuarios concurrentes, verificando el rendimiento del sistema en cada escenario.
+
 ## Entorno de Prueba
 El entorno de prueba consistió en:
 - **Infraestructura**: Ejecución de contenedores localmente, con pruebas realizadas desde el mismo entorno local e instancia de cómputo independiente en la nube. 
@@ -17,7 +20,6 @@ El entorno de prueba consistió en:
 - **Red**: Conexión de alta velocidad utilizada para simular accesos concurrentes, sin requerimiento de red para las pruebas locales iniciales.
 - **Pruebas con Videos de Tamaño Promedio**: Se evaluó la capacidad de procesamiento y el tiempo de respuesta con cargas de videos entre 5MB. 
 - **Restricciones del Escenario** : Los archivos de video durante las pruebas deben tener una relación de aspecto distinta a 16:9 y una duración mínima especificada.
-
 
 ## Criterios de Aceptación
 Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos de respuesta y la utilización de recursos del sistema, enfocándose en:
@@ -77,10 +79,10 @@ Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos d
 
 * Ilustración de resultados: 
 
-<img width="1312" alt="Pasted Graphic 95" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/21e8ed02-b9f6-4b45-9444-a8cdfaa504cc">
-<img width="1207" alt="Pasted Graphic 97" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a02356ee-48fd-4063-9734-c7dd3ea9a94b">
-<img width="1070" alt="Pasted Graphic 98" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/497ec92d-71db-4a6b-a806-3fdc70361da2">
-<img width="285" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/db53be9e-b5db-48d0-8010-c4bb9447d7d8">
+  * <img width="1312" alt="Pasted Graphic 95" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/21e8ed02-b9f6-4b45-9444-a8cdfaa504cc">
+  * <img width="1207" alt="Pasted Graphic 97" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a02356ee-48fd-4063-9734-c7dd3ea9a94b">
+  * <img width="1070" alt="Pasted Graphic 98" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/497ec92d-71db-4a6b-a806-3fdc70361da2">
+  * <img width="285" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/db53be9e-b5db-48d0-8010-c4bb9447d7d8">
 
 - Conclusión: El sistema atendió 2 transacciones por segundo y tuvo un tiempo de respuesta promedio de 5100 ms cerca de 300ms más que en el experimento2 y cerca de 600ms más que el 1. Así mismo, procesaron 5.28 archivos por minuto, una reducción de cerca de 1 archivo menos por minuto en referencia del experimento 1.  No se presentó ningún error atendiendo las peticiones ni en el consumo recursos.  Hasta el momento podemos concluir que los tiempos de respuesta son estables/predecibles y conforme aumentamos la concurrencia impactamos negativamente el tiempo de respuesta, lo anterior es válido dado que el sistema sujeto a prueba se ejecuta en una infraestructura estática. Así mismo evidenciamos que el número de archivos que el sistema puede procesar por minuto se reduce. En este punto es relevante destacar que el worker atiende una petición de conversión a la vez de tal manera que a mayor frecuencia en la solicitud de conversiones por parte de usuario final, mayor será el tiempo de respuesta total, este particular nuevamente debido al deployment que estamos utilizando, un escenario de optimización consiste en contar con varios workers que atiendan las peticiones de la cola conforme vayan llegando.
 
@@ -94,161 +96,163 @@ Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos d
 
 * Ilustración de resultados
 
- * <img width="1312" alt="Pasted Graphic 99" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/6621749c-95cb-4b35-a250-ab1f50ebc44e">
- * <img width="1200" alt="Pasted Graphic 101" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/ca4b8f68-948a-41b7-98d9-a07b459a4f2f">
-* <img width="708" alt="Memory usage 618 4MB  7 66GB" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/5d5165c9-5eae-4550-8935-97ec20abbdad">
-* <img width="284" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/8110507a-ad1b-4901-bcd6-b9e492822cc3">
+  * <img width="1312" alt="Pasted Graphic 99" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/6621749c-95cb-4b35-a250-ab1f50ebc44e">
+  * <img width="1200" alt="Pasted Graphic 101" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/ca4b8f68-948a-41b7-98d9-a07b459a4f2f">
+  * <img width="708" alt="Memory usage 618 4MB  7 66GB" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/5d5165c9-5eae-4550-8935-97ec20abbdad">
+  * <img width="284" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/8110507a-ad1b-4901-bcd6-b9e492822cc3">
 
 * Conclusión:  En este experimento encontramos un punto de fallo, donde si bien el throughput se elevó a 2,4 transacciones por segundo, se encuentra un cuello de botella en el acceso al recurso conexión de base de datos del pool de conexiones hacia postgresql. Actualmente configurado con 5 conexiones concurrentes, máximo hasta 10 y un tiempo de espera de hasta 30 segundos para asignar la conexión.  En la medición realizada se lograron procesar 4.74 archivos por minuto confirmando que ante el aumente de la concurrencia se reduce la capacidad de procesamiento de archivos por minuto. 
 
 
 ## Escenario 2: Consulta de Videos Local
 
-[Archivo JMX para JMeter](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EZ2kWETHYHxIhrwweDltgeABjyEt1dzDhBzkdG0q0GQ8iQ?e=5BX7pk)
+* [Archivo JMX para JMeter](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EZ2kWETHYHxIhrwweDltgeABjyEt1dzDhBzkdG0q0GQ8iQ?e=5BX7pk)
 
-Base de datos con 3850 registros de tareas. 
+* Base de datos con 3850 registros de tareas. 
 
-**Experimento 1:**: [Video ilustrativo](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ER1kecHADxtEtgS2EUOPGbcByxDQ5d0Vh21Acs99U9Ak1Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=FdPMVI)
+### **Experimento 1:**: 
 
-Configuración de concurrencia:
+* [Video ilustrativo](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ER1kecHADxtEtgS2EUOPGbcByxDQ5d0Vh21Acs99U9Ak1Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=FdPMVI)
 
-<img width="253" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/fa4d6e06-ee34-47fc-b38b-a0f514159425">
+* Configuración de concurrencia:
 
-
-Ilustración de resultados
-
-<img width="1312" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/cb2ab48c-ba68-47ac-a301-ca966a53a77a">
-
-<img width="1202" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a9d37700-fece-486c-9487-b82d21769062">
+  * <img width="253" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/fa4d6e06-ee34-47fc-b38b-a0f514159425">
 
 
-<img width="1080" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/9a69c952-aa31-483a-8575-4984e5237d59">
+* Ilustración de resultados
+
+  * <img width="1312" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/cb2ab48c-ba68-47ac-a301-ca966a53a77a">
+  * <img width="1202" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a9d37700-fece-486c-9487-b82d21769062">
+  * <img width="1080" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/9a69c952-aa31-483a-8575-4984e5237d59">
 
 
-Monitor en la base de datos
+* **Monitor en la base de datos**
 
-<img width="437" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/3c309b05-765a-4999-b3e1-349d7075fa56">
-
-
-
-En este experimentos cabe destacar la capacidad del sistema para ejecutar las consultas hacia la base de datos. El sistema tuvo una capacidad cerca a las 3.5 transacciones de consulta por segundo lo cuál es muy interesante teniendo cuenta que la base de datos tiene 3850 tareas. Este último factor es relevante tenerlo en cuenta, un sistema en internet puede escalar en número de tareas de forma significativa de tal manera que este servicio NO debería ser expuesto al público al menos en la forma actual para evitar contigencias en la base de datos y en el consumo de red, al respecto existen varias sugerencias:
-
-- Contar con una base de datos exclusiva para lectura
-- Contar con una restricción en el número máximo de registros que se entregarán vía consultas paginadas
-- Contar con un mecanismo de throttling en la capa de api para acordar un número máximo de consultas soportadas.
-- En caso de tener que soportar una carga muy elevada de consultas, validar estrategia de caché.
-
-**Experimento 2:**: [Video ilustrativo](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ETu6qvnqYkVIhdn69cl2WKMBzSAD30Rf5As1BWL3irwHcw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=TnWYvI)
-
-Configuración de concurrencia
-
-<img width="258" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/5178bd2a-9fda-4aea-9b62-6232c18c2d2a">
+  * <img width="437" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/3c309b05-765a-4999-b3e1-349d7075fa56">
 
 
-Ilustración de resultados
 
-<img width="1312" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/08fa1704-4404-4896-8fbb-fdf3d9ba54cb">
+- Conclusión: En este experimentos cabe destacar la capacidad del sistema para ejecutar las consultas hacia la base de datos. El sistema tuvo una capacidad cerca a las 3.5 transacciones de consulta por segundo lo cuál es muy interesante teniendo cuenta que la base de datos tiene 3850 tareas. Este último factor es relevante tenerlo en cuenta, un sistema en internet puede escalar en número de tareas de forma significativa de tal manera que este servicio NO debería ser expuesto al público al menos en la forma actual para evitar contingencias en la base de datos y en el consumo de red, al respecto existen varias sugerencias:
 
-<img width="1202" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/1de56a2e-7c37-4bbe-aa58-28daf7b0f1ca">
+   - Contar con una base de datos exclusiva para lectura
+   - Contar con una restricción en el número máximo de registros que se entregarán vía consultas paginadas
+   - Contar con un mecanismo de throttling en la capa de api para acordar un número máximo de consultas soportadas.
+   - En caso de tener que soportar una carga muy elevada de consultas, validar estrategia de caché.
+
+### **Experimento 2:**: 
+
+* [Video ilustrativo](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ETu6qvnqYkVIhdn69cl2WKMBzSAD30Rf5As1BWL3irwHcw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=TnWYvI)
+
+* Configuración de concurrencia
+
+   * <img width="258" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/5178bd2a-9fda-4aea-9b62-6232c18c2d2a">
 
 
-<img width="1070" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/b0ab453f-1fc0-4be7-978e-3e1a5367b8f7">
+* Ilustración de resultados
+
+  * <img width="1312" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/08fa1704-4404-4896-8fbb-fdf3d9ba54cb">
+
+  * <img width="1202" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/1de56a2e-7c37-4bbe-aa58-28daf7b0f1ca">
 
 
-Monitor de la base de datos
-
-<img width="446" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/7c384ce2-efdd-4d83-a7f8-160f994e5be0">
-
-Producto de esta prueba, se concluye que el throughput fué de 5.5 transacciones por segundo, con una rata de error del 4,89% y un tiempo de respuesta promedio de 18 segundos. 
+  * <img width="1070" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/b0ab453f-1fc0-4be7-978e-3e1a5367b8f7">
 
 
-### Escenario 3: Carga de videos en la Nube
+* **Monitor de la base de datos**
 
-**Experimento 1:**
+  * <img width="446" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/7c384ce2-efdd-4d83-a7f8-160f994e5be0">
 
-Configuración de concurrencia
+- Conclusión : Producto de esta prueba, se concluye que el throughput fué de 5.5 transacciones por segundo, con una rata de error del 4,89% y un tiempo de respuesta promedio de 18 segundos. 
 
-<img width="292" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/910f878c-235a-4ca7-a42f-bbbd75874d9d">
+
+## Escenario 3: Carga de videos en la Nube
+
+### **Experimento 1:**
+
+* Configuración de concurrencia
+
+  * <img width="292" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/910f878c-235a-4ca7-a42f-bbbd75874d9d">
  
-Ilustración de resultados
+* Ilustración de resultados
 
-<img width="1311" alt="Pasted Graphic 69" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/01234b1d-d558-494e-b9aa-e0ca9c727960">
+  * <img width="1311" alt="Pasted Graphic 69" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/01234b1d-d558-494e-b9aa-e0ca9c727960">
 
-<img width="1202" alt="Pasted Graphic 67" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/1116ca57-50be-40f2-87fd-b0f4db0200ba">
+  * <img width="1202" alt="Pasted Graphic 67" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/1116ca57-50be-40f2-87fd-b0f4db0200ba">
 
-<img width="926" alt="Pasted Graphic 68" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/c3b693d2-053e-4b72-89bf-ba92fff57411">
+  * <img width="926" alt="Pasted Graphic 68" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/c3b693d2-053e-4b72-89bf-ba92fff57411">
 
-En este caso el equipo encontró que los tiempos de respuesta del API fueron muy amplios en comparación con local, para este escenario con un promedio de respuesta cercano a los 19 segundos y un throughput de 31,6 transacciones por minuto. Con relación al uso de recursos el 95% de las veces el porcesador de la máquina tuvo una carga del 58%.  Recordemos que en el escenario local docker indicaba un consumo del 600% - 700% haciendo alusión al uso de todos los núcleos disponibles por el procesador Apple M1.  
-
-
-**Experimento 2:**
-
-Configuración de concurrencia
-
-<img width="300" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/7a31f4f7-2041-4a15-b6fd-9ae91f918fa7">
+* Conclusión: En este caso el equipo encontró que los tiempos de respuesta del API fueron muy amplios en comparación con local, para este escenario con un promedio de respuesta cercano a los 19 segundos y un throughput de 31,6 transacciones por minuto. Con relación al uso de recursos el 95% de las veces el porcesador de la máquina tuvo una carga del 58%.  Recordemos que en el escenario local docker indicaba un consumo del 600% - 700% haciendo alusión al uso de todos los núcleos disponibles por el procesador Apple M1.  
 
 
-Ilustración de resultados
+### **Experimento 2:**
 
-<img width="1311" alt="Pasted Graphic 63" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a0296431-f9c4-40ef-a42a-a505be974b05">
+* Configuración de concurrencia
+
+  * <img width="300" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/7a31f4f7-2041-4a15-b6fd-9ae91f918fa7">
 
 
-<img width="1197" alt="Pasted Graphic 65" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/8d0ee652-62aa-4446-9834-ceb4698d5b0e">
+* Ilustración de resultados
 
-Similar que el error encontrado en local
+  * <img width="1311" alt="Pasted Graphic 63" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a0296431-f9c4-40ef-a42a-a505be974b05">
 
-Errores asociados con acceso a la base de datos (similar que en local)
+
+  * <img width="1197" alt="Pasted Graphic 65" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/8d0ee652-62aa-4446-9834-ceb4698d5b0e">
+
+  - Similar que el error encontrado en local
+
+  - Errores asociados con acceso a la base de datos (similar que en local)
+
 {
   "data": null,
   "error": "QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/20/3o7r)",
   "message": "algo fall\u00f3"
 }
 
-<img width="1197" alt="Pasted Graphic 65" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a5a4578a-9cc1-452d-962f-a5bf1ebd0916">
+  * <img width="1197" alt="Pasted Graphic 65" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a5a4578a-9cc1-452d-962f-a5bf1ebd0916">
 
-<img width="932" alt="Pasted Graphic 64" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a7e0826f-abcc-44b2-a79a-d84679455a65">
+  * <img width="932" alt="Pasted Graphic 64" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a7e0826f-abcc-44b2-a79a-d84679455a65">
 
-Con el aumento de los usuarios concurrentes aparecieron algunos errores en las peticiones asociados al uso de las conexiones del pool de conexiones de la aplicación. Este comportamiento también se evidenció en local, sin embargo la configuración de conurrencia era de 50 usuarios en 1 segundo. Esto ratifica que el despliegue en nube impactó negativamente la respuesta de la aplicación, la hipótesis es que este deterioro se debe a :
+- Conclusión: Con el aumento de los usuarios concurrentes aparecieron algunos errores en las peticiones asociados al uso de las conexiones del pool de conexiones de la aplicación. Este comportamiento también se evidenció en local, sin embargo la configuración de conurrencia era de 50 usuarios en 1 segundo. Esto ratifica que el despliegue en nube impactó negativamente la respuesta de la aplicación, la hipótesis es que este deterioro se debe a :
 
-- Conexión de red para el transporte de los videos
-- Máquina utilizada para atender el api y postgresql
-- Arquitectura de la aplicación NO optimizada para nube.
+   - Conexión de red para el transporte de los videos
+   - Máquina utilizada para atender el api y postgresql
+   - Arquitectura de la aplicación NO optimizada para nube.
 
-Adicionalmente, se observó un incremento en el uso de CPU en la máquina sobre el 70%. 
+* Adicionalmente, se observó un incremento en el uso de CPU en la máquina sobre el 70%. 
 
-**Experimento 3:**
+### **Experimento 3:**
 
 Dado el comportamiento anterior donde NO solo se presentaron errores sino que los tiempos de respuesta se incrementaron, buscamos éste escenario en donde se recibe una transacción cada 1,5 segundos. 
 
-Configuración de concurrencia
+* Configuración de concurrencia
 
-<img width="274" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/aebe4b1a-bcaa-4ca2-8dd2-925cf8512427">
-
-
-Ilustración de resultados
-
-<img width="1311" alt="Pasted Graphic 72" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/9f7a025a-fd00-4714-9eba-ab8ec98f3cf4">
-
-<img width="1203" alt="Pasted Graphic 70" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/7648bf2b-6dc8-45bd-8e77-6a4004c6b82d">
-
-<img width="936" alt="Pasted Graphic 71" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/ea8c1235-ff98-4e65-a54d-0c74043e280f">
-
-En este experimento se logró establecer que con la carga mencionada el sistema NO presentó errores, en promedio respondió en 27290 ms y la solución tuvo un throughput de 31,5 transacciones por minuto.  
+  * <img width="274" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/aebe4b1a-bcaa-4ca2-8dd2-925cf8512427">
 
 
-### Escenario 4: Consulta de Videos en la Nube
+* Ilustración de resultados
 
-**Experimento 1: **
+  * <img width="1311" alt="Pasted Graphic 72" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/9f7a025a-fd00-4714-9eba-ab8ec98f3cf4">
 
-Configuración de concurrencia 
+  * <img width="1203" alt="Pasted Graphic 70" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/7648bf2b-6dc8-45bd-8e77-6a4004c6b82d">
 
-<img width="220" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/68afedb1-3585-4125-8ca0-3a19c01d1bf0">
+  * <img width="936" alt="Pasted Graphic 71" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/ea8c1235-ff98-4e65-a54d-0c74043e280f">
 
-Ilustración de resultados
+- Conclusión: En este experimento se logró establecer que con la carga mencionada el sistema NO presentó errores, en promedio respondió en 27290 ms y la solución tuvo un throughput de 31,5 transacciones por minuto.  
 
-<img width="1312" alt="Pasted Graphic 74" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/84c861df-c0ce-4059-bbef-eb7a35fa01f1">
 
-Similar que en local 
+## Escenario 4: Consulta de Videos en la Nube
+
+### **Experimento 1: **
+
+* Configuración de concurrencia 
+
+  * <img width="220" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/68afedb1-3585-4125-8ca0-3a19c01d1bf0">
+
+* Ilustración de resultados
+
+  * <img width="1312" alt="Pasted Graphic 74" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/84c861df-c0ce-4059-bbef-eb7a35fa01f1">
+
+- Similar que en local 
 
 `Error`
 `Thread Name:Configuración Concurrencia 1-256`
@@ -269,44 +273,41 @@ Similar que en local
 `ContentType: `
 `DataEncoding: null`
 
-<img width="1024" alt="Response Time Graph" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/3553151b-7bda-4b18-adc8-9139378bd26d">
+  * <img width="1024" alt="Response Time Graph" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/3553151b-7bda-4b18-adc8-9139378bd26d">
 
 
-<img width="935" alt="Pasted Graphic 76" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/29941d1a-a574-4c53-88d8-52e18c29efe4">
-
-
-
-**Experimento 2:**
-
-Configuración de concurrencia
-
-<img width="252" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/64c565ad-fa86-4b52-bb7f-98caf47e50ac">
-
-
-Ilustración de resultados
-
-<img width="1312" alt="Pasted Graphic 81" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/2c419cc0-5dde-4909-88b7-61164da501f0">
-
-<img width="1202" alt="Pasted Graphic 80" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/7f45cc41-2d4f-4690-823e-25d29949e4ae">
-
-<img width="1236" alt="0000000" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/15143a70-f15e-4808-8b25-eeb56721e52d">
+  * <img width="935" alt="Pasted Graphic 76" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/29941d1a-a574-4c53-88d8-52e18c29efe4">
 
 
 
+### **Experimento 2:**
 
-**Experimento 3:**
+* Configuración de concurrencia
 
-Configuración de concurrencia
-
-<img width="245" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/17fac596-51c8-4892-a690-acaec22875c3">
-
-
-Ilustración de resultados
-
-<img width="1312" alt="Pasted Graphic 85" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/2356fdd7-b40f-4269-ba4f-e3f23d870c1c">
+  * <img width="252" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/64c565ad-fa86-4b52-bb7f-98caf47e50ac">
 
 
-Error
+* Ilustración de resultados
+
+  * <img width="1312" alt="Pasted Graphic 81" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/2c419cc0-5dde-4909-88b7-61164da501f0">
+
+  * <img width="1202" alt="Pasted Graphic 80" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/7f45cc41-2d4f-4690-823e-25d29949e4ae">
+
+  * <img width="1236" alt="0000000" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/15143a70-f15e-4808-8b25-eeb56721e52d">
+
+### **Experimento 3:**
+
+* Configuración de concurrencia
+
+  * <img width="245" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/17fac596-51c8-4892-a690-acaec22875c3">
+
+
+* Ilustración de resultados
+
+  * <img width="1312" alt="Pasted Graphic 85" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/2356fdd7-b40f-4269-ba4f-e3f23d870c1c">
+
+
+* Error
 
 `Thread Name:Configuración Concurrencia 1-149`
 `Sample Start:2024-04-21 01:01:32 COT`
@@ -326,30 +327,8 @@ Error
 `ContentType: `
 `DataEncoding: null`
 
-<img width="1208" alt="Pasted Graphic 84" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/d51c1358-3cbd-4221-b4d7-3c030b73108e">
-
-
-<img width="931" alt="Pasted Graphic 86" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/36d8fa7c-9909-42d1-b615-769f192ed104">
-
-
-
-
-## Metodología de las Pruebas
-Se utilizaron diversas configuraciones de JMeter para simular diferentes niveles de carga, desde 10 hasta 600 usuarios concurrentes, verificando el rendimiento del sistema en cada escenario.
-
-
-## Ejecución de pruebas de Estrés 
-
-###  Pruebas de Estrés sobre el Modelo Local 
-- Pruebas de estrés, análisis y documentación - Escenario 1
-- Pruebas de estrés, análisis y documentación - Escenario 2
-
-### Pruebas de Estrés sobre el Modelo de Despliegue  
-
-- Pruebas de estrés, análisis y documentación - Escenario 1
-- Pruebas de estrés, análisis y documentación - Escenario 2
-
-## Análisis y Resultados de las pruebas de estrés
+  * <img width="1208" alt="Pasted Graphic 84" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/d51c1358-3cbd-4221-b4d7-3c030b73108e">
+  * <img width="931" alt="Pasted Graphic 86" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/36d8fa7c-9909-42d1-b615-769f192ed104">
 
 
 ### Gráficas 
