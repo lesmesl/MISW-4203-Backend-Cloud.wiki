@@ -84,9 +84,7 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
 
   * **Ejecución pruebas de estrés sobre el modelo de despliegue Semana 3**
      * [**Pagina Wiki E2 - Análisis de Capacidad**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-An%C3%A1lisis-de-capacidad)
-     * [**E2 - Análisis de Capacidad.pdf**]()
-     * [**Video de Prueba de atributos - 1**]()
-     * [**Video de Prueba de atributos - 2**]()
+   
 
 * [**Manual de Migración de la Aplicación y despliegue**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Manual-de-Migraci%C3%B3n-de-la-Aplicaci%C3%B3n-y-despliegue-GCP)
 * [**Manual de configuración del entorno de desarrollo y despliegue Entorno local**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Manual-de-Configuraci%C3%B3n-del-Entorno-de-Desarrollo-y-Despliegue)
