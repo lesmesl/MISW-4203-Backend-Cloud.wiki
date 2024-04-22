@@ -100,6 +100,7 @@ El sistema atendió 2 transacciones por segundo y tuvo un tiempo de respuesta pr
 Experimento 4: [Video ilustrativo](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ETDqmBj6q3hKqVCRrTUL5Y0Bt_rF9i5-RKmulm_j7m1ewg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Ud7DSB)
 
 Configuración de concurrencia
+
 <img width="260" alt="Thread Properties" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/04f088d8-f3f3-4818-9705-cf8fdd3d36c9">
 
 Ilustración de resultados
