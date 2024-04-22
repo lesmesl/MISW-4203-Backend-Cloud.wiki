@@ -31,6 +31,7 @@ Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos d
 
 ### Escenario 1: Carga de videos
 
+**Experimento 1:**
 [Video ilustrativo](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EWymiLr8sdpOkaJpT0UO60UB7CQ332wuCZSbC4XtM3SBdA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=EtwnG5)
 
 Configuración de concurrencia: 
@@ -50,8 +51,26 @@ Ilustración de resultados:
 El sistema atendió 2.2 transacciones por segundo y tuvo un tiempo de respuesta promedio de 4542 ms. Así mismo, procesó 5.9 archivos por minuto. No se presentó ningún error en el consumo de recursos. 
 
 
+**Experimento 2:**
+
+[Video ilustrativo](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ER8hRpsWIVpBnNRb_61JedIBZp8Fj2IV9N8VT_w3Z9NUGg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=693ErO)
 
 
+Configuración de concurrencia: 
+<img width="327" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/2a6d23a0-3bd8-460e-91f3-cd9a2346c349">
+
+Ilustración de resultados: 
+
+<img width="1312" alt="Pasted Graphic 93" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/4cf66107-b071-448b-839e-2187a0ef14a6">
+
+<img width="1202" alt="Pasted Graphic 91" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/5410267c-0adc-4edb-b3e8-8d09f6b688c3">
+
+<img width="272" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/466449e6-b3f5-4060-ab3d-99ac4dad30bd">
+
+￼
+
+
+￼
 
 ### Escenario 2: Consulta de Videos 
 
