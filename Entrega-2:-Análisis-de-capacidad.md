@@ -153,8 +153,26 @@ En este experimentos cabe destacar la capacidad del sistema para ejecutar las co
 - Contar con un mecanismo de throttling en la capa de api para acordar un número máximo de consultas soportadas.
 - En caso de tener que soportar una carga muy elevada de consultas, validar estrategia de caché.
 
-**Experimento 2:**
+**Experimento 2:**: Video ilustrativo
 
+Configuración de concurrencia
+
+<img width="258" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/5178bd2a-9fda-4aea-9b62-6232c18c2d2a">
+
+
+Ilustración de resultados
+
+<img width="1312" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/08fa1704-4404-4896-8fbb-fdf3d9ba54cb">
+
+<img width="1202" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/1de56a2e-7c37-4bbe-aa58-28daf7b0f1ca">
+
+
+<img width="1070" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/b0ab453f-1fc0-4be7-978e-3e1a5367b8f7">
+
+
+Monitor de la base de datos
+
+<img width="446" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/7c384ce2-efdd-4d83-a7f8-160f994e5be0">
 
 
 
