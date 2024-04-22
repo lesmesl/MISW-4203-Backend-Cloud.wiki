@@ -13,7 +13,6 @@ Analizamos documentación técnica y guías de implementación proporcionadas po
 ### Actividades: 
 * [Actividades requeridas para la migración inicial de la aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15056679/Migrando.Proyecto.a.GCP.pdf)
 * [Video de Presentación Migración a GCP y cumplimiento de requerimientos](https://www.loom.com/share/450b37fd483f436c989ddeb7b741f849?sid=e89b60f6-928b-4302-a11d-c4e66d307e0a)
-* [Presentación migración a GCP y cumplimiento de requerimientos](https://uniandes-miso.slack.com/archives/C06SW2NV3TN/p1713750031976619)
 * [Documentación del API](https://www.postman.com/speeding-sunset-217733/workspace/public-idrl-api-uniandes/request/5831053-6dffd3de-621a-4b7d-8412-abee0b6061e2)
 
 * [Documento de escenarios y resultados de las pruebas de estrés](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-An%C3%A1lisis-de-capacidad)
