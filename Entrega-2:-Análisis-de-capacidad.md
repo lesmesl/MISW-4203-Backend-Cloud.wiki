@@ -43,6 +43,13 @@ Ilustración de resultados:
 
 <img width="1203" alt="Pasted Graphic 88" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/7c388ccf-81b4-4b65-8ec1-86a938c608db">
 
+<img width="1064" alt="Pasted Graphic 90" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/0c2ad4c9-ae42-4fa4-9bf0-520fe3af0580">
+
+<img width="271" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/ed4209ca-9b24-4916-8021-8a86842dfddd">
+
+El sistema atendió 2.2 transacciones por segundo y tuvo un tiempo de respuesta promedio de 4542 ms. Así mismo, procesó 5.9 archivos por minuto. No se presentó ningún error en el consumo de recursos. 
+
+
 
 
 
