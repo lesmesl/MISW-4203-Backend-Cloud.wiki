@@ -11,15 +11,17 @@
 Analizamos documentación técnica y guías de implementación proporcionadas por GCP, específicamente para los servicios de Compute Engine y Cloud SQL, para garantizar una configuración óptima y adecuada de nuestra infraestructura en la nube.
 
 ### Actividades: 
-* Actividades requeridas para la migración inicial de la aplicación
-
+* [Actividades requeridas para la migración inicial de la aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15056679/Migrando.Proyecto.a.GCP.pdf)
+* [Presentación migración a GCP y cumplimiento de requerimientos](https://uniandes-miso.slack.com/archives/C06SW2NV3TN/p1713750031976619)
+* [Documentación del API](https://www.postman.com/speeding-sunset-217733/workspace/public-idrl-api-uniandes/request/5831053-6dffd3de-621a-4b7d-8412-abee0b6061e2)
 
 * Documento de escenarios y resultados de las pruebas de estrés
       * Página Wiki E1- Arquitectura de la Aplicación]()
       * E2-Arquitectura de la aplicación]()
 * Documento de la arquitectura de la aplicación
       * Página Wiki E1- Arquitectura de la Aplicación]()
-      * E2-Arquitectura de la aplicación]()
+      * [E2-Arquitectura de la aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/22087913/6e1475a1-95b5-46d9-82fb-88ae11dfc438)
+
 
 Otras actividades: 
 * Aplicación desplegada y en ejecución sobre GCP.
