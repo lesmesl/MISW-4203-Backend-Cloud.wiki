@@ -37,6 +37,13 @@ Configuración de concurrencia:
 
 <img width="265" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/b0638a91-6a77-4714-99be-17850198ce0e">
 
+Ilustración de resultados: 
+
+<img width="1312" alt="Pasted Graphic 87" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/297a6c12-93b5-4733-bc84-037f41bb3f01">
+
+<img width="1203" alt="Pasted Graphic 88" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/7c388ccf-81b4-4b65-8ec1-86a938c608db">
+
+
 
 
 ### Escenario 2: Consulta de Videos 
