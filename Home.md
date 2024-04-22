@@ -79,9 +79,6 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
     
 * **Análisis de Capacidad**
 
-  * **Ajuste del documento del plan de análisis de capacidad**
-     * [**Pagina Wiki E1 - Ajuste del Plan de Análisis de Capacidad**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-An%C3%A1lisis-de-Capacidad)
-
   * **Ejecución pruebas de estrés sobre el modelo de despliegue Semana 3**
      * [**Pagina Wiki E2 - Análisis de Capacidad**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-An%C3%A1lisis-de-capacidad)
    
