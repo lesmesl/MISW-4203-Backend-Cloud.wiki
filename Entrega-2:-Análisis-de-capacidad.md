@@ -33,6 +33,10 @@ Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos d
 
 [Video ilustrativo](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EWymiLr8sdpOkaJpT0UO60UB7CQ332wuCZSbC4XtM3SBdA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=EtwnG5)
 
+Configuración de concurrencia: 
+
+<img width="265" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/b0638a91-6a77-4714-99be-17850198ce0e">
+
 
 
 ### Escenario 2: Consulta de Videos 
