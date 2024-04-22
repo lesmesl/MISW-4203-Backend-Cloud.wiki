@@ -114,7 +114,8 @@ Ilustración de resultados
 
 <img width="284" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/8110507a-ad1b-4901-bcd6-b9e492822cc3">
 
-￼
+￼En este experimento encontramos un punto de fallo, donde si bien el throughput se elevó a 2,4 transacciones por segundo, se encuentra un cuello de botella en el acceso al recurso conexión de base de datos del pool de conexiones hacia postgresql. Actualmente configurado con 5 conexiones concurrentes, máximo hasta 10 y un tiempo de espera de hasta 30 segundos para asignar la conexión.  En la medición realizada se lograron procesar 4.74 archivos por minuto confirmando que ante el aumente de la concurrencia se reduce la capacidad de procesamiento de archivos por minuto. 
+
 
 ### Escenario 2: Consulta de Videos 
 
