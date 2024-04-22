@@ -389,5 +389,24 @@ Los resultados de cada escenario se validaron tres veces para asegurar consisten
 ## Conclusiones
 Las pruebas demostraron que la infraestructura actual puede soportar la carga esperada sin sufrir degradación en el rendimiento, cumpliendo con los requisitos del sistema para la International FPV Drone Racing League (IDRL). Se recomienda continuar con el ajuste de la capacidad según sea necesario para futuras expansiones o incrementos en la demanda del usuario.
 
+**Carga de Videos:**
+
+Throughput: 
+- Comparable en los dos ambientes, en local 2/segundo en cloud 31/minuto. 
+
+Tiempo de respuesta
+- En ambiente local, sin tener que hacer uso de la red y con una máquina MacBook Pro con un procesador Apple M1 se logró establecer una franja predecible de tiempo de respuesta con un tiempo de respuesta medio de 5 segundos con una carga de 5 consultas concurrentes por segundo.
+- En GCP, la aplicación migrada si bien tuve que modificarse para establecer la conexión con el sistema de archivos, postgreSQL y el worker, NO está diseñada para la nube y el despliegue se realizó con recursos mínimos. Lo anterior redundó en que el mejor escenario de validación se tuvo con una carga de 1,5 usuarios por segundo (70% menos que en local) con tiempo de respuesta medio de 27,3 segundos.  
+ 
+
+Cuello de botella:
+- Se encontró en local y en nube que el cuello de botella fué el pool de conexiones hacia la base de datos. 
+
+Número de archivos procesados por minuto: 
+- Local: 5 videos por minuto (video de 5.6MB y 52 segundos de duración)
+- GPC: 0,5 videos por minuto. 
+
+
+
 
 ## Documentación Relacionada 
