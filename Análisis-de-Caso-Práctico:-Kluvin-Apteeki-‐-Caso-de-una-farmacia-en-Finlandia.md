@@ -134,3 +134,4 @@ En comparación con los sistemas actuales y otras opciones, el Sistema 3 ofrece 
 
 Seleccionando esta solución basada en la nube que ofrece un equilibrio entre costo, seguridad, flexibilidad y escalabilidad. Consideramos que tiene los elementos necesarios y se acompaña de otros atributos como la reputación del proveedor, la calidad del soporte técnico y la facilidad de integración con sistemas existentes.
 
+[** Video Sustentación del Caso**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EU9lU0f19ENFqnyTcOKODS0BKJvarij5OsrZKlnIwgDkJg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=BQZRiC)
