@@ -57,11 +57,6 @@ _Nota: Dado que se debe evitar que el usuario se quede esperando a que sus video
 
 ### [Diseño de la Arquitectura Semana 3](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
    * [**Página Wiki E2- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
-      * [Arquitectura refinada de la aplicación]()
-      * [Conclusiones derivadas de las pruebas de estrés ejecutadas]()
-      * [Consideraciones adicionales para continuar escalando la aplicación]()
-      * [Modificaciones de las características de los recursos empleados]()
-      * [Limitaciones del desarrollo realizado]()
    * [**E2 - Arquitectura de la Aplicación.pdf**]()
    * [**Video**]()
 
