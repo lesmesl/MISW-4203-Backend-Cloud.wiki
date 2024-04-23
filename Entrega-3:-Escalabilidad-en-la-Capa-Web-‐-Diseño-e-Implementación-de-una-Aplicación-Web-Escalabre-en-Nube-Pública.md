@@ -32,7 +32,7 @@ almacenamiento.
    - Modificar aplicaciones web y worker  tal que los archivos (cargados y editados) se dirijan al contenedor de objetos es decir para dirigir archivos al bucket de Cloud Storage.
    - Emplee cuentas de servicio para conectarse de forma segura
 al bucket.
-4. **Cumplimiento de requerimientos funcionales y despliegue del proyecto IDRL 
+4. **Cumplimiento de requerimientos funcionales y despliegue del proyecto IDRL** 
    - Desplegar la instancia que soporta la capa worker
    - Desplegar la instancia que soporta el sistema de base de datos
    - Validar el funcionamiento de endpoints definidos en la primera entrega.
