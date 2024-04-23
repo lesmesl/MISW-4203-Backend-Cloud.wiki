@@ -88,3 +88,32 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
 
 * **Otros**
   * [**Análisis de Caso Práctico: Kluvin Apteekki - Caso de Una Farmacia en Finlandia**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/An%C3%A1lisis-de-Caso-Pr%C3%A1ctico:-Kluvin-Apteeki-%E2%80%90-Caso-de-una-farmacia-en-Finlandia)
+
+
+
+
+
+## Semanas 4-5: Entrega 3 - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública – Escalabilidad en la Capa Web
+
+### Actividades Previas - Backend:
+
+### Entregables Semana 4-5:
+* **Despliegue de la aplicación con escalabilidad en la capa web**
+  * **Actividades requeridas para Despliegue de la Aplicación con escalabilidad en la capa web**
+    * [**Pagina de la wiki Entrega 3: Escalabilidad en la Capa Web - Diseño e Implementación de una Aplicación Web Escalabre en Nube Pública en GCP**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Escalabilidad-en-la-Capa-Web-%E2%80%90-Dise%C3%B1o-e-Implementaci%C3%B3n-de-una-Aplicaci%C3%B3n-Web-Escalabre-en-Nube-P%C3%BAblica)
+    * [**Actualización de Postman - Link URL **]()
+    * [**Video de Aplicación**]()
+      
+* **Arquitectura de la Aplicación**
+    * [**Página Wiki Entrega 3- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
+    * [**Video Entrega 3 - Arquitectura de la Aplicación**]()
+
+
+* **Análisis de Capacidad**
+  * **Ejecución pruebas de estrés sobre el modelo de despliegue Semana 3**
+     * [**Pagina Wiki Entrega 3 - Análisis de Capacidad**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-An%C3%A1lisis-de-Capacidad)
+     * [**Video Entrega 3 - Análisis de Capacidad**]()
+   
+* [**Manual de Despliegue de la aplicación con escalabilidad en la capa web**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Manual-de-Despliegue-%E2%80%90-Escalabilidad-en-la-Capa-Web)
+
+
