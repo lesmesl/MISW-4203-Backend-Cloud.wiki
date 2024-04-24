@@ -137,11 +137,7 @@ Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos d
 Los resultados de cada escenario se validaron tres veces para asegurar consistencia y evitar sesgos estacionales.
 
 
-## Análisis Comparativo Entrega 2 y Entrega 3 
-
-
-
-## Análisis de Resultados y Conclusiones
+## Análisis de Resultados y Conclusiones Entrega 3
 
 * **Conclusión del ejercicio de pruebas en escenario 1 y 2:** 
 - **Throughput**: 
@@ -154,6 +150,27 @@ Los resultados de cada escenario se validaron tres veces para asegurar consisten
 - **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente
 
 ## Sustentación de Pruebas Entrega 3
- 
 * [Video de Escenario 1]() 
 * [Video de Escenario 2]()
+
+
+## Análisis Comparativo Entrega 2 y Entrega 3 
+
+- **Resultados Generales de la Entrega 2**: 
+
+- **Resultados Generales de la Entrega 3**: 
+
+#### Comparación entre la Entrega 2 y la Entrega 3
+
+Al comparar los resultados obtenidos en ambas entregas, se destacan varias mejoras clave:
+
+* **Conclusión del ejercicio de pruebas en escenario 1 y 2 en las 2 entregas:** 
+- **Throughput**: 
+- **Tiempo de respuesta**:
+- **Utilización**
+- **Número máximo de archivos procesados por unidad de tiempo**:
+- **Número de usuarios atendidos por unidad de tiempo**:
+- **Cuellos de botella que afectan el desempeño de la aplicación**:
+- **Cuántas transacciones soporta la instancia de base de datos seleccionada**
+- **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente
+
