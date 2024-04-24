@@ -8,18 +8,18 @@
 ## Herramienta para Análisis de Capacidad
 
 **Herramienta Utilizada: Apache JMeter**
-Apache JMeter, una aplicación de código abierto desarrollada en Java, se empleó para efectuar pruebas de estrés en la aplicación web. JMeter simuló peticiones a nivel del protocolo HTTP para representar la carga de cientos de usuarios concurrentemente, proporcionando un análisis detallado de rendimiento y capacidad.
+Apache JMeter se empleó nuevamente para generar peticiones HTTP simulando la carga de hasta 600 usuarios concurrentes. Esta herramienta proporcionó una visión clara del rendimiento y la capacidad de la aplicación en condiciones de alta demanda y permitiendo un análisis comparativo detallado del rendimiento y la capacidad antes y después de las optimizaciones de escalabilidad. 
 
 ## Metodología de las Pruebas
-Se utilizaron diversas configuraciones de JMeter para simular diferentes niveles de carga, desde 10 hasta 600 usuarios concurrentes, verificando el rendimiento del sistema en cada escenario.
+Se utilizaron diversas [Configuraciones de JMeter](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/ERDaEjy1PPNJuyncFd8P0VgBHHd7WUsKvweJbnYV7PjZ_Q?e=oUrpUg) para simular Las pruebas se configuraron con cargas de 10 a 600 usuarios concurrentes, utilizando las mismas configuraciones que en la Entrega 2 para asegurar comparabilidad durante los análisis de resultados. 
 
 ## Entorno de Prueba
 El entorno de prueba consistió en:
 - **Infraestructura**: Ejecución de contenedores localmente, con pruebas realizadas en instancia de cómputo independiente en la nube. 
-- **Hardware**: Utilización de un equipo con Apple M1 Pro y 16 GB en Memoria RAM.
-- **Red**: Conexión de alta velocidad utilizada para simular accesos concurrentes, sin requerimiento de red para las pruebas locales iniciales.
-- **Pruebas con Videos de Tamaño Promedio**: Se evaluó la capacidad de procesamiento y el tiempo de respuesta con cargas de videos entre 5MB. 
-- **Restricciones del Escenario** : Los archivos de video durante las pruebas deben tener una relación de aspecto distinta a 16:9 y una duración mínima especificada.
+- **Hardware**: Utilización de un equipo con Apple M1 Pro y 16 GB en Memoria RAM. Adicionalmente, se utilizó una instancia en la nube.
+- **Red**: Conexión de alta velocidad utilizada para simular accesos concurrentes.
+- **Pruebas con Videos de Tamaño Promedio**: Se evaluó la capacidad de procesamiento y el tiempo de respuesta con cargas de videos entre 5MB, y las optimizaciones realizadas posterior a la escalibilidad. 
+- **Restricciones del Escenario**: El archivo de video a editar durante las pruebas debe contar con una relación de aspecto distinta  a 16:9 y una duración que sea superior a los 20 segundos que admite la plataforma.
 
 ## Criterios de Aceptación
 Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos de respuesta y la utilización de recursos del sistema, enfocándose en:
@@ -31,39 +31,129 @@ Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos d
 
 # Escenarios de Pruebas y Ejecución de pruebas de Estrés
 
-## Escenario 1: Carga de videos Local
-### **Experimento 1:**
-### **Experimento 2** 
-### **Experimento 3**  
-### **Experimento 4**
 
-## Escenario 2: Consulta de Videos Local
-### **Experimento 1:**: 
-### **Experimento 2:**: 
+### Escenario 1: Carga de videos Local
 
-## Escenario 3: Carga de videos en la Nube
-### **Experimento 1:**
-### **Experimento 2:**
-### **Experimento 3:**
+[Archivo JMX para JMeter](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/ERDaEjy1PPNJuyncFd8P0VgBHHd7WUsKvweJbnYV7PjZ_Q?e=oUrpUg)
+
+#### Experimento 1
+- **Configuración de Concurrencia:** 
+- **Throughput:** 
+- **Tiempo de Respuesta:** 
+- **Ilustración de resultados:**
+- **Conclusiones:** 
+
+#### Experimento 2
+- **Configuración de Concurrency:** 
+- **Throughput:** 
+- **Tiempo de Respuesta:**
+- **Ilustración de resultados:**
+- **Conclusiones:**
+
+#### Experimento 3
+- **Configuración de Concurrency:**
+- **Throughput:** 
+- **Tiempo de Respuesta:** 
+- **Ilustración de resultados:**
+- **Conclusiones:** 
+
+#### Experimento 4
+- **Configuración de Concurrencia:** 
+- **Throughput:** 
+- **Tiempo de Respuesta:** 
+- **Ilustración de resultados:**
+- **Conclusiones:** 
+
+### Escenario 2: Consulta de Videos Local
+
+* [Archivo JMX para JMeter](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EZ2kWETHYHxIhrwweDltgeABjyEt1dzDhBzkdG0q0GQ8iQ?e=5BX7pk)
+
+#### Experimento 1
+- **Configuración de Concurrencia:** 
+- **Throughput:** 
+- **Tiempo de Respuesta:**
+- **Ilustración de resultados:**
+- **Conclusiones:** 
+
+#### Experimento 2
+- **Configuración de Concurrencia:**
+- **Throughput:** 
+- **Tiempo de Respuesta:** 
+- **Ilustración de resultados:**
+- **Conclusiones:** 
+
+### Escenario 3: Carga de videos en la Nube
+
+[Archivo JMX para JMeter](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/ERDaEjy1PPNJuyncFd8P0VgBHHd7WUsKvweJbnYV7PjZ_Q?e=oUrpUg)
+
+#### Experimento 1
+- **Configuración de Concurrencia:** 
+- **Throughput:** 
+- **Tiempo de Respuesta:**
+- **Ilustración de resultados:**
+- **Conclusiones:** 
+
+#### Experimento 2
+- **Configuración de Concurrencia:** 
+- **Throughput:** 
+- **Tiempo de Respuesta:** 
+- **Ilustración de resultados:**
+- **Conclusiones:** 
+
+#### Experimento 3
+- **Configuración de Concurrencia:** 
+- **Throughput:** 
+- **Tiempo de Respuesta:** 
+- **Ilustración de resultados:**
+- **Conclusiones:** 
+
+### Escenario 4: Consulta de Videos en la Nube
+
+* [Archivo JMX para JMeter](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EZ2kWETHYHxIhrwweDltgeABjyEt1dzDhBzkdG0q0GQ8iQ?e=5BX7pk)
 
 
+#### Experimento 1
+- **Configuración de Concurrencia:** 
+- **Throughput:** 
+- **Tiempo de Respuesta:** 
+- **Ilustración de resultados:**
+- **Conclusiones:** 
 
-## Escenario 4: Consulta de Videos en la Nube
-### **Experimento 1: **
-### **Experimento 2:**
-### **Experimento 3:**
+#### Experimento 2
+- **Configuración de Concurrencia:** 
+- **Throughput:** 
+- **Tiempo de Respuesta:** 
+- **Ilustración de resultados:**
+- **Conclusiones:**
 
-
+#### Experimento 3
+- **Configuración de Concurrencia:** 
+- **Throughput:** 
+- **Tiempo de Respuesta:** 
+- **Ilustración de resultados:**
+- **Conclusiones:** 
 
 ## Ratificación de Resultados
 Los resultados de cada escenario se validaron tres veces para asegurar consistencia y evitar sesgos estacionales.
 
-## Conclusiones
+
+## Análisis Comparativo Entrega 2 y Entrega 3 
 
 
 
+## Análisis de Resultados y Conclusiones
 
+* **Conclusión del ejercicio de pruebas en escenario 1 y 2:** 
+- **Throughput**: 
+- **Tiempo de respuesta**:
+- **Utilización**
+- **Número máximo de archivos procesados por unidad de tiempo**:
+- **Número de usuarios atendidos por unidad de tiempo**:
+- **Cuellos de botella que afectan el desempeño de la aplicación**:
+- **Cuántas transacciones soporta la instancia de base de datos seleccionada**
+- **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente
 
-
-
-## Documentación Relacionada 
+## Sustentación de Pruebas Entrega 3
+ 
+* [Video de Escenario 1]() 
+* [Video de Escenario 2]()
