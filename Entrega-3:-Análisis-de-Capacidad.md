@@ -146,8 +146,8 @@ Los resultados de cada escenario se validaron tres veces para asegurar consisten
 - **Número máximo de archivos procesados por unidad de tiempo**:
 - **Número de usuarios atendidos por unidad de tiempo**:
 - **Cuellos de botella que afectan el desempeño de la aplicación**:
-- **Cuántas transacciones soporta la instancia de base de datos seleccionada**
-- **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente
+- **Cuántas transacciones soporta la instancia de base de datos seleccionada**:
+- **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente**:
 
 ## Sustentación de Pruebas Entrega 3
 * [Video de Escenario 1]() 
@@ -171,6 +171,6 @@ Al comparar los resultados obtenidos en ambas entregas, se destacan varias mejor
 - **Número máximo de archivos procesados por unidad de tiempo**:
 - **Número de usuarios atendidos por unidad de tiempo**:
 - **Cuellos de botella que afectan el desempeño de la aplicación**:
-- **Cuántas transacciones soporta la instancia de base de datos seleccionada**
-- **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente
+- **Cuántas transacciones soporta la instancia de base de datos seleccionada**:
+- **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente***:
 
