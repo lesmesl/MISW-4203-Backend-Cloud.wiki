@@ -2,7 +2,11 @@
 
 ## Objetivo
 
+En esta entrega, nos centramos en escalar la capa web de nuestra aplicación para la International FPV Drone Racing League (IDRL), asegurando que pueda manejar eficientemente un volumen creciente de tráfico y demandas de procesamiento. Implementamos políticas de autoscaling, utilizamos balanceadores de carga y configuramos almacenamiento en la nube escalable.
+
 ## Descripción 
+
+Esta fase del proyecto se dedicó a optimizar y escalar la infraestructura tecnológica para soportar un mayor número de usuarios y procesos simultáneos, mejorando la capacidad de respuesta y la eficiencia del sistema.
 
 ## Información del Equipo de Desarrollo
 
@@ -18,7 +22,7 @@
 
 ## Contexto del Problema
 
-
+La IDRL busca proporcionar una plataforma robusta y escalable que permita a los usuarios subir y consultar videos de carreras de drones, promoviendo la competencia y el engagement en la comunidad FPV.
 - [Wiki del Proyecto](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki)
 - [Readme](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/README.md)
 
@@ -31,8 +35,9 @@
   - Fomentar la participación y el compromiso dentro de la comunidad FPV en América Latina.
   - Posicionar a IDRL como un líder en la escena internacional de carreras de drones FPV.
 
-### Objetivos del despliegue 
-L 
+### Objetivos de la entrega 3 
+
+Nos centramos en escalar la capa web de nuestra aplicación para la International FPV Drone Racing League (IDRL), asegurando que pueda manejar eficientemente un volumen creciente de tráfico y demandas de procesamiento. Implementamos políticas de autoscaling, utilizamos balanceadores de carga y configuramos almacenamiento en la nube escalable.
 
 ### **Funciones Técnicas Clave:**
 
@@ -49,57 +54,107 @@ _Nota: Dado que se debe evitar que el usuario se quede esperando a que sus video
 ## Arquitectura de la Solución
 
 #### [**Diseño de la Arquitectura Inicial Semana 1-2**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Arquitectura-de-la-Aplicaci%C3%B3n:--International-FPV-Drone-Racing-League-(IDRL))
-  * [**Página Wiki E1- Arquitectura de la Aplicación Semana 1-2**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Arquitectura-de-la-Aplicaci%C3%B3n:--International-FPV-Drone-Racing-League-(IDRL))
-  * **Arquitectura Inicial Semana 1-2** 
+* **Arquitectura Inicial Semana 1-2 - Entrega 1** 
+   * [**Página Wiki E1- Arquitectura de la Aplicación Semana 1-2**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Arquitectura-de-la-Aplicaci%C3%B3n:--International-FPV-Drone-Racing-League-(IDRL))
    * [Vista Funcional - Semana 1-2](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/78b516c6-ab82-43e4-9a8e-67de17aa9970)
    * [Vista Despliegue - Semana 1-2](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/10b0403e-305b-4727-9343-b86ad3803150)
 
-### Arquitectura Semana 3
-[Video Explicativo](https://www.loom.com/share/450b37fd483f436c989ddeb7b741f849?sid=e89b60f6-928b-4302-a11d-c4e66d307e0a)
-[Diagrama de despliegue](https://github-production-user-asset-6210df.s3.amazonaws.com/22087913/324313640-6e1475a1-95b5-46d9-82fb-88ae11dfc438.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240422%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240422T045759Z&X-Amz-Expires=300&X-Amz-Signature=dd0b7bcbea2cfb3c662404d13d0fd08ab3e4d94ea383f1cd66b34b5825eb37ef&X-Amz-SignedHeaders=host&actor_id=142738381&key_id=0&repo_id=784406232)
-
-
-### Arquitectura refinada de la aplicación Semana 3
-La arquitectura desplegada en GCP consta de las siguientes instancias y servicios:   
-* Web Server: Una instancia Compute Engine dedicada a alojar la API del servidor web.
-* Worker: Una instancia Compute Engine destinada al procesamiento de trabajos en segundo plano, como la edición de videos.
-* File Server: Otra instancia Compute Engine utilizada como servidor NFS para el almacenamiento de archivos.
-* Base de datos: Un servicio Cloud SQL que gestiona la persistencia de datos transaccionales.
+#### [**Arquitectura Semana 3 - Entrega 2**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-Arquitectura-de-la-Aplicaci%C3%B3n)
+  * [**Página Wiki E2- Arquitectura de la Aplicación Semana 1-2**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-2:-Arquitectura-de-la-Aplicaci%C3%B3n)
+  * [Video Explicativo Semana 3](https://www.loom.com/share/450b37fd483f436c989ddeb7b741f849?sid=e89b60f6-928b-4302-a11d-c4e66d307e0a)
   * [Vista Despliegue - Semana 3](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/e200ac77-9e2d-49af-9200-65c706690ae0)
 
 
-* Cambios y Mejoras Implementadas
- - Se han realizado optimizaciones para mejorar el rendimiento y la escalabilidad de la plataforma:
+### [Arquitectura Semana 4-5](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))  
 
-- Ajustes en la configuración del servidor web para manejar mejor las sesiones de usuario.
-- Mejoras en la gestión de la base de datos para incrementar la eficiencia en operaciones bajo carga. 
+### Arquitectura refinada de la aplicación Semana 4-5
 
+Durante las semanas 4 y 5, realizamos importantes mejoras en la arquitectura para aumentar la capacidad y eficiencia del sistema:
 
+* **Arquitectura de la Aplicación**
+  * [Pagina de la Wiki - Entrega 3: Arquitectura de la Aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
+  * [E3 - Arquitectura de la Aplicación.pdf]()
+  * [Diagrama de Despliegue Semana 4-5]()
 
-## Arquitectura Semana 4-5  
-
+* **Cambios y Mejoras Implementadas**: Realizamos una serie de cambios y mejoras significativas en la arquitectura de la aplicación. Estos cambios estaban enfocados en optimizar tanto el rendimiento como la escalabilidad de la plataforma para manejar un incremento en el tráfico de usuarios y en la carga de procesamiento de datos:
+  * Optimizaciones del Servidor Web
+    * Autoscaling: Incorporar las políticas de autoscaling para los servidores web que alojan nuestra API, basándonos en métricas precisas de uso de CPU y memoria, permitiendo una respuesta más ágil durante picos de demanda.
+    * Balanceo de Carga: Configuración del balanceador de carga para optimizar la distribución de tráfico y mejorar la eficiencia de respuesta.
+  * Mejoras en la Base de Datos
+    * Optimización de Consultas: Refinamos las consultas para acelerar las operaciones y reducir la carga en la base de datos.
+  * Actualización del Almacenamiento de Archivos
+    * Cloud Storage: Gestión del manejo de archivos de videos para agilizar las operaciones de carga, consulta y descarga.
+    * Gestión de Recursos y Monitorización: Se gestiona la monitorización con alertas para identificar y resolver rápidamente problemas de rendimiento o seguridad. Posteriormente, optimizamos la automatización para una gestión más eficiente y adaptativa de los recursos.
 
 
 ##  Desarrollo e Implementación
 
+* **Despliegue de la aplicación con escalabilidad en la capa web**
 
+  * Actividades requeridas para Despliegue de la Aplicación con escalabilidad en la capa web
+    * [Pagina de la wiki Entrega 3: Escalabilidad en la Capa Web - Diseño e Implementación de una Aplicación Web Escalabre en Nube Pública en GCP]()
+    * [**Actualización de Postman - Link URL**]()
+    * [Video de Aplicación]()
 
 ## Pruebas de Carga y Escalabilidad
+
+* **Análisis de Capacidad**
+  * [Pagina de la Wiki de Documentación - E3: Analisis de Capacidad](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-An%C3%A1lisis-de-Capacidad)
+  * [E3 - Análisis de Capacidad.pdf]()
 
 
 ## Conclusiones derivadas de las pruebas de estrés ejecutadas
 
+Las pruebas de estrés realizadas proporcionaron insights importantes sobre la capacidad de la aplicación para manejar cargas elevadas:
+- **Resiliencia y Estabilidad:** La aplicación demostró una excelente resistencia y estabilidad bajo cargas de usuario intensas.
+- **Rendimiento de la Base de Datos:** Las optimizaciones implementadas en Cloud SQL ayudaron a manejar un mayor volumen de transacciones eficientemente, aunque se identificaron oportunidades para mejorar la gestión de conexiones durante picos de carga.
+- **Tiempos de Respuesta:** A pesar de las mejoras generales, los tiempos de respuesta en escenarios de carga máxima pueden beneficiarse de optimizaciones adicionales, particularmente en procesos que involucran interacciones con el almacenamiento de archivos.
 
 ## Consideraciones adicionales para continuar escalando la aplicación
-
-
+Para facilitar un crecimiento continuo y eficiente de la aplicación, recomendamos las siguientes estrategias:
+- **Expansión de Infraestructura:** Investigar el uso de tecnologías de contenedores como Kubernetes para una mejor autoscaling y gestión de recursos.
+- **Mejoras en Caching:** Extender las implementaciones de caching para reducir la carga en la base de datos y mejorar los tiempos de respuesta.
+- **Optimización Continua de Recursos:** Seguir revisando y ajustando los parámetros de los recursos para maximizar la eficiencia.
 
 ## Modificaciones de las características de los recursos empleados
 
+Durante este periodo, se ajustaron varios recursos para mejorar el rendimiento y la escalabilidad:
+- **Servidores Web:** Se incrementaron la cantidad y capacidad de las instancias de Compute Engine para los servidores web.
+- **Base de Datos:** Se aumentaron los recursos de Cloud SQL para soportar un mayor volumen de transacciones.
+- **Almacenamiento:** Se expandió la capacidad de Cloud Storage, mejorando la configuración de seguridad y acceso.
+
 ### Características de los Recursos Empleados
 
+Durante las semanas 4-5 de la Entrega 3, hicimos varias modificaciones a los recursos empleados en nuestra infraestructura para mejorar la escalabilidad y el rendimiento de la aplicación IDRL. A continuación, se detallan las características principales de los recursos utilizados:
+
+#### Servidores Web
+- **Tipo de Instancia:** Utilizamos instancias Compute Engine en Google Cloud Platform.
+- **Configuración:** Cada instancia está equipada con 2 vCPU y 4 GiB de RAM para manejar eficientemente el tráfico web.
+- **Autoscaling:** Configurado para escalar automáticamente basado en la carga, con políticas que ajustan el número de instancias activas según la demanda.
+
+#### Base de Datos
+- **Servicio:** Cloud SQL de Google Cloud.
+- **Tipo de Instancia:** Instancias optimizadas para memoria para mejorar el rendimiento en operaciones de lectura/escritura intensivas.
+- **Características:** Backup automático y capacidades de failover para garantizar la disponibilidad y la integridad de los datos.
+
+#### Almacenamiento de Archivos
+- **Servicio:** Google Cloud Storage.
+- **Configuración:** Buckets configurados para almacenar videos originales y editados, con acceso controlado mediante políticas de seguridad robustas.
+- **Optimización:** Implementación de mejores prácticas de seguridad y rendimiento para manejar el acceso y la transferencia de datos grandes.
+
+#### Balanceadores de Carga
+- **Servicio:** Google Cloud Load Balancing.
+- **Configuración:** Configurados para distribuir uniformemente las solicitudes entrantes a los servidores web disponibles, mejorando la disponibilidad y la respuesta del sistema.
+
+#### Monitoreo y Operaciones
+- **Herramientas:** Utilizamos Google Cloud Monitoring y Logging para supervisar el rendimiento y la salud del sistema en tiempo real.
+- **Alertas:** Configuración de alertas proactivas para detectar y responder a condiciones anormales de operación o rendimiento.
+
+
 ## Limitaciones del desarrollo realizado
-
-
+Identificamos varias limitaciones durante el desarrollo que influyen en nuestra capacidad para realizar optimizaciones adicionales:
+- **Complejidad de la Configuración:** La configuración de la infraestructura escalable ha sido compleja y consume significativos recursos y tiempo.
+- **Dependencia de Servicios Externos:** La dependencia de servicios gestionados limita nuestra capacidad para realizar ajustes directos y personalizados en algunos aspectos del sistema.
+- **Retos de Integración:** La integración de diversos servicios y herramientas, aunque poderosa, ha presentado desafíos de compatibilidad y estabilidad.
 
 
