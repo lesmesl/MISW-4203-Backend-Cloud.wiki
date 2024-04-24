@@ -89,7 +89,7 @@ La implementación de autoscaling y balanceadores de carga ha mejorado significa
 
 Realizamos pruebas de estrés exhaustivas para validar la capacidad de la aplicación de soportar cargas elevadas sin degradar el rendimiento. Estas pruebas fueron cruciales para ajustar nuestras políticas de autoscaling y configuraciones del balanceador de carga.
 
-* **Análisis de Capacidad*
+* **Análisis de Capacidad**
   * [Pagina de la Wiki de Documentación - E3: Analisis de Capacidad](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-An%C3%A1lisis-de-Capacidad)
   * [E3 - Análisis de Capacidad.pdf]()
 
