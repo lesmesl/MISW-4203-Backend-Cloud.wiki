@@ -65,8 +65,6 @@ _Nota: Dado que se debe evitar que el usuario se quede esperando a que sus video
 
 ### [**Arquitectura Semana 4-5  - Entrega 3**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))  
 
-### Arquitectura refinada de la aplicación Semana 4-5
-
 Durante las semanas 4 y 5, realizamos importantes mejoras en la arquitectura para aumentar la capacidad y eficiencia del sistema:
  * [Pagina de la Wiki - Entrega 3: Arquitectura de la Aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
  * [E3 - Arquitectura de la Aplicación.pdf]()
@@ -82,25 +80,19 @@ Durante las semanas 4 y 5, realizamos importantes mejoras en la arquitectura par
     * Cloud Storage: Gestión del manejo de archivos de videos para agilizar las operaciones de carga, consulta y descarga.
     * Gestión de Recursos y Monitorización: Se gestiona la monitorización con alertas para identificar y resolver rápidamente problemas de rendimiento o seguridad. Posteriormente, optimizamos la automatización para una gestión más eficiente y adaptativa de los recursos.
 
-
 ##  Desarrollo e Implementación
-
 * **Despliegue de la aplicación con escalabilidad en la capa web**
-
   * Actividades requeridas para Despliegue de la Aplicación con escalabilidad en la capa web
     * [Pagina de la wiki Entrega 3: Escalabilidad en la Capa Web - Diseño e Implementación de una Aplicación Web Escalabre en Nube Pública en GCP]()
     * [**Actualización de Postman - Link URL**]()
     * [Video de Aplicación]()
 
 ## Pruebas de Carga y Escalabilidad
-
 * **Análisis de Capacidad**
   * [Pagina de la Wiki de Documentación - E3: Analisis de Capacidad](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-An%C3%A1lisis-de-Capacidad)
   * [E3 - Análisis de Capacidad.pdf]()
 
-
 ## Conclusiones derivadas de las pruebas de estrés ejecutadas
-
 Las pruebas de estrés realizadas proporcionaron insights importantes sobre la capacidad de la aplicación para manejar cargas elevadas:
 - **Resiliencia y Estabilidad:** La aplicación demostró una excelente resistencia y estabilidad bajo cargas de usuario intensas.
 - **Rendimiento de la Base de Datos:** Las optimizaciones implementadas en Cloud SQL ayudaron a manejar un mayor volumen de transacciones eficientemente, aunque se identificaron oportunidades para mejorar la gestión de conexiones durante picos de carga.
@@ -113,14 +105,12 @@ Para facilitar un crecimiento continuo y eficiente de la aplicación, recomendam
 - **Optimización Continua de Recursos:** Seguir revisando y ajustando los parámetros de los recursos para maximizar la eficiencia.
 
 ## Modificaciones de las características de los recursos empleados
-
 Durante este periodo, se ajustaron varios recursos para mejorar el rendimiento y la escalabilidad:
 - **Servidores Web:** Se incrementaron la cantidad y capacidad de las instancias de Compute Engine para los servidores web.
 - **Base de Datos:** Se aumentaron los recursos de Cloud SQL para soportar un mayor volumen de transacciones.
 - **Almacenamiento:** Se expandió la capacidad de Cloud Storage, mejorando la configuración de seguridad y acceso.
 
 ### Características de los Recursos Empleados
-
 Durante las semanas 4-5 de la Entrega 3, hicimos varias modificaciones a los recursos empleados en nuestra infraestructura para mejorar la escalabilidad y el rendimiento de la aplicación IDRL. A continuación, se detallan las características principales de los recursos utilizados:
 
 #### Servidores Web
@@ -145,7 +135,6 @@ Durante las semanas 4-5 de la Entrega 3, hicimos varias modificaciones a los rec
 #### Monitoreo y Operaciones
 - **Herramientas:** Utilizamos Google Cloud Monitoring y Logging para supervisar el rendimiento y la salud del sistema en tiempo real.
 - **Alertas:** Configuración de alertas proactivas para detectar y responder a condiciones anormales de operación o rendimiento.
-
 
 ## Limitaciones del desarrollo realizado
 Identificamos varias limitaciones durante el desarrollo que influyen en nuestra capacidad para realizar optimizaciones adicionales:
