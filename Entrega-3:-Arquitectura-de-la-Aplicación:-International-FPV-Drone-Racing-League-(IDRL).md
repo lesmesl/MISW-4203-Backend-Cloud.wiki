@@ -50,11 +50,9 @@ Nos centramos en escalar la capa web de nuestra aplicación para la Internationa
 _Nota: Dado que se debe evitar que el usuario se quede esperando a que sus videos sean procesados según las características mencionadas, la edición se efectúa a través de tareas asíncronas o en batch. Una vez culminado el procesamiento, el estado del archivo se modifica._
 
 
-
 ## Arquitectura de la Solución
 
-#### [**Diseño de la Arquitectura Inicial Semana 1-2**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Arquitectura-de-la-Aplicaci%C3%B3n:--International-FPV-Drone-Racing-League-(IDRL))
-* **Arquitectura Inicial Semana 1-2 - Entrega 1** 
+#### [**Diseño de la Arquitectura Semana 1-2 - Entrega 1**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Arquitectura-de-la-Aplicaci%C3%B3n:--International-FPV-Drone-Racing-League-(IDRL))
    * [**Página Wiki E1- Arquitectura de la Aplicación Semana 1-2**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Arquitectura-de-la-Aplicaci%C3%B3n:--International-FPV-Drone-Racing-League-(IDRL))
    * [Vista Funcional - Semana 1-2](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/78b516c6-ab82-43e4-9a8e-67de17aa9970)
    * [Vista Despliegue - Semana 1-2](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/10b0403e-305b-4727-9343-b86ad3803150)
@@ -65,16 +63,14 @@ _Nota: Dado que se debe evitar que el usuario se quede esperando a que sus video
   * [Vista Despliegue - Semana 3](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/e200ac77-9e2d-49af-9200-65c706690ae0)
 
 
-### [Arquitectura Semana 4-5](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))  
+### [**Arquitectura Semana 4-5  - Entrega 3**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))  
 
 ### Arquitectura refinada de la aplicación Semana 4-5
 
 Durante las semanas 4 y 5, realizamos importantes mejoras en la arquitectura para aumentar la capacidad y eficiencia del sistema:
-
-* **Arquitectura de la Aplicación**
-  * [Pagina de la Wiki - Entrega 3: Arquitectura de la Aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
-  * [E3 - Arquitectura de la Aplicación.pdf]()
-  * [Diagrama de Despliegue Semana 4-5]()
+ * [Pagina de la Wiki - Entrega 3: Arquitectura de la Aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
+ * [E3 - Arquitectura de la Aplicación.pdf]()
+ * [Diagrama de Despliegue Semana 4-5]()
 
 * **Cambios y Mejoras Implementadas**: Realizamos una serie de cambios y mejoras significativas en la arquitectura de la aplicación. Estos cambios estaban enfocados en optimizar tanto el rendimiento como la escalabilidad de la plataforma para manejar un incremento en el tráfico de usuarios y en la carga de procesamiento de datos:
   * Optimizaciones del Servidor Web
