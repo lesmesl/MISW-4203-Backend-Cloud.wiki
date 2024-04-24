@@ -25,7 +25,7 @@ Se introdujo Cloud Pub/Sub para facilitar la comunicación asincrónica entre lo
 En la pagina de la Wiki `E4-Arquitectura de la aplicación`, que detalla la arquitectura refinada, incluyendo todas las configuraciones y componentes implementados para la escalabilidad. 
 
 * **Arquitectura de la Aplicación**
-   * [Página Wiki E1- Arquitectura de la Aplicación]()
+   * [Página Wiki E4- Arquitectura de la Aplicación]()
    * [E4 - Arquitectura de la Aplicación.pdf]()
 
 ## Análisis de Capacidad
