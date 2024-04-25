@@ -12,7 +12,7 @@ En esta entrega, nos concentramos en escalar la capa web de la aplicación para 
 
 ## Modelo de Despliegue - Escalabilidad en la Capa Web
 
-- **Compute Engine**: Usado para el servidor web, worker y almacenamiento NFS. Las instancias cuentan con 2 vCPU, 2 GiB en RAM y 20 GiB en almacenamiento.
+- **Compute Engine**: Usado para el servidor web y worker. Las instancias cuentan con 2 vCPU, 2 GiB en RAM y 20 GiB en almacenamiento.
 - **Cloud SQL**: Almacena los datos de la aplicación en una base de datos relacional.
 - **Cloud Storage**: Almacena los videos originales y los procesados.
 - **Cloud Monitoring**: Monitorea las instancias y otros servicios empleados.
