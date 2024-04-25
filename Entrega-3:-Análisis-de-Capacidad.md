@@ -44,14 +44,14 @@ Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos d
 - **Conclusiones:** 
 
 #### Experimento 2
-- **Configuración de Concurrency:** 
+- **Configuración de Concurrencia:** 
 - **Throughput:** 
 - **Tiempo de Respuesta:**
 - **Ilustración de resultados:**
 - **Conclusiones:**
 
 #### Experimento 3
-- **Configuración de Concurrency:**
+- **Configuración de Concurrencia:**
 - **Throughput:** 
 - **Tiempo de Respuesta:** 
 - **Ilustración de resultados:**
