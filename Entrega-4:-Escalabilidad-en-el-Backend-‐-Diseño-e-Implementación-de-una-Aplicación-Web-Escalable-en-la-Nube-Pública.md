@@ -1,24 +1,63 @@
 # Entrega 4: Escalabilidad en el Backend - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública 
 
-
+OBJETIVOS
+* Conocer las consideraciones técnicas que deben ser tenidas en cuenta para escalar una aplicación web sobre la infraestructura de un proveedor IaaS público.
+* Definir una estrategia de despliegue de código y de inicio de los servidores (web y workers) para que la aplicación pueda operar y escalar bajo demanda sin que el administrador intervenga.
+* Implementar políticas de autoscaling que permitan que los servidores web de la aplicación puedan escalar automáticamente (autoscaling + monitorización).
+* Implementar políticas de autoscaling que permitan que los procesos en batch (workers) puedan escalar automáticamente (autoscaling + monitorización).
+* Utilizar un balanceador de carga que distribuya el volumen de peticiones entrantes entre los diferentes servidores web de la aplicación.
+* Emplear un sistema escalable de paso de mensajes entre los servidores web y los workers, como es el caso de las colas.
+* Ejecutar pruebas de estrés de la aplicación tanto para los servidores web como para los procesos que ejecutan trabajos en batch (workers).
 
 ## Objetivos de la Entrega 4
 Esta entrega, se centró en mejorar la escalabilidad del backend de la aplicación web de la International FPV Drone Racing League (IDRL) implementada en la nube pública. Nuestro objetivo principal fue asegurar que la aplicación pueda manejar un aumento significativo en el tráfico y la carga de trabajo de manera eficiente sin intervención manual.
 
+## Modelo de Despliegue - Escalabilidad en el Backend
+
+Para asegurar que nuestra aplicación web pueda escalar eficientemente y manejar un aumento en la demanda de usuarios, hemos implementado una serie de servicios y configuraciones críticas. Estos cambios permitieron que la aplicación responda de manera efectiva a las necesidades operativas y de negocio:
+
+* **Compute Engine:** Ejecuta el servidor web, worker y el almacenamiento NFS. En instancias de cómputo con 2 vCPU, 2 GiB en RAM y 20 GiB en almacenamiento.
+* **Cloud SQL:** Almacena de los datos de la aplicación en una base de datos relacional. 
+* **Cloud Storage:** Almacenamiento de los videos originales y los procesados.
+* **Cloud Monitoring:** Monitoreo de las instancias y los demás servicios empleados.
+* **Autoscaling:** Escala la capa web según la demanda de usuarios.
+* **Load Balancers:** Distribuye la carga entre los diferentes servidores web.
+* **Cloud Pub/Sub:** Facilita la comunicación asíncrona entre los servidores web y los workers. Esta configuración permite una gestión eficiente de las solicitudes de procesamiento de videos. 
+
+
+## Actividades Requeridas
+- **Configuración del Balanceador de Carga:**
+    * Configurar el servicio de balanceo de carga para poder desplegar varios servidores web. Actividad completada en la entrega anterior.
+- **Estrategia de Autoscaling para Servidores Web:**
+    * Definir e implementar una estrategia para que los servidores web escalen de manera automática. Se deberán establecer las condiciones de escalamiento mediante los servicios de monitoreo, autoscaling y de balanceo de cargas. Actividad completada en la entrega anterior.
+- **Estrategia de Autoscaling para Workers:**
+    * Diseñar e implementar una estrategia para que los servidores de procesamiento de archivos (workers) puedan escalar de manera automática. Se deberán establecer las condiciones de escalamiento utilizando los servicios de monitoreo, autoscaling y cola de
+mensajes. 
+- **Configuración de Cloud Pub/Sub:**
+    * Configurar el servicio de mensajes Cloud Pub/Sub, el cual actuará como sistema de comunicación entre los servidores web y los procesos workers. Se deberán efectuar las Universidad de los Andes modificaciones necesarias para que ahora los servidores web coloquen las solicitudes para procesar nuevos videos en una Cloud Pub/Sub y los workers extraigan los archivos de ella. 
+- **Alta Disponibilidad de la Capa Web:**
+    * Configurar la capa web (API REST) de la aplicación en alta disponibilidad. Para esto configure el balanceador de carga y los nodos tal que se desplieguen sobre dos zonas de disponibilidad de GCP. 
+- **Cumplimiento de requerimientos funcionales y despliegue del proyecto IDRL:**
+    * La aplicación web debe satisfacer la totalidad de los requerimientos funcionales.
+
+* [Documento de Aplicación Escalable - Entrega 4]()
+* [Video Sustentación Semana 6: Entrega 4 - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública – Escalabilidad en el Background]()
 
 
 ## Implementación de Autoscaling y Balanceadores de Carga
 
 ### Configuración de Autoscaling
 
-Se implementa políticas de autoscaling para los servidores web y workers. Estas políticas permiten que la infraestructura de la aplicación se ajuste automáticamente basada en la carga de trabajo actual, asegurando que los recursos estén disponibles cuando sean necesarios sin incurrir en costos excesivos.
+Para optimizar la escalabilidad y eficiencia operativa, hemos implementado políticas de autoscaling tanto para los servidores web como para los workers. Estas políticas están diseñadas para monitorear continuamente la carga de trabajo y ajustar automáticamente la cantidad de recursos computacionales disponibles. El autoscaling se configura para escalar las instancias hacia arriba durante picos de demanda y reducirlas cuando la demanda disminuye, lo que permite un uso más eficiente de los recursos y reduce los costos operativos al evitar el sobreprovisionamiento.
+
 ### Utilización de Balanceadores de Carga
 
-Se configura un balanceador de carga para distribuir las peticiones entrantes entre los múltiples servidores web. Esta estrategia mejora la disponibilidad y la resistencia de la aplicación al evitar puntos únicos de fallo y distribuir la carga de manera uniforme.
+Hemos configurado un balanceador de carga de alta disponibilidad para distribuir las peticiones entrantes de manera uniforme entre los múltiples servidores web activos. Esta configuración mejora significativamente la resistencia y disponibilidad de la aplicación al eliminar puntos únicos de fallo y garantizar que la carga se maneje de manera equitativa, mejorando así la experiencia general del usuario y la estabilidad del sistema durante variaciones significativas de tráfico.
 
 ## Integración de Cloud Pub/Sub
 
-Se introdujo Cloud Pub/Sub para facilitar la comunicación asincrónica entre los servidores web y los workers. Este sistema de mensajería maneja eficazmente el paso de mensajes, lo que es crucial para operaciones que involucran procesamiento intensivo como la edición de videos en nuestro sistema.
+Implementamos Cloud Pub/Sub para manejar la comunicación asincrónica entre los servidores web y los workers. Este sistema de mensajería es crucial para nuestras operaciones, especialmente para tareas que requieren un procesamiento intensivo de datos, como la edición y procesamiento de videos. Cloud Pub/Sub asegura que los mensajes se entreguen rápidamente y de manera confiable, facilitando un flujo de trabajo más fluido y eficiente entre los componentes distribuidos de nuestra aplicación.
+
 
 ## Documento de Arquitectura
 
@@ -38,14 +77,9 @@ En la pagina de la Wiki `E4-Arquitectura de la aplicación`, que detalla la arqu
     * [Pagina Wiki E4 - Análisis de Capacidad]()
     * [E4 - Análisis de Capacidad.pdf]()
 
-
-
 ## Conclusiones
 
 La implementación de autoscaling y balanceadores de carga ha sido fundamental para mejorar la escalabilidad y la eficiencia de la aplicación. La infraestructura en la nube ha demostrado ser flexible y robusta, capaz de adaptarse a las necesidades cambiantes de nuestra base de usuarios en crecimiento.
-
-
-## Enlaces del Proyecto 
 
 
 
