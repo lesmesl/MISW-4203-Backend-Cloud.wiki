@@ -1,6 +1,6 @@
 # Entrega 4: Escalabilidad en el Backend - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública 
 
-OBJETIVOS
+## Objetivos
 * Conocer las consideraciones técnicas que deben ser tenidas en cuenta para escalar una aplicación web sobre la infraestructura de un proveedor IaaS público.
 * Definir una estrategia de despliegue de código y de inicio de los servidores (web y workers) para que la aplicación pueda operar y escalar bajo demanda sin que el administrador intervenga.
 * Implementar políticas de autoscaling que permitan que los servidores web de la aplicación puedan escalar automáticamente (autoscaling + monitorización).
