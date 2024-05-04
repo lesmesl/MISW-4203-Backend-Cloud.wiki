@@ -83,7 +83,7 @@ Durante las semanas 4 y 5, realizamos importantes mejoras en la arquitectura par
 ##  Desarrollo e Implementación
 * **Despliegue de la aplicación con escalabilidad en la capa web**
   * Actividades requeridas para Despliegue de la Aplicación con escalabilidad en la capa web
-    * [Pagina de la wiki Entrega 3: Escalabilidad en la Capa Web - Diseño e Implementación de una Aplicación Web Escalabre en Nube Pública en GCP]()
+    * [Pagina de la wiki Entrega 3: Escalabilidad en la Capa Web - Diseño e Implementación de una Aplicación Web Escalabre en Nube Pública en GCP](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Escalabilidad-en-la-Capa-Web-%E2%80%90-Dise%C3%B1o-e-Implementaci%C3%B3n-de-una-Aplicaci%C3%B3n-Web-Escalabre-en-Nube-P%C3%BAblica)
     * [**Actualización de Postman - Link URL**]()
     * [Video de Aplicación]()
 
