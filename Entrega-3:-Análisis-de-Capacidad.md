@@ -60,10 +60,18 @@ En este caso los tiempos se redujeron significativamente pasando de un promedio 
 
 #### Experimento 2
 - **Configuración de Concurrencia:** 
-- **Throughput:** 
+<img width="277" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/fadd4300-eded-4255-aaca-27decac175c7">
+
 - **Tiempo de Respuesta:**
+<img width="786" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/860eb8fe-bb94-4cbf-a496-5b0e2ab59867">
+
+
 - **Ilustración de resultados:**
+<img width="804" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/be7421e2-6fa5-46bb-8bbc-02e8c1fdd65d">
+
+
 - **Conclusiones:**
+En el ejercicio anterior el tiempo de respuesta promedio fué de 39799 ms, esta vez encontramos nuevamente una reducción significativa en los mismos pasando 
 
 #### Experimento 3
 - **Configuración de Concurrencia:**
