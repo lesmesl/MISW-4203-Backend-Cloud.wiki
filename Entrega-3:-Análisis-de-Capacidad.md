@@ -71,7 +71,12 @@ En este caso los tiempos se redujeron significativamente pasando de un promedio 
 
 
 - **Conclusiones:**
-En el ejercicio anterior el tiempo de respuesta promedio fué de 39799 ms, esta vez encontramos nuevamente una reducción significativa en los mismos pasando a 6488 ms. Así mismo el throughput en el ejercicio anterior fué de 28,6 por minuto, con el nuevo despliegue es de 3 por segundo algo así como 180 por minuto.  Con relación al escalamiento concluimos que la configuración realizada tiene un defecto ya que sin que se cumpla el 70% de uso de CPU del cluster se están instanciando VMs, para el siguiente experimento se modificará la configuración del grupo de escalado. 
+En el ejercicio anterior el tiempo de respuesta promedio fué de 39799 ms, esta vez encontramos nuevamente una reducción significativa en los mismos pasando a 6488 ms. Así mismo el throughput en el ejercicio anterior fué de 28,6 por minuto, con el nuevo despliegue es de 3 por segundo algo así como 180 por minuto.  Con relación al escalamiento concluimos que la configuración realizada tiene un defecto ya que sin que se cumpla el 70% de uso de CPU del cluster se están instanciando VMs, es así que se relanzó el experimento y encontramos un ajuste por ejecutar 
+
+<img width="942" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/378a5d54-19d7-421d-84b8-68c96e174fcb">
+
+
+En adelante se utilizará la nueva configuración del grupo de escalado. 
 
 #### Experimento 3
 - **Configuración de Concurrencia:**
