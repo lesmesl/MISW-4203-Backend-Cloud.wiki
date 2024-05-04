@@ -47,12 +47,16 @@ Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos d
 - **Ilustración de resultados:**
 <img width="1051" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/675025e2-8bde-4227-98e5-c49970af9094">
 
+- **Monitoreo Desployment**
+<img width="791" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/2e350632-f528-4058-af9b-f3144f113e64">
+
+
 - **Conclusiones:** 
 Sin haber realizado las refactorizaciones asociadas con el grupo de autoescalamiento encontramos: 
 
 "En este caso el equipo encontró que los tiempos de respuesta del API fueron muy amplios en comparación con local, para este escenario con un promedio de respuesta cercano a los 19 segundos y un throughput de 31,6 transacciones por minuto. Con relación al uso de recursos el 95% de las veces el porcesador de la máquina tuvo una carga del 58%. Recordemos que en el escenario local docker indicaba un consumo del 600% - 700% haciendo alusión al uso de todos los núcleos disponibles por el procesador Apple M1."
 
-En este caso los tiempos se redujeron significativamente pasando de un promedio de respuesta de 18,6 segundos a  4 segundos.  Así mismo, la gráfica de tiempo de respuesta denota estabilidad y predecibilidad de los tiempos de respuesta. 
+En este caso los tiempos se redujeron significativamente pasando de un promedio de respuesta de 18,6 segundos a  4 segundos.  Así mismo, la gráfica de tiempo de respuesta denota estabilidad y predecibilidad de los tiempos de respuesta.  Cabe resaltar que respecto al deployment se puede observar en el monitoreo que el grupo de autoescalamiento subió hasta 3 instancias y ninguna superó el 50% del uso de CPU. Esta
 
 #### Experimento 2
 - **Configuración de Concurrencia:** 
