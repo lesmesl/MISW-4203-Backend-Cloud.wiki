@@ -79,7 +79,11 @@ En el ejercicio anterior el tiempo de respuesta promedio fué de 39799 ms, esta 
 En adelante se utilizará la nueva configuración del grupo de escalado. 
 
 #### Experimento 3
+
+El experimento 3 de la entrega 2 implicó reducir la concurrencia ya que se empezaron a evidenciar errores, es así q hemos determinado NO aplicar el experimento con referencia en la entrega anterior, en su lugar vamos a incrementar la concurrencia aprovechando las bondades del nuevo despliegue. En este caso vamos a multiplicar por 3 la carga entendiendo que una sola instancia soportó el anterior experimento y no conllevó el escalado horizontal de la infra del API por lo que se espera que fácilmente se pueda soportar una carga 3 veces mayor. 
+
 - **Configuración de Concurrencia:**
+
 - **Throughput:** 
 - **Tiempo de Respuesta:** 
 - **Ilustración de resultados:**
