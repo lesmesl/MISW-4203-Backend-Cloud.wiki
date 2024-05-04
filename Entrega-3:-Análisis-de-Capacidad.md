@@ -80,9 +80,19 @@ En adelante se utilizará la nueva configuración del grupo de escalado.
 
 #### Experimento 3
 
-El experimento 3 de la entrega 2 implicó reducir la concurrencia ya que se empezaron a evidenciar errores, es así q hemos determinado NO aplicar el experimento con referencia en la entrega anterior, en su lugar vamos a incrementar la concurrencia aprovechando las bondades del nuevo despliegue. En este caso vamos a multiplicar por 3 la carga entendiendo que una sola instancia soportó el anterior experimento y no conllevó el escalado horizontal de la infra del API por lo que se espera que fácilmente se pueda soportar una carga 3 veces mayor. 
+El experimento 3 de la entrega 2 implicó reducir la concurrencia ya que se empezaron a evidenciar errores, es así q hemos determinado NO aplicar el experimento con referencia en la entrega anterior, en su lugar vamos a incrementar la concurrencia aprovechando las bondades del nuevo despliegue. En este caso vamos a multiplicar por 3 la carga entendiendo que una sola instancia soportó el anterior experimento y no conllevó el escalado horizontal de la infra del API por lo que se espera que fácilmente se pueda soportar una carga 3 veces mayor.  Al ejecutar pruebas preliminares se encontró que con 70% de uso de memoria se presentaban errores en el acceso a la base de datos:
+
+idrl-api | ERROR:__main__:Error al decodificar el token: QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/20/3o7r)
+idrl-api | INFO:werkzeug:130.211.2.172 - - [04/May/2024 23:48:02] "POST /api/tasks HTTP/1.1" 500 -
+
+<img width="794" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/2058d35d-c0a8-4e70-9ff6-bf688520bbbf">
+
+Cabe mencionar que el cluster NO instanció otra VM por lo que se determinó modificar el umbral de uso de CPU promedio que dispara la instanciación con el fin de revisar el comportamiento de la solución. 
 
 - **Configuración de Concurrencia:**
+
+<img width="293" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/3eccf4b3-ee78-4b55-9a0e-375d107551da">
+
 
 - **Throughput:** 
 - **Tiempo de Respuesta:** 
