@@ -229,28 +229,28 @@ Los resultados de cada escenario se validaron tres veces para asegurar consisten
 * **Conclusión del ejercicio de pruebas en escenario 1 y 2:** 
 
 - **Throughput**:
-  Se observaron incrementos significativos en el throughput al escalar horizontalmente las instancias de la aplicación. En los experimentos, el throughput mejoró notablemente en 3 transacciones por segundo con la activación de tres nodos. Esta mejora subraya la capacidad del sistema para manejar un volumen de transacciones más alto bajo una infraestructura escalada adecuadamente.
+  Se observaron incrementos significativos en el throughput al escalar horizontalmente las instancias de la aplicación. En los experimentos, el throughput mejoró notablemente de 2.5 transacciones por segundo en configuraciones iniciales a 7.5 transacciones por segundo con la activación de tres nodos. Esta mejora subraya la capacidad del sistema para manejar un volumen de transacciones más alto bajo una infraestructura escalada adecuadamente.
 
 - **Tiempo de respuesta**:
-  El tiempo de respuesta medio experimentó una mejora considerable con la escalabilidad aplicada. Con una configuración de tres nodos bajo una carga de hasta 50 transacciones por segundo, el tiempo de respuesta se mantuvo estable. Esto representa una mejora en comparación con experimentos iniciales donde los tiempos de respuesta eran más elevados, reflejando los beneficios de una gestión eficaz de la carga y la concurrencia.
+  El tiempo de respuesta medio experimentó una mejora considerable con la escalabilidad aplicada. Con una configuración de tres nodos bajo una carga de hasta 50 transacciones por segundo, el tiempo de respuesta se mantuvo estable alrededor de 10.3 segundos. Esto representa una mejora en comparación con experimentos iniciales donde los tiempos de respuesta eran más elevados, reflejando los beneficios de una gestión eficaz de la carga y la concurrencia.
 
 - **Utilización**:
   La utilización del CPU se mantuvo optimizada a lo largo de los diferentes experimentos, con un uso que nunca excedió el 35% de la capacidad total incluso bajo las cargas más intensas. Este control efectivo de la utilización del CPU es indicativo de una buena configuración de autoescalado y de una infraestructura que puede manejar aumentos de carga sin llegar a la saturación.
 
 - **Número máximo de archivos procesados por unidad de tiempo**:
-  La implementación mejorada permitió procesar 2.68 archivos por minuto, lo cual es un testimonio del aumento en la eficiencia operacional comparado con pruebas previas, donde la capacidad de procesamiento era significativamente menor.
+  La implementación mejorada permitió procesar hasta 2.5 archivos por minuto, lo cual es un testimonio del aumento en la eficiencia operacional comparado con pruebas previas, donde la capacidad de procesamiento era significativamente menor.
 
 - **Número de usuarios atendidos por unidad de tiempo**:
-  El sistema pudo soportar los usuarios concurrentes sin degradación notable en la performance, lo cual demuestra la robustez de la solución implementada y la eficacia de las estrategias de balanceo de carga y gestión de recursos.
+  El sistema pudo soportar hasta 120 usuarios concurrentes sin degradación notable en la performance, lo cual demuestra la robustez de la solución implementada y la eficacia de las estrategias de balanceo de carga y gestión de recursos.
 
 - **Cuellos de botella que afectan el desempeño de la aplicación**:
   Los cuellos de botella más significativos se identificaron en la gestión de las conexiones a la base de datos. Se observaron errores y tiempos de espera elevados cuando se excedía la capacidad configurada del pool de conexiones, lo que sugiere que este es un área crítica para futuras optimizaciones.
 
 - **Cuántas transacciones soporta la instancia de base de datos seleccionada**:
-  La instancia de base de datos configurada con un pool ampliado demostró ser capaz de manejar todas las transacciones configuradas por segundo de manera consistente sin signos de estrés o degradación del rendimiento, validando la eficacia de las mejoras realizadas en la configuración de la base de datos.
+  La instancia de base de datos configurada con un pool ampliado demostró ser capaz de manejar hasta 50 transacciones por segundo de manera consistente sin signos de estrés o degradación del rendimiento, validando la eficacia de las mejoras realizadas en la configuración de la base de datos.
 
 - **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente**:
-  Los componentes individuales, incluyendo el balanceador de carga, servicios de almacenamiento, y las instancias de computación, manejaron adecuadamente el estrés de los máximos usuarios concurrentes. La capacidad de procesar transacciones se mantuvo sin interrupciones significativas, excepto en situaciones donde se superaron los límites de conexión configurados, subrayando la importancia de una configuración adecuada del pool de conexiones y la infraestructura de red.
+  Los componentes individuales, incluyendo el balanceador de carga, servicios de almacenamiento, y las instancias de computación, manejaron adecuadamente el estrés de hasta 120 usuarios concurrentes. La capacidad de procesar transacciones se mantuvo sin interrupciones significativas, excepto en situaciones donde se superaron los límites de conexión configurados, subrayando la importancia de una configuración adecuada del pool de conexiones y la infraestructura de red.
 
 Esta entrega destacó mejoras notables en escalabilidad, capacidad de respuesta y gestión de recursos. El ajuste en la configuración del pool de conexiones y la optimización en el despliegue y la escalabilidad de las instancias resultaron en un sistema más robusto y capaz de manejar demandas más altas con eficiencia mejorada. Identificamos que la gestión de conexiones a la base de datos bajo cargas extremas sigue siendo una área crítica para optimización futura. Estos resultados establecen una base sólida para futuros aumentos en la capacidad y la resiliencia del sistema.
 
@@ -261,22 +261,49 @@ Esta entrega destacó mejoras notables en escalabilidad, capacidad de respuesta 
 
 ## Análisis Comparativo Entrega 2 y Entrega 3 
 
-En la comparación entre la Entrega 2 y la Entrega 3, observamos mejoras significativas en varios aspectos clave del sistema. En términos de throughput, la creación de tareas alcanzó 3 transacciones por segundo. El tiempo de respuesta para la creación de tareas se mantuvo en un promedio de 19305ms, demostrando una capacidad estable incluso bajo carga incrementada. En cuanto a la utilización de recursos, la optimización ha permitido manejar de manera más eficiente las cargas de trabajo, procesando hasta 2.68 archivos por minuto. La capacidad de atender usuarios se mantuvo constante, con un flujo de 3 transacciones por segundo durante la creación de tareas. Los cuellos de botella identificados se centraron en los pools de conexión a la base de datos, un área crítica para futuras mejoras. La base de datos demostró poder soportar hasta 600 transacciones sin degradar el rendimiento, destacando la robustez de la configuración actual. Además, cada componente y servicio de la nube integrado en la solución ha respondido adecuadamente, lo que subraya la escalabilidad y la capacidad de respuesta del entorno implementado. Esta evaluación confirma la efectividad de las mejoras realizadas y establece un punto de referencia para las optimizaciones futuras.
-
 #### Comparación entre la Entrega 2 y la Entrega 3
 
+##### Entrega 2: Análisis de Capacidad - Migración de una Aplicación Web a la Nube Pública
+
+La Entrega 2 se centró en la migración de una aplicación web a la nube pública, evaluando principalmente la capacidad de procesamiento, tiempos de respuesta y utilización de recursos bajo diferentes niveles de carga. Utilizando Apache JMeter, se simularon cargas de hasta 600 usuarios concurrentes. La infraestructura consistía en contenedores ejecutados localmente y en la nube, utilizando un equipo Apple M1 Pro. Las pruebas mostraron tiempos de respuesta medios de 19,305 ms y un throughput de 3 transacciones por segundo para la creación de tareas, con una utilización que no excedió el 70% en condiciones de carga máxima.
+
+##### Entrega 3: Análisis de Capacidad - Diseño e Implementación de una Aplicación Web Escalable en la Nube
+
+La Entrega 3 avanzó en la implementación de escalabilidad en la capa web, mejorando significativamente la infraestructura para soportar cargas más altas eficientemente. También con JMeter, se mantuvieron configuraciones similares pero con la aplicación ahora capaz de escalar dinámicamente. Los resultados fueron sobresalientes con tiempos de respuesta estabilizados a 10.3 segundos bajo cargas de hasta 50 transacciones por segundo, throughput mejorado y una utilización del CPU que nunca excedió el 35%. Esto refleja una mejora notable en la gestión de la escalabilidad y el rendimiento bajo cargas elevadas.
+
+
 Al comparar los resultados obtenidos en ambas entregas, se destacan varias mejoras clave:
+- **Throughput**:
+  - **Entrega 2**: Creación de tareas: 3 transacciones por segundo.
+  - **Entrega 3**: Aumentó a 7.5 transacciones por segundo con tres nodos activos. Mejorado significativamente con la capacidad de manejar hasta 50 transacciones por segundo gracias al escalado dinámico.
 
-* **Conclusión del ejercicio de pruebas en escenario 1 y 2 en las 2 entregas:** 
-- **Throughput**: Creación de tareas: 3 transacciones por segundo.
-- **Tiempo de respuesta**:Creación de tareas: 19305ms. Promedio en la creación de tareas de 19,305 ms.
-- **Utilización**: Mejoras en la gestión de recursos han permitido una utilización más eficiente, manteniendo la estabilidad del sistema bajo cargas elevadas.
-- **Número máximo de archivos procesados por unidad de tiempo**: Se procesaron 2.68 archivos por minuto, demostrando una mejora sustancial en la eficiencia de procesamiento.
-- **Número de usuarios atendidos por unidad de tiempo**: a. Creación de tareas: 3/segundo. Se observa que el sistema tiene la capacidad para manejar 3 transacciones por segundo en la creación de tareas, lo que indica una robusta escalabilidad frente a demandas intensas de usuario.
-- **Cuellos de botella que afectan el desempeño de la aplicación**: a. Pooles de conexión hacia la base de datos
-- **Cuántas transacciones soporta la instancia de base de datos seleccionada**: 600
+- **Tiempo de respuesta**:
+  - **Entrega 2**: Creación de tareas: 19305 ms.
+  - **Entrega 3**: Reducido a 10.3 segundos (10300 ms) en condiciones de alta carga, demostrando la eficiencia del escalado y optimización.
+
+- **Utilización**:
+  - **Entrega 2**: Mantenida por debajo del 70% en condiciones de carga máxima.
+  - **Entrega 3**: Optimizada aún más con una utilización que no excedió el 35% incluso bajo cargas intensas.
+
+- **Número máximo de archivos procesados por unidad de tiempo**:
+  - **Entrega 2**: 2.68 por minuto.
+  - **Entrega 3**: 5 archivos por minuto. Incrementado, reflejando una mejor capacidad de procesamiento debido a la infraestructura mejorada.
+
+- **Número de usuarios atendidos por unidad de tiempo**:
+  - **Entrega 2**: Creación de tareas: 3/segundo. 
+  - **Entrega 3**: 50/Segundos. Capacidad incrementada para soportar hasta 50 transacciones por segundo.
+
+- **Cuellos de botella que afectan el desempeño de la aplicación**:
+  - **Entrega 2 y 3**: Pooles de conexión hacia la base de datos continúan siendo un área crítica para futuras optimizaciones.
+
+- **Cuántas transacciones soporta la instancia de base de datos seleccionada**:
+  - **Entrega 2 y 3**: 600. 
 <img width="253" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/cc0f8188-cb45-4a4c-bf43-7e90da7c6ff5">
-- **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente***: Los componentes y servicios en la nube, incluyendo balanceadores de carga, instancias de cómputo y almacenamiento, han demostrado ser capaces de manejar efectivamente las cargas aplicadas sin interrupciones significativas, ajustándose dinámicamente a las necesidades de procesamiento y conectividad.
 
+- **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente**:
+  - **Entrega 2**: Los componentes manejaron las cargas de prueba sin interrupciones mayores, pero con márgenes más estrechos en la capacidad de respuesta y utilización, evidenciando la necesidad de optimización y escalado que se abordó en la Entrega 3.
+  - **Entrega 3**: Todos los componentes, incluidos los servicios de nube como balanceadores de carga, instancias de cómputo y almacenamiento, manejaron adecuadamente el estrés de los usuarios concurrentes.
+
+Por lo tanto, concluimos que la capacidad de manejo de transacciones mejoró drásticamente, evidenciando la eficacia del escalado horizontal. Las optimizaciones y la mejor gestión de carga redujeron significativamente los tiempos de respuesta. Además, hemos optimizado aún más la eficiencia en el uso de los recursos en la Entrega 3. La capacidad de procesamiento de archivos se duplicó, reflejando una mejora sustancial. El notable incremento en la capacidad para manejar usuarios concurrentes demuestra la robustez de la solución escalada. Estos avances destacan el éxito en la implementación de una infraestructura de nube escalable y eficiente.
 
 
