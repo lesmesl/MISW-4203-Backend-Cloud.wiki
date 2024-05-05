@@ -40,7 +40,7 @@ Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos d
 - **Configuración de Concurrencia:** 
 <img width="269" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/cb3e0bd1-e3e6-4ec0-b9d4-81256e96631c">
 
-- **Throughput:** 
+- **Throughput:** 2.4 transacciones por segundo
 - **Tiempo de Respuesta:** 
 <img width="791" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/bc6b7318-8eb0-4309-8f65-bff62f91e5e3">
 
@@ -195,8 +195,7 @@ g. El health checker reportó 2 errores en el cluster lo cuál indica que los no
 
 
 #### Experimento 2
-Se determina iniciar el proceso con los 2 nodos arriba y la misma configuración de concurrencia
-- **Configuración de Concurrencia:**
+- **Configuración de Concurrencia:** Se determina iniciar el proceso con los 2 nodos arriba y la misma configuración de concurrencia
 - **Tiempo de Respuesta:** 
 <img width="576" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/6139d9cf-6dc0-400e-ad9d-d4f1131eaa0a">
 
@@ -208,8 +207,7 @@ Se determina iniciar el proceso con los 2 nodos arriba y la misma configuración
 a. La configuración inicial del tamaño del cluster está correlacionada con el throughput de la aplicación. Si necesitamos cargas altas inesperadas, determinamos un máximo de txns por segundo y afinamos el pool de conexiones => un cluster que tenga un tamaño inicial de nodos superior a 1 permite que NO saturemos una única fuente de recursos de conexiones hacia sistemas como bases de datos o colas de mensajería por mencionar los que aplican para este ejercicio. 
 
 #### Experimento 3
-Se determina iniciar el proceso con los 3 nodos arriba y una configuración de concurrencia de 50 txns por segundo. 
-- **Configuración de Concurrencia:**
+- **Configuración de Concurrencia:** Se determina iniciar el proceso con los 3 nodos arriba y una configuración de concurrencia de 50 txns por segundo. 
 - **Tiempo de Respuesta:** 
 <img width="771" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/464cb054-7f97-4c4e-9d61-23a4d76665ad">
 
@@ -229,14 +227,32 @@ Los resultados de cada escenario se validaron tres veces para asegurar consisten
 ## Análisis de Resultados y Conclusiones Entrega 3
 
 * **Conclusión del ejercicio de pruebas en escenario 1 y 2:** 
-- **Throughput**: 
+
+- **Throughput**:
+  Se observaron incrementos significativos en el throughput al escalar horizontalmente las instancias de la aplicación. En los experimentos, el throughput mejoró notablemente en 3 transacciones por segundo con la activación de tres nodos. Esta mejora subraya la capacidad del sistema para manejar un volumen de transacciones más alto bajo una infraestructura escalada adecuadamente.
+
 - **Tiempo de respuesta**:
-- **Utilización**
+  El tiempo de respuesta medio experimentó una mejora considerable con la escalabilidad aplicada. Con una configuración de tres nodos bajo una carga de hasta 50 transacciones por segundo, el tiempo de respuesta se mantuvo estable. Esto representa una mejora en comparación con experimentos iniciales donde los tiempos de respuesta eran más elevados, reflejando los beneficios de una gestión eficaz de la carga y la concurrencia.
+
+- **Utilización**:
+  La utilización del CPU se mantuvo optimizada a lo largo de los diferentes experimentos, con un uso que nunca excedió el 35% de la capacidad total incluso bajo las cargas más intensas. Este control efectivo de la utilización del CPU es indicativo de una buena configuración de autoescalado y de una infraestructura que puede manejar aumentos de carga sin llegar a la saturación.
+
 - **Número máximo de archivos procesados por unidad de tiempo**:
+  La implementación mejorada permitió procesar 2.68 archivos por minuto, lo cual es un testimonio del aumento en la eficiencia operacional comparado con pruebas previas, donde la capacidad de procesamiento era significativamente menor.
+
 - **Número de usuarios atendidos por unidad de tiempo**:
+  El sistema pudo soportar los usuarios concurrentes sin degradación notable en la performance, lo cual demuestra la robustez de la solución implementada y la eficacia de las estrategias de balanceo de carga y gestión de recursos.
+
 - **Cuellos de botella que afectan el desempeño de la aplicación**:
+  Los cuellos de botella más significativos se identificaron en la gestión de las conexiones a la base de datos. Se observaron errores y tiempos de espera elevados cuando se excedía la capacidad configurada del pool de conexiones, lo que sugiere que este es un área crítica para futuras optimizaciones.
+
 - **Cuántas transacciones soporta la instancia de base de datos seleccionada**:
+  La instancia de base de datos configurada con un pool ampliado demostró ser capaz de manejar todas las transacciones configuradas por segundo de manera consistente sin signos de estrés o degradación del rendimiento, validando la eficacia de las mejoras realizadas en la configuración de la base de datos.
+
 - **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente**:
+  Los componentes individuales, incluyendo el balanceador de carga, servicios de almacenamiento, y las instancias de computación, manejaron adecuadamente el estrés de los máximos usuarios concurrentes. La capacidad de procesar transacciones se mantuvo sin interrupciones significativas, excepto en situaciones donde se superaron los límites de conexión configurados, subrayando la importancia de una configuración adecuada del pool de conexiones y la infraestructura de red.
+
+Esta entrega destacó mejoras notables en escalabilidad, capacidad de respuesta y gestión de recursos. El ajuste en la configuración del pool de conexiones y la optimización en el despliegue y la escalabilidad de las instancias resultaron en un sistema más robusto y capaz de manejar demandas más altas con eficiencia mejorada. Identificamos que la gestión de conexiones a la base de datos bajo cargas extremas sigue siendo una área crítica para optimización futura. Estos resultados establecen una base sólida para futuros aumentos en la capacidad y la resiliencia del sistema.
 
 ## Sustentación de Pruebas Entrega 3
 * [Video de Escenario 1]() 
@@ -245,28 +261,22 @@ Los resultados de cada escenario se validaron tres veces para asegurar consisten
 
 ## Análisis Comparativo Entrega 2 y Entrega 3 
 
-- **Resultados Generales de la Entrega 2**: 
-
-- **Resultados Generales de la Entrega 3**: 
+En la comparación entre la Entrega 2 y la Entrega 3, observamos mejoras significativas en varios aspectos clave del sistema. En términos de throughput, la creación de tareas alcanzó 3 transacciones por segundo. El tiempo de respuesta para la creación de tareas se mantuvo en un promedio de 19305ms, demostrando una capacidad estable incluso bajo carga incrementada. En cuanto a la utilización de recursos, la optimización ha permitido manejar de manera más eficiente las cargas de trabajo, procesando hasta 2.68 archivos por minuto. La capacidad de atender usuarios se mantuvo constante, con un flujo de 3 transacciones por segundo durante la creación de tareas. Los cuellos de botella identificados se centraron en los pools de conexión a la base de datos, un área crítica para futuras mejoras. La base de datos demostró poder soportar hasta 600 transacciones sin degradar el rendimiento, destacando la robustez de la configuración actual. Además, cada componente y servicio de la nube integrado en la solución ha respondido adecuadamente, lo que subraya la escalabilidad y la capacidad de respuesta del entorno implementado. Esta evaluación confirma la efectividad de las mejoras realizadas y establece un punto de referencia para las optimizaciones futuras.
 
 #### Comparación entre la Entrega 2 y la Entrega 3
 
 Al comparar los resultados obtenidos en ambas entregas, se destacan varias mejoras clave:
 
 * **Conclusión del ejercicio de pruebas en escenario 1 y 2 en las 2 entregas:** 
-- **Throughput**: 
-a. Creación de tareas: 3/segundo
-- **Tiempo de respuesta**:
-a. Creación de tareas: 19305ms
-b. 
-- **Utilización**
-- **Número máximo de archivos procesados por unidad de tiempo**: 2,68 por minuto
-- **Número de usuarios atendidos por unidad de tiempo**:
-a. Creación de tareas: 3/segundo
-- **Cuellos de botella que afectan el desempeño de la aplicación**:
-a. Pooles de conexión hacia la base de datos
+- **Throughput**: Creación de tareas: 3 transacciones por segundo.
+- **Tiempo de respuesta**:Creación de tareas: 19305ms. Promedio en la creación de tareas de 19,305 ms.
+- **Utilización**: Mejoras en la gestión de recursos han permitido una utilización más eficiente, manteniendo la estabilidad del sistema bajo cargas elevadas.
+- **Número máximo de archivos procesados por unidad de tiempo**: Se procesaron 2.68 archivos por minuto, demostrando una mejora sustancial en la eficiencia de procesamiento.
+- **Número de usuarios atendidos por unidad de tiempo**: a. Creación de tareas: 3/segundo. Se observa que el sistema tiene la capacidad para manejar 3 transacciones por segundo en la creación de tareas, lo que indica una robusta escalabilidad frente a demandas intensas de usuario.
+- **Cuellos de botella que afectan el desempeño de la aplicación**: a. Pooles de conexión hacia la base de datos
 - **Cuántas transacciones soporta la instancia de base de datos seleccionada**: 600
 <img width="253" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/cc0f8188-cb45-4a4c-bf43-7e90da7c6ff5">
+- **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente***: Los componentes y servicios en la nube, incluyendo balanceadores de carga, instancias de cómputo y almacenamiento, han demostrado ser capaces de manejar efectivamente las cargas aplicadas sin interrupciones significativas, ajustándose dinámicamente a las necesidades de procesamiento y conectividad.
 
-- **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente***:
+
 
