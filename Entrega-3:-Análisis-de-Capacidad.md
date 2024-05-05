@@ -87,16 +87,29 @@ idrl-api | INFO:werkzeug:130.211.2.172 - - [04/May/2024 23:48:02] "POST /api/tas
 
 <img width="794" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/2058d35d-c0a8-4e70-9ff6-bf688520bbbf">
 
-Cabe mencionar que el cluster NO instanció otra VM por lo que se determinó modificar el umbral de uso de CPU promedio que dispara la instanciación con el fin de revisar el comportamiento de la solución. 
+Cabe mencionar que el cluster NO instanció otra VM por lo que se determinó modificar el umbral de uso de CPU promedio que dispara la instanciación con el fin de revisar el comportamiento de la solución así:
+
+<img width="454" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/7a60b86d-5d7d-4e5e-9f26-6e9610b82c36">
+
+Se puede apreciar la instanciación de una nueva VM dado que se cumplió con el umbral de uso de memoria
+
+<img width="1014" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/82b9eed2-85d8-4503-808d-02e391a7142a">
+
+ 
+<img width="1037" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/c25d3472-b187-4155-adaf-796aa94fe6c7">
+
+
 
 - **Configuración de Concurrencia:**
 
 <img width="293" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/3eccf4b3-ee78-4b55-9a0e-375d107551da">
 
-
-- **Throughput:** 
 - **Tiempo de Respuesta:** 
+<img width="863" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/f1980b17-738e-4756-a079-ad5478b06502">
+
 - **Ilustración de resultados:**
+<img width="788" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a7673834-1f21-4523-bec3-35a03e66d034">
+
 - **Conclusiones:** 
 
 #### Experimento 4
