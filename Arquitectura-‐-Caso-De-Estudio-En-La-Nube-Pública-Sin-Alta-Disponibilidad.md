@@ -1,8 +1,5 @@
-# Analisis de Caso de Estudio de Arquitectura en la Nube Publica: Moodle 
+# Arquitectura - Caso De Estudio En La Nube Pública Sin Alta Disponibilidad**
 
-# Informe de Arquitectura en la Nube para Moodle en GCP
-
-## Introducción
 Desde nuestro equipo la arquitectura diseñada para el despliegue escalable de Moodle en Google Cloud Platform (GCP) tiene como objetivo soportar 1,500 usuarios concurrentes y un total de 25,000 estudiantes para una institución universitaria que necesita migrar su infraestructura de Moodle a la nube pública en un plazo de 15 días.
 
 ## Requisitos del Sistema
