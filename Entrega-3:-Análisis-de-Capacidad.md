@@ -169,33 +169,58 @@ En la entrega anterior los 3 escenarios estaban basados en 100 consultas por seg
 
 #### Experimento 1
 - **Configuración de Concurrencia:** 
-<img width="292" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/702d8ee4-f5d0-4c83-a656-f255c4529de3">
+<img width="244" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/0ad34d2f-0cd5-4007-831c-24fb283de7c0">
+
 
 - **Tiempo de Respuesta:**
-<img width="776" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/adb49c0c-7de8-49ab-b1d3-1b25b4b1a5ed">
+<img width="798" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/fcb9f7af-8c78-4ded-aaa3-2ac0e318f955">
+
 
 - **Ilustración de resultados:**
-<img width="810" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/437b7546-2241-4146-9d48-cc78d2768a50">
+<img width="818" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/5670dce3-37db-42fd-9aca-5531ad4726e6">
+
+
 
 - **Conclusiones:** 
-a. Debido a la configuración del pool de conexiones de la aplicación se generaron errores así:
-idrl-api |   File "/usr/local/lib/python3.9/site-packages/sqlalchemy/pool/impl.py", line 168, in _do_get
-idrl-api |     raise exc.TimeoutError(
-idrl-api | sqlalchemy.exc.TimeoutError: QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/20/3o7r)
-Nuevamente encontramos la necesidad de ajustar el pool de conexiones de forma coherente con la definición del número máximo de transacciones por segundo que soportará la solución. 
-b. La aplicación inicialmente atendió solicitudes pero dado el volumen cerca del 100% de las peticiones presentaron error.
+a. El cuello de botella radica en el pool de conexiones hacia la base de datos. 
+b. Cuando se tiene un único nodo en el cluster alcanza a responder correctamente durante cerca de 20 segundos, posteriormente todas las peticiones generan error por acceso a la base de datos.  
+c. El cluster inicia el proceso de instanciación de los nodos adicionales lo cuál permite que la solución en conjunto vuelva a tener conexiones a la base de datos adicionales por lo que empieza a responder de forma correcta nuevamente. 
+d. De las cerca de 20 mil peticiones el sistema únicamente logró atender 270. 
+f. En general todas los nodos empiezan a tener problemas de acceso a la base de datos y todo confluye a que la solución en conjunto NO puede atender la demanda. Nota: A pesar de tener la configuración de máximo 3 nodos, el cluster escaló hasta 5 nodos.
 
+<img width="1017" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/64655e01-4cdb-41be-a51e-dfc34543e7de">
+
+g. El health checker reportó 2 errores en el cluster lo cuál indica que los nodos tuvieron un problema en atender la demanda por el puerto 80. 
+<img width="271" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/71263d0c-414a-4b02-98a6-2a7f3e9a6a6a">
 
 
 #### Experimento 2
-Con la limitación conocida del número de conexiones vamos a realizar un experimento con 30 conexiones por segundo con un cluster que inicia con una única instancia.  
+Se determina iniciar el proceso con los 2 nodos arriba y la misma configuración de concurrencia
 - **Configuración de Concurrencia:**
-
-- **Throughput:** 
 - **Tiempo de Respuesta:** 
-- **Ilustración de resultados:**
-- **Conclusiones:** 
+<img width="576" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/6139d9cf-6dc0-400e-ad9d-d4f1131eaa0a">
 
+
+- **Ilustración de resultados:**
+<img width="813" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/27b6a1b1-7481-41f0-8916-181a4e121f1e">
+
+- **Conclusiones:** 
+a. La configuración inicial del tamaño del cluster está correlacionada con el throughput de la aplicación. Si necesitamos cargas altas inesperadas, determinamos un máximo de txns por segundo y afinamos el pool de conexiones => un cluster que tenga un tamaño inicial de nodos superior a 1 permite que NO saturemos una única fuente de recursos de conexiones hacia sistemas como bases de datos o colas de mensajería por mencionar los que aplican para este ejercicio. 
+
+#### Experimento 3
+Se determina iniciar el proceso con los 3 nodos arriba y una configuración de concurrencia de 50 txns por segundo. 
+- **Configuración de Concurrencia:**
+- **Tiempo de Respuesta:** 
+<img width="771" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/464cb054-7f97-4c4e-9d61-23a4d76665ad">
+
+
+
+- **Ilustración de resultados:**
+<img width="760" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/f895f762-0163-4799-81a9-dc8feb48557e">
+
+
+- **Conclusiones:** 
+a. Se ratifica que con una configuración de 3 nodos (por enede 3 pooles de conexión hacia la base de datos) diferentes y el balanceo de la carga entre ellos, el sistema puede soportar 50 txns por segundo. 
 
 ## Ratificación de Resultados
 Los resultados de cada escenario se validaron tres veces para asegurar consistencia y evitar sesgos estacionales.
