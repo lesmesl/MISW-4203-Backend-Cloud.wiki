@@ -32,7 +32,7 @@ Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos d
 # Escenarios de Pruebas y Ejecución de pruebas de Estrés
 
 
-### Escenario 1: Carga de videos Local
+### Escenario 1: Carga de videos
 
 [Archivo JMX para JMeter](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/ERDaEjy1PPNJuyncFd8P0VgBHHd7WUsKvweJbnYV7PjZ_Q?e=oUrpUg)
 
@@ -151,7 +151,7 @@ El cuál era esperable con el nivel de carga planteado, éste hallazgos permite 
 Adicionalmente, el sistema se comportó de forma adecuada con tiempos de respuesta del orden de los 15 segundos. Comparado con la entrega 2 en donde para una carga de 1,5 transacciones por segundo teníamos tiempos promedio de 27290 ms, con un incremento en la carga 8 veces el tiempo promedio de respuesta fué casi la mitad. Queda cláramente demostrado que los ajustes en el deployment asociados con la escalabilidad en la capa del API beneficia significativamente las métricas de tiempo de respuesta y thoughput. 
 
 
-### Escenario 2: Consulta de Videos Local
+### Escenario 2: Consulta de Videos
 
 * [Archivo JMX para JMeter](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EZ2kWETHYHxIhrwweDltgeABjyEt1dzDhBzkdG0q0GQ8iQ?e=5BX7pk)
 
@@ -169,56 +169,6 @@ Adicionalmente, el sistema se comportó de forma adecuada con tiempos de respues
 - **Ilustración de resultados:**
 - **Conclusiones:** 
 
-### Escenario 3: Carga de videos en la Nube
-
-[Archivo JMX para JMeter](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/ERDaEjy1PPNJuyncFd8P0VgBHHd7WUsKvweJbnYV7PjZ_Q?e=oUrpUg)
-
-#### Experimento 1
-- **Configuración de Concurrencia:** 
-- **Throughput:** 
-- **Tiempo de Respuesta:**
-- **Ilustración de resultados:**
-- **Conclusiones:** 
-
-#### Experimento 2
-- **Configuración de Concurrencia:** 
-- **Throughput:** 
-- **Tiempo de Respuesta:** 
-- **Ilustración de resultados:**
-- **Conclusiones:** 
-
-#### Experimento 3
-- **Configuración de Concurrencia:** 
-- **Throughput:** 
-- **Tiempo de Respuesta:** 
-- **Ilustración de resultados:**
-- **Conclusiones:** 
-
-### Escenario 4: Consulta de Videos en la Nube
-
-* [Archivo JMX para JMeter](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EZ2kWETHYHxIhrwweDltgeABjyEt1dzDhBzkdG0q0GQ8iQ?e=5BX7pk)
-
-
-#### Experimento 1
-- **Configuración de Concurrencia:** 
-- **Throughput:** 
-- **Tiempo de Respuesta:** 
-- **Ilustración de resultados:**
-- **Conclusiones:** 
-
-#### Experimento 2
-- **Configuración de Concurrencia:** 
-- **Throughput:** 
-- **Tiempo de Respuesta:** 
-- **Ilustración de resultados:**
-- **Conclusiones:**
-
-#### Experimento 3
-- **Configuración de Concurrencia:** 
-- **Throughput:** 
-- **Tiempo de Respuesta:** 
-- **Ilustración de resultados:**
-- **Conclusiones:** 
 
 ## Ratificación de Resultados
 Los resultados de cada escenario se validaron tres veces para asegurar consistencia y evitar sesgos estacionales.
