@@ -145,8 +145,8 @@ Nuevamente ubicamos el error
 `}`
 
 El cuál era esperable con el nivel de carga planteado, éste hallazgos permite concluir que es necesario:
-- Afinar el pool de conexiones de cada instancia de la aplicación
-- Determinar un mecanismo de 
+- Afinar el pool de conexiones de cada instancia de la aplicación.
+- Determinar cuál será el nivel máximo de carga soportado por la solución e impedir las solicitudes abriendo un circuito o controlando el flujo de atención configurando en el borde algún mecanismo de throttling.
 
 Adicionalmente, el sistema se comportó de forma adecuada con tiempos de respuesta del orden de los 15 segundos. Comparado con la entrega 2 en donde para una carga de 1,5 transacciones por segundo teníamos tiempos promedio de 27290 ms, con un incremento en la carga 8 veces el tiempo promedio de respuesta fué casi la mitad. Queda cláramente demostrado que los ajustes en el deployment asociados con la escalabilidad en la capa del API beneficia significativamente las métricas de tiempo de respuesta y thoughput. 
 
