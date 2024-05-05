@@ -255,11 +255,18 @@ Al comparar los resultados obtenidos en ambas entregas, se destacan varias mejor
 
 * **Conclusión del ejercicio de pruebas en escenario 1 y 2 en las 2 entregas:** 
 - **Throughput**: 
+a. Creación de tareas: 3/segundo
 - **Tiempo de respuesta**:
+a. Creación de tareas: 19305ms
+b. 
 - **Utilización**
-- **Número máximo de archivos procesados por unidad de tiempo**:
+- **Número máximo de archivos procesados por unidad de tiempo**: 2,68 por minuto
 - **Número de usuarios atendidos por unidad de tiempo**:
+a. Creación de tareas: 3/segundo
 - **Cuellos de botella que afectan el desempeño de la aplicación**:
-- **Cuántas transacciones soporta la instancia de base de datos seleccionada**:
+a. Pooles de conexión hacia la base de datos
+- **Cuántas transacciones soporta la instancia de base de datos seleccionada**: 600
+<img width="253" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/cc0f8188-cb45-4a4c-bf43-7e90da7c6ff5">
+
 - **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente***:
 
