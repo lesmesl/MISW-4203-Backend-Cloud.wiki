@@ -150,20 +150,47 @@ El cuál era esperable con el nivel de carga planteado, éste hallazgos permite 
 
 Adicionalmente, el sistema se comportó de forma adecuada con tiempos de respuesta del orden de los 15 segundos. Comparado con la entrega 2 en donde para una carga de 1,5 transacciones por segundo teníamos tiempos promedio de 27290 ms, con un incremento en la carga 8 veces el tiempo promedio de respuesta fué casi la mitad. Queda cláramente demostrado que los ajustes en el deployment asociados con la escalabilidad en la capa del API beneficia significativamente las métricas de tiempo de respuesta y thoughput. 
 
+El número de archivos procesados por minuto en la nube con modificaciones a la VM utilizada para el worker es de 2,5 archivos por minuto, 5 veces más que en la entrega 2. La diferencia radica en el tipo de máquina y almacenamiento que utilizamos en este despliegue. En la entrega anterior el worker se ejecutó en una máquina de tipo micro y con almacenamiento en una VM llamada FileServer, en este caso utilziamos un worker de tipo small y el almacenamiento se realizó en el servicio administrado de objetos de GCP. 
+
 
 ### Escenario 2: Consulta de Videos
 
 * [Archivo JMX para JMeter](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EZ2kWETHYHxIhrwweDltgeABjyEt1dzDhBzkdG0q0GQ8iQ?e=5BX7pk)
 
+En la entrega anterior los 3 escenarios estaban basados en 100 consultas por segundo, 1 consulta por segundo y 2,5 consultas por segundo con 3850 registros en la base de datos.  En estas pruebas:
+
+- Tenemos 8574 registros. 
+- Se iniciará con la prueba de 100 consultas por segundo tal cuál como se inició en la entrega anterior
+- Se inician las pruebas con el cluster con una única instancia y el mismo umbral de escalamiento del 35% de la CPU
+
+<img width="1083" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/24d127e7-9e27-4927-99c1-09c05be3e286">
+
+
+
 #### Experimento 1
 - **Configuración de Concurrencia:** 
-- **Throughput:** 
+<img width="292" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/702d8ee4-f5d0-4c83-a656-f255c4529de3">
+
 - **Tiempo de Respuesta:**
+<img width="776" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/adb49c0c-7de8-49ab-b1d3-1b25b4b1a5ed">
+
 - **Ilustración de resultados:**
+<img width="810" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/437b7546-2241-4146-9d48-cc78d2768a50">
+
 - **Conclusiones:** 
+a. Debido a la configuración del pool de conexiones de la aplicación se generaron errores así:
+idrl-api |   File "/usr/local/lib/python3.9/site-packages/sqlalchemy/pool/impl.py", line 168, in _do_get
+idrl-api |     raise exc.TimeoutError(
+idrl-api | sqlalchemy.exc.TimeoutError: QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/20/3o7r)
+Nuevamente encontramos la necesidad de ajustar el pool de conexiones de forma coherente con la definición del número máximo de transacciones por segundo que soportará la solución. 
+b. La aplicación inicialmente atendió solicitudes pero dado el volumen cerca del 100% de las peticiones presentaron error.
+
+
 
 #### Experimento 2
+Con la limitación conocida del número de conexiones vamos a realizar un experimento con 30 conexiones por segundo con un cluster que inicia con una única instancia.  
 - **Configuración de Concurrencia:**
+
 - **Throughput:** 
 - **Tiempo de Respuesta:** 
 - **Ilustración de resultados:**
