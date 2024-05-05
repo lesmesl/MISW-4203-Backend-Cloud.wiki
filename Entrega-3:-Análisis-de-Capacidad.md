@@ -112,10 +112,20 @@ Se puede apreciar la instanciación de una nueva VM dado que se cumplió con el 
 <img width="788" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a7673834-1f21-4523-bec3-35a03e66d034">
 
 - **Conclusiones:** 
+Es importante tener en cuenta que en la entrega 2 máxima se soportaron 1,5 transacciones por segundo con tiempos de respuesta promedio de 27290 ms, en este caso estamos hablando de 4 veces esa carga  con tiempos de respuesta promedio de 19305ms.  Como se mencionó inicialmente fué necesario modificar la configuración del grupo de instancias a fin de escalar el despliegue del API lo cuál conllevó a tener múltiples instancia de la misma aplicación con pools de conexión a la base de datos independientes. Sobre este punto, estos recursos (pooles de conexión a la base de datos) independientes permitieron a la aplicación contar hasta con 3 veces más conexiones hacia la base de datos por lo cuál únicamente hubo un error en todas las pruebas realizadas. Este hallazgo también nos lleva a pensar que las pruebas de carga permiten dimensionar la carga que puede soporta una instancia y determinarse por instancias más ajustadas en el uso de recursos ( en este caso los pooles de conexión) que conllevarán ahorros en costos en la nube. 
 
 
 #### Experimento 4
+
+Dado que en el experimento anterior el sistema se comportó correctamente desde el punto de vista del API, pasamos a incrementar la carga al doble para encontrar un punto de quiebre del sistema bajo el deployment y configuración planteados.  En primer lugar esperamos a que el grupo de instancias desescalara las dos instancias adicionales
+
+<img width="952" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/0da4e832-9352-47f6-86e1-04d530331cd3">
+
+
+
 - **Configuración de Concurrencia:** 
+<img width="263" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/70e8312f-f432-4e88-a538-eae37f6cea1c">
+
 - **Throughput:** 
 - **Tiempo de Respuesta:** 
 - **Ilustración de resultados:**
