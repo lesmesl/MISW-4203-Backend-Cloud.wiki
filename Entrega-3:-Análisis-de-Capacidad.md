@@ -117,19 +117,39 @@ Es importante tener en cuenta que en la entrega 2 máxima se soportaron 1,5 tran
 
 #### Experimento 4
 
-Dado que en el experimento anterior el sistema se comportó correctamente desde el punto de vista del API, pasamos a incrementar la carga al doble para encontrar un punto de quiebre del sistema bajo el deployment y configuración planteados.  En primer lugar esperamos a que el grupo de instancias desescalara las dos instancias adicionales
+Dado que en el experimento anterior el sistema se comportó correctamente desde el punto de vista del API, pasamos a incrementar la carga al doble para encontrar un punto de quiebre del sistema bajo el deployment y configuración planteados.  En primer lugar esperamos a que el grupo de instancias desescalara las dos instancias adicionales y reestableciera el umbral de uso de CPU para el cluster:
 
-<img width="952" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/0da4e832-9352-47f6-86e1-04d530331cd3">
+<img width="1012" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/04bf5416-e1b1-499b-9be7-eaa71a1e4732">
+
+Se pudo evidenciar que sobre cerca de 100 transacciones el cluster determinó la necesidad de instanciar otro nodo. Cuando se alcanzaron, del orden de, 300 peticiones el cluster inició la instanciación de una tercera instancia. 
 
 
 
 - **Configuración de Concurrencia:** 
 <img width="263" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/70e8312f-f432-4e88-a538-eae37f6cea1c">
 
-- **Throughput:** 
 - **Tiempo de Respuesta:** 
+<img width="996" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/92171a82-7073-4203-9b33-5850a19c1da4">
+
+
 - **Ilustración de resultados:**
+<img width="999" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/85faf194-d94d-4c67-a8a8-8fcd8a4b5b4d">
+
+
 - **Conclusiones:** 
+Nuevamente ubicamos el error 
+`{`
+  `"data": null,`
+  `"error": "QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00 (Background on this error at: https://sqlalche.me/e/20/3o7r)",`
+  `"message": "algo fall\u00f3"`
+`}`
+
+El cuál era esperable con el nivel de carga planteado, éste hallazgos permite concluir que es necesario:
+- Afinar el pool de conexiones de cada instancia de la aplicación
+- Determinar un mecanismo de 
+
+Adicionalmente, el sistema se comportó de forma adeacuada con tiempos de respuesta muy i
+
 
 ### Escenario 2: Consulta de Videos Local
 
