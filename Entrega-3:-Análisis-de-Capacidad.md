@@ -95,8 +95,9 @@ Se puede apreciar la instanciación de una nueva VM dado que se cumplió con el 
 
 <img width="1014" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/82b9eed2-85d8-4503-808d-02e391a7142a">
 
- 
-<img width="1037" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/c25d3472-b187-4155-adaf-796aa94fe6c7">
+<img width="1098" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/d02addd8-36c9-46ed-9298-66d13e74ce64">
+
+<img width="1012" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/99ab9382-34ec-488c-89c0-b2332412da8e">
 
 
 
@@ -111,6 +112,7 @@ Se puede apreciar la instanciación de una nueva VM dado que se cumplió con el 
 <img width="788" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a7673834-1f21-4523-bec3-35a03e66d034">
 
 - **Conclusiones:** 
+
 
 #### Experimento 4
 - **Configuración de Concurrencia:** 
