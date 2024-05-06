@@ -112,8 +112,8 @@ Para garantizar una implementación eficaz y escalable de Moodle en Google Cloud
 ## Diagrama de Arquitectura 
 
 En respuesta a la necesidad de la institución universitaria de implementar una solución de gestión de aprendizaje que pueda soportar una carga significativa de usuarios, se ha diseñado una arquitectura en la nube pública utilizando Google Cloud Platform (GCP). Por consiguiente, se detalla la arquitectura propuesta que aborda las necesidades de escalabilidad, rendimiento, y seguridad para soportar hasta 1,500 usuarios concurrentes y un total de 25,000 estudiantes.
-- Diagrama de Despliegue:  Consulte para mas detalle [** Enlace Imagen Detallada Link**](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/Ebia22SIT_RLhQLQjL5r5KkBjuWKBxWAQxLqDjH-Bktfuw?e=cEKyTJ)
-- ![Diagrama de despliegue drawio (10)](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/e1a4d576-29fe-4db6-990e-fa27d64f4dd9)
+- **Diagrama de Despliegue:**  Consulte para mas detalle [** Enlace Imagen Detallada Link**](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/Ebia22SIT_RLhQLQjL5r5KkBjuWKBxWAQxLqDjH-Bktfuw?e=cEKyTJ)
+- ![Diagrama de despliegue drawio](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/e1a4d576-29fe-4db6-990e-fa27d64f4dd9)
 
 * El diagrama presenta la arquitectura de despliegue de Moodle en Google Cloud Platform, diseñada para optimizar el rendimiento y la seguridad en una sola zona de disponibilidad (us-east1-a).
 
@@ -154,7 +154,9 @@ En respuesta a la necesidad de la institución universitaria de implementar una 
 
 
 ## Entregables 
-* [Video Sustentación - Arquitectura - Caso De Estudio En La Nube Pública Sin Alta Disponibilidad]https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EcvuzAOJ_o9JrMFOtkrMo3oBIRLtiChDxcVcIBbrsGYIrA?e=vBDNqY
 * [Arquitectura - Caso De Estudio En La Nube Pública Sin Alta Disponibilidad - Grupo 16.pdf](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15215295/Arquitectura.-.Caso.De.Estudio.En.La.Nube.Publica.Sin.Alta.Disponibilidad.-.Grupo.16.pdf)
+* [**Diagrama de Despliegue**](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/Ebia22SIT_RLhQLQjL5r5KkBjuWKBxWAQxLqDjH-Bktfuw?e=cEKyTJ)
+* [Video Sustentación - Arquitectura - Caso De Estudio En La Nube Pública Sin Alta Disponibilidad]https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EcvuzAOJ_o9JrMFOtkrMo3oBIRLtiChDxcVcIBbrsGYIrA?e=vBDNqY
+
 
 
