@@ -101,7 +101,7 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
     * [**Pagina de la wiki Entrega 3: Escalabilidad en la Capa Web - Diseño e Implementación de una Aplicación Web Escalable en Nube Pública en GCP**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Escalabilidad-en-la-Capa-Web-%E2%80%90-Dise%C3%B1o-e-Implementaci%C3%B3n-de-una-Aplicaci%C3%B3n-Web-Escalabre-en-Nube-P%C3%BAblica)
     * [**Release API Entrega 3**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/releases/tag/v3.0) 
     * [**Workspace de Colecciones Postman: IDRL API**](https://www.postman.com/speeding-sunset-217733/workspace/public-idrl-api-uniandes/collection/5831053-9e42e5ab-53d2-4fc6-9081-d4d3a481e191) 
-    * [**Video Entrega 3 - Sustentación - Aplicación Escalable en GCP**](https://www.youtube.com/watch?v=-Xvuzik59Ms&ab_channel=LesmesWeb)
+    * [**Video Entrega 3 - Sustentación - Aplicación Escalable en GCP**](https://www.youtube.com/watch?v=vmxvCPOUq5A)
       
 * **Arquitectura de la Aplicación**
     * [**Página Wiki Entrega 3- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
