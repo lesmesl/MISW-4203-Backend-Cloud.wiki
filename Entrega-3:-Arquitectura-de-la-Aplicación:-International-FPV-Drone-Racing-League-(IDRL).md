@@ -68,7 +68,10 @@ _Nota: Dado que se debe evitar que el usuario se quede esperando a que sus video
 Durante las semanas 4 y 5, realizamos importantes mejoras en la arquitectura para aumentar la capacidad y eficiencia del sistema:
  * [Pagina de la Wiki - Entrega 3: Arquitectura de la Aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
  * [E3 - Arquitectura de la Aplicación.pdf]()
- * [Diagrama de Despliegue Semana 4-5]()
+ * Diagrama de Despliegue Semana 4-5
+
+<img width="848" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/bd5246d2-f991-4546-9297-78ad6d2e12aa">
+
 
 * **Cambios y Mejoras Implementadas**: Realizamos una serie de cambios y mejoras significativas en la arquitectura de la aplicación. Estos cambios estaban enfocados en optimizar tanto el rendimiento como la escalabilidad de la plataforma para manejar un incremento en el tráfico de usuarios y en la carga de procesamiento de datos:
   * Optimizaciones del Servidor Web
