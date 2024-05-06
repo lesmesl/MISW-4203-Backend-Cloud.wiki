@@ -90,12 +90,12 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
 * **Aplicación web con funcionalidades básicas implementadas**
   * **Backend REST desarrollado para la aplicación**.
     * [**Pagina WIKI Entrega 1: Backend REST + Procesamiento Asíncrono**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
-    * [**Código API.py**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/api.py)
+    * [**Código API.py Inicial**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/api.py)
     * [**Página WIKI Entrega 1: Documentación en Postman**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Documentaci%C3%B3n-en-Postman-de-la-API-REST)
     * [**Workspace de Colecciones Postman: IDRL API**](https://www.postman.com/speeding-sunset-217733/workspace/public-idrl-api-uniandes/collection/5831053-9e42e5ab-53d2-4fc6-9081-d4d3a481e191) 
 
 
-### **Entregables Semana 4-5**:
+### **Entregables Semana 4-5 - Entrega 3**:
 * **Despliegue de la aplicación con escalabilidad en la capa web**
   * **Actividades requeridas para Despliegue de la Aplicación con escalabilidad en la capa web**
     * [**Pagina de la wiki Entrega 3: Escalabilidad en la Capa Web - Diseño e Implementación de una Aplicación Web Escalabre en Nube Pública en GCP**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Escalabilidad-en-la-Capa-Web-%E2%80%90-Dise%C3%B1o-e-Implementaci%C3%B3n-de-una-Aplicaci%C3%B3n-Web-Escalabre-en-Nube-P%C3%BAblica)
@@ -104,13 +104,11 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
       
 * **Arquitectura de la Aplicación**
     * [**Página Wiki Entrega 3- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
-    * [**E3 - Arquitectura de la Aplicación.pdf**]()
     * [**Video Entrega 3 - Arquitectura de la Aplicación**]()
 
 * **Análisis de Capacidad**
   * **Ejecución pruebas de estrés sobre el modelo de despliegue Semana 3**
      * [**Pagina Wiki Entrega 3 - Análisis de Capacidad**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-An%C3%A1lisis-de-Capacidad)
-     * [**E3 - Análisis de Capacidad.pdf**]()
      * [**Video de Escenario 1- Entrega 3**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EaPesB9r-btIoGh5TINIyEYBYoqD-uOyKetB8HUU_7dlxg?e=PS1b3N) 
      * [**Video de Escenario 2- Entrega 3**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EUR_6MJ2JI5MhUG23Rj8eOwBBxr4yB5-V2VzB-npi3vx2w?e=gk70sn)
    
