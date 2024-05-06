@@ -67,7 +67,6 @@ _Nota: Dado que se debe evitar que el usuario se quede esperando a que sus video
 
 Durante las semanas 4 y 5, realizamos importantes mejoras en la arquitectura para aumentar la capacidad y eficiencia del sistema:
  * [Pagina de la Wiki - Entrega 3: Arquitectura de la Aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
- * [E3 - Arquitectura de la Aplicación.pdf]()
  * Diagrama de Despliegue Semana 4-5
 
 <img width="848" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/bd5246d2-f991-4546-9297-78ad6d2e12aa">
@@ -87,13 +86,12 @@ Durante las semanas 4 y 5, realizamos importantes mejoras en la arquitectura par
 * **Despliegue de la aplicación con escalabilidad en la capa web**
   * Actividades requeridas para Despliegue de la Aplicación con escalabilidad en la capa web
     * [Pagina de la wiki Entrega 3: Escalabilidad en la Capa Web - Diseño e Implementación de una Aplicación Web Escalabre en Nube Pública en GCP](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Escalabilidad-en-la-Capa-Web-%E2%80%90-Dise%C3%B1o-e-Implementaci%C3%B3n-de-una-Aplicaci%C3%B3n-Web-Escalabre-en-Nube-P%C3%BAblica)
-    * [**Actualización de Postman - Link URL**]()
-    * [Video de Aplicación]()
 
 ## Pruebas de Carga y Escalabilidad
 * **Análisis de Capacidad**
   * [Pagina de la Wiki de Documentación - E3: Analisis de Capacidad](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-An%C3%A1lisis-de-Capacidad)
-  * [E3 - Análisis de Capacidad.pdf]()
+  * [**Video de Escenario 1**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EaPesB9r-btIoGh5TINIyEYBYoqD-uOyKetB8HUU_7dlxg?e=PS1b3N) 
+  * [**Video de Escenario 2**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EUR_6MJ2JI5MhUG23Rj8eOwBBxr4yB5-V2VzB-npi3vx2w?e=gk70sn)
 
 ## Conclusiones derivadas de las pruebas de estrés ejecutadas
 Las pruebas de estrés realizadas proporcionaron insights importantes sobre la capacidad de la aplicación para manejar cargas elevadas:
