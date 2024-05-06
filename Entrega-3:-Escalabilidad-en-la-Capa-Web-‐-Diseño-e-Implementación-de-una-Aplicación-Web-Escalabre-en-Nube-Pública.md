@@ -39,7 +39,7 @@ al bucket.
    - Desplegar la instancia que soporta el sistema de base de datos
    - Validar el funcionamiento de endpoints definidos en la primera entrega.
 
-* [Video Sustentación Semanas 4 – 5: Entrega 3 - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública – Escalabilidad en la Capa Web]()
+* [Video Sustentación Semanas 4 – 5: Entrega 3 - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública – Escalabilidad en la Capa Web](https://www.youtube.com/watch?v=-Xvuzik59Ms&ab_channel=LesmesWeb)
 
 ## Arquitectura de la Aplicación 
 Detallamos la arquitectura implementada, analizamos los resultados de las pruebas de estrés y discutimos las estrategias para escalar la aplicación. Abordando las limitaciones encontradas durante el desarrollo y despliegue.
