@@ -156,7 +156,7 @@ En respuesta a la necesidad de la institución universitaria de implementar una 
 ## Entregables 
 * [Arquitectura - Caso De Estudio En La Nube Pública Sin Alta Disponibilidad - Grupo 16.pdf](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15215295/Arquitectura.-.Caso.De.Estudio.En.La.Nube.Publica.Sin.Alta.Disponibilidad.-.Grupo.16.pdf)
 * [**Diagrama de Despliegue**](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/Ebia22SIT_RLhQLQjL5r5KkBjuWKBxWAQxLqDjH-Bktfuw?e=cEKyTJ)
-* [Video Sustentación - Arquitectura - Caso De Estudio En La Nube Pública Sin Alta Disponibilidad]https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EcvuzAOJ_o9JrMFOtkrMo3oBIRLtiChDxcVcIBbrsGYIrA?e=vBDNqY
+* [Video Sustentación - Arquitectura - Caso De Estudio En La Nube Pública Sin Alta Disponibilidad](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EcvuzAOJ_o9JrMFOtkrMo3oBIRLtiChDxcVcIBbrsGYIrA?e=vBDNqY)
 
 
 
