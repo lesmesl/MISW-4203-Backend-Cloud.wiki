@@ -256,7 +256,7 @@ Esta entrega destacó mejoras notables en escalabilidad, capacidad de respuesta 
 
 ## Sustentación de Pruebas Entrega 3
 * [Video de Escenario 1](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EaPesB9r-btIoGh5TINIyEYBYoqD-uOyKetB8HUU_7dlxg?e=PS1b3N) 
-* [Video de Escenario 2]()
+* [Video de Escenario 2](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EUR_6MJ2JI5MhUG23Rj8eOwBBxr4yB5-V2VzB-npi3vx2w?e=gk70sn)
 
 
 ## Análisis Comparativo Entrega 2 y Entrega 3 
