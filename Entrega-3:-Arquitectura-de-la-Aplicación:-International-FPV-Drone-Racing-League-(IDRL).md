@@ -70,7 +70,7 @@ Durante las semanas 4 y 5, realizamos importantes mejoras en la arquitectura par
  * Diagrama de Despliegue Semana 4-5
 
 <img width="848" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/bd5246d2-f991-4546-9297-78ad6d2e12aa">
-
+ * [**Video Entrega 3 - Arquitectura de la Aplicación**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EWjA7jGgEo5JkeWVB-r--5IBsmiTgNZ1CCwof8_22-d5sA?e=OHEwlj)
 
 * **Cambios y Mejoras Implementadas**: Realizamos una serie de cambios y mejoras significativas en la arquitectura de la aplicación. Estos cambios estaban enfocados en optimizar tanto el rendimiento como la escalabilidad de la plataforma para manejar un incremento en el tráfico de usuarios y en la carga de procesamiento de datos:
   * Optimizaciones del Servidor Web
@@ -86,6 +86,7 @@ Durante las semanas 4 y 5, realizamos importantes mejoras en la arquitectura par
 * **Despliegue de la aplicación con escalabilidad en la capa web**
   * Actividades requeridas para Despliegue de la Aplicación con escalabilidad en la capa web
     * [Pagina de la wiki Entrega 3: Escalabilidad en la Capa Web - Diseño e Implementación de una Aplicación Web Escalabre en Nube Pública en GCP](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Escalabilidad-en-la-Capa-Web-%E2%80%90-Dise%C3%B1o-e-Implementaci%C3%B3n-de-una-Aplicaci%C3%B3n-Web-Escalabre-en-Nube-P%C3%BAblica)
+    * [Video Sustentación Semanas 4 – 5: Entrega 3 - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública – Escalabilidad en la Capa Web](https://www.youtube.com/watch?v=-Xvuzik59Ms&ab_channel=LesmesWeb)
 
 ## Pruebas de Carga y Escalabilidad
 * **Análisis de Capacidad**
@@ -101,7 +102,7 @@ Las pruebas de estrés realizadas proporcionaron insights importantes sobre la c
 
 ## Consideraciones adicionales para continuar escalando la aplicación
 Para facilitar un crecimiento continuo y eficiente de la aplicación, recomendamos las siguientes estrategias:
-- **Expansión de Infraestructura:** Investigar el uso de tecnologías de contenedores como Kubernetes para una mejor autoscaling y gestión de recursos.
+- **Expansión de Infraestructura:** Investigar el uso de tecnologías de contenedores para una mejor autoscaling y gestión de recursos.
 - **Mejoras en Caching:** Extender las implementaciones de caching para reducir la carga en la base de datos y mejorar los tiempos de respuesta.
 - **Optimización Continua de Recursos:** Seguir revisando y ajustando los parámetros de los recursos para maximizar la eficiencia.
 
