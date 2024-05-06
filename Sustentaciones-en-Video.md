@@ -1,6 +1,6 @@
 # Sustentaciones en Video 
 
- * [**Video Sustentación Semanas 1 – 2: Entrega 1 Aplicaciones Web Escalables en un Entorno Tradicional**](https://www.youtube.com/watch?v=IJIeDC9ll08)
+ * [**Video Sustentación Semanas 1 – 2: Entrega 1 Aplicaciones Web Escalables en un Entorno Tradicional**](https://www.youtube.com/watch?v=vmxvCPOUq5A)
  * **Video Sustentación Semana 3: Entrega 2 - Migración de una Aplicación Web a la Nube Pública**
      * Video de Despliegue y Migración en GCP: [Video](https://www.loom.com/share/450b37fd483f436c989ddeb7b741f849?sid=e89b60f6-928b-4302-a11d-c4e66d307e0a)
      * Videos Pruebas de Estrés: [Videos](https://uniandes-my.sharepoint.com/:f:/g/personal/i_sinning_uniandes_edu_co/EkUB5pb8esVLhzCCgenvVVEBd05F8-KHlUqTMH-rfV9LMQ?e=sQkc4i)
