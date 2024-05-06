@@ -97,7 +97,6 @@ Realizamos pruebas de estrés exhaustivas para validar la capacidad de la aplica
 
 ### Implementación y Seguridad
 
-- **Despliegue Continuo:** Usamos herramientas de integración y despliegue continuo para actualizar los servidores web sin tiempo de inactividad, aplicando las mejores prácticas existentes.
 - **Seguridad:** Configuramos las instancias y los servicios para usar solo conexiones seguras y controlamos el acceso mediante el uso de roles y políticas de seguridad estrictas.
 
 Estas configuraciones y prácticas aseguran que nuestra capa web no solo pueda escalar de manera efectiva para manejar aumentos en la demanda, sino que también mantenga altos estándares de rendimiento, seguridad y disponibilidad.
