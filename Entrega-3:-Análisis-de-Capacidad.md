@@ -255,8 +255,8 @@ Los resultados de cada escenario se validaron tres veces para asegurar consisten
 Esta entrega destacó mejoras notables en escalabilidad, capacidad de respuesta y gestión de recursos. El ajuste en la configuración del pool de conexiones y la optimización en el despliegue y la escalabilidad de las instancias resultaron en un sistema más robusto y capaz de manejar demandas más altas con eficiencia mejorada. Identificamos que la gestión de conexiones a la base de datos bajo cargas extremas sigue siendo una área crítica para optimización futura. Estos resultados establecen una base sólida para futuros aumentos en la capacidad y la resiliencia del sistema.
 
 ## Sustentación de Pruebas Entrega 3
-* [Video de Escenario 1](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EaPesB9r-btIoGh5TINIyEYBYoqD-uOyKetB8HUU_7dlxg?e=PS1b3N) 
-* [Video de Escenario 2](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EUR_6MJ2JI5MhUG23Rj8eOwBBxr4yB5-V2VzB-npi3vx2w?e=gk70sn)
+* [**Video de Escenario 1**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EaPesB9r-btIoGh5TINIyEYBYoqD-uOyKetB8HUU_7dlxg?e=PS1b3N) 
+* [**Video de Escenario 2**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EUR_6MJ2JI5MhUG23Rj8eOwBBxr4yB5-V2VzB-npi3vx2w?e=gk70sn)
 
 
 ## Análisis Comparativo Entrega 2 y Entrega 3 
