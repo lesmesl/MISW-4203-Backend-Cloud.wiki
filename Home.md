@@ -99,7 +99,7 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
 * **Despliegue de la aplicación con escalabilidad en la capa web**
   * **Actividades requeridas para Despliegue de la Aplicación con escalabilidad en la capa web**
     * [**Pagina de la wiki Entrega 3: Escalabilidad en la Capa Web - Diseño e Implementación de una Aplicación Web Escalabre en Nube Pública en GCP**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Escalabilidad-en-la-Capa-Web-%E2%80%90-Dise%C3%B1o-e-Implementaci%C3%B3n-de-una-Aplicaci%C3%B3n-Web-Escalabre-en-Nube-P%C3%BAblica)
-    * [**Actualización de Postman - Link URL**]()
+    * [**Actualización de Postman - Link URL**](https://www.postman.com/speeding-sunset-217733/workspace/public-idrl-api-uniandes/collection/5831053-9e42e5ab-53d2-4fc6-9081-d4d3a481e191)
     * [**Video Entrega 3 - Aplicación**]()
       
 * **Arquitectura de la Aplicación**
@@ -111,8 +111,8 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
   * **Ejecución pruebas de estrés sobre el modelo de despliegue Semana 3**
      * [**Pagina Wiki Entrega 3 - Análisis de Capacidad**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-An%C3%A1lisis-de-Capacidad)
      * [**E3 - Análisis de Capacidad.pdf**]()
-     * [Video de Escenario 1- Entrega 3](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EaPesB9r-btIoGh5TINIyEYBYoqD-uOyKetB8HUU_7dlxg?e=PS1b3N) 
-     * [Video de Escenario 2- Entrega 3](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EUR_6MJ2JI5MhUG23Rj8eOwBBxr4yB5-V2VzB-npi3vx2w?e=gk70sn)
+     * [**Video de Escenario 1- Entrega 3**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EaPesB9r-btIoGh5TINIyEYBYoqD-uOyKetB8HUU_7dlxg?e=PS1b3N) 
+     * [**Video de Escenario 2- Entrega 3**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EUR_6MJ2JI5MhUG23Rj8eOwBBxr4yB5-V2VzB-npi3vx2w?e=gk70sn)
    
 * [**Manual de Despliegue de la aplicación con escalabilidad en la capa web**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Manual-de-Despliegue-%E2%80%90-Escalabilidad-en-la-Capa-Web)
 
