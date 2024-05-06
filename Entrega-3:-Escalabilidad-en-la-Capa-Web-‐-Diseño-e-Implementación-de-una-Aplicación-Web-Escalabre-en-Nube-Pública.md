@@ -103,4 +103,4 @@ Estas configuraciones y prácticas aseguran que nuestra capa web no solo pueda e
 
 
 ## Sustentación de Aplicación
-[Video Sustentación Semanas 4 – 5: Entrega 3 - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública – Escalabilidad en la Capa Web](https://www.youtube.com/watch?v=-Xvuzik59Ms&ab_channel=LesmesWeb)
+[Video Sustentación Semanas 4 – 5: Entrega 3 - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública – Escalabilidad en la Capa Web](https://www.youtube.com/watch?v=vmxvCPOUq5A)
