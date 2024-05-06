@@ -114,3 +114,5 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
 * [**Manual de Despliegue de la aplicación con escalabilidad en la capa web**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Manual-de-Despliegue-%E2%80%90-Escalabilidad-en-la-Capa-Web)
 
 
+* **Otros**
+  * [**Documento Arquitectura - Caso De Estudio En La Nube Pública Sin Alta Disponibilidad**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Arquitectura-%E2%80%90-Caso-De-Estudio-En-La-Nube-P%C3%BAblica-Sin-Alta-Disponibilidad)
