@@ -46,9 +46,8 @@ Detallamos la arquitectura implementada, analizamos los resultados de las prueba
 
 * **Arquitectura de la Aplicación**
   * [Pagina de la Wiki - Entrega 3: Arquitectura de la Aplicación](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
-  * [E3 - Arquitectura de la Aplicación.pdf]()
-  * [Diagrama de Despliegue Semana 4-5]()
-
+  * [E3 - Video - Arquitectura de la Aplicación](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EWjA7jGgEo5JkeWVB-r--5IBsmiTgNZ1CCwof8_22-d5sA?e=OHEwlj)
+  * [Diagrama de Despliegue Semana 4-5](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/1e3d3c76-c742-4ffb-9d47-4bebbab60d46)
 
 ## Detalles del Modelo de Despliegue - Escalabilidad en la Capa Web
 
@@ -93,8 +92,8 @@ Realizamos pruebas de estrés exhaustivas para validar la capacidad de la aplica
 
 * **Análisis de Capacidad**
   * [Pagina de la Wiki de Documentación - E3: Analisis de Capacidad](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-An%C3%A1lisis-de-Capacidad)
-  * [E3 - Análisis de Capacidad.pdf]()
-
+     * [**Video de Escenario 1- Entrega 3**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EaPesB9r-btIoGh5TINIyEYBYoqD-uOyKetB8HUU_7dlxg?e=PS1b3N) 
+     * [**Video de Escenario 2- Entrega 3**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EUR_6MJ2JI5MhUG23Rj8eOwBBxr4yB5-V2VzB-npi3vx2w?e=gk70sn)
 
 ### Implementación y Seguridad
 
@@ -105,4 +104,4 @@ Estas configuraciones y prácticas aseguran que nuestra capa web no solo pueda e
 
 
 ## Sustentación de Aplicación
-[Video Sustentación Semanas 4 – 5: Entrega 3 - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública – Escalabilidad en la Capa Web]()
+[Video Sustentación Semanas 4 – 5: Entrega 3 - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública – Escalabilidad en la Capa Web](https://www.youtube.com/watch?v=-Xvuzik59Ms&ab_channel=LesmesWeb)
