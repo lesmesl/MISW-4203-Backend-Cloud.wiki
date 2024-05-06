@@ -152,3 +152,9 @@ En respuesta a la necesidad de la institución universitaria de implementar una 
 | 004| Gestión de Datos | Cambio de configuración en Redis-MemCache MemoryStore | Mejora el manejo de la caché y el rendimiento general del sistema | Aprobado, optimizar configuración de Redis |
 | 005| Automatización  | Implementación de Cloud Scheduler para tareas cron | Garantiza la ejecución eficiente de tareas programadas | Aprobado, proceder con la implementación de Cloud Scheduler |
 
+
+## Entregables 
+* [Video Sustentación - Arquitectura - Caso De Estudio En La Nube Pública Sin Alta Disponibilidad]https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EcvuzAOJ_o9JrMFOtkrMo3oBIRLtiChDxcVcIBbrsGYIrA?e=vBDNqY
+* [Arquitectura - Caso De Estudio En La Nube Pública Sin Alta Disponibilidad - Grupo 16.pdf](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15215295/Arquitectura.-.Caso.De.Estudio.En.La.Nube.Publica.Sin.Alta.Disponibilidad.-.Grupo.16.pdf)
+
+
