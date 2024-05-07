@@ -2,10 +2,11 @@
 
 ## Objetivo
 
+En esta entrega, el objetivo es escalar la aplicación web del proyecto IDRL utilizando los recursos de infraestructura de GCP (Google Cloud Platform) para manejar una alta demanda de usuarios. Queremos asegurarnos de que el backend sea capaz de responder a las necesidades de concurrencia mediante el diseño e implementación de políticas de autoscaling, balanceo de carga y la comunicación efectiva entre servidores web y procesos batch.
 
 ## Descripción 
 
-
+El enfoque en esta entrega es ajustar la arquitectura de la aplicación para escalarla automáticamente con base en la demanda. Mejorando la capacidad de respuesta y la eficiencia del sistema.
 
 ## Información del Equipo de Desarrollo
 
@@ -33,7 +34,11 @@ La IDRL quiere crear una plataforma robusta y escalable para que los usuarios su
   - Posicionar a IDRL como un líder en la escena internacional de carreras de drones FPV.
 
 ### Objetivos de la entrega 4
-
+* Configurar un balanceador de carga para distribuir el tráfico entre varios servidores web.
+* Establecer condiciones de escalamiento con monitoreo, autoscaling y balanceo de carga.
+* Configurar autoscaling para los servidores de procesamiento batch utilizando Cloud Monitoring, autoscaling y colas de mensajes.
+* Establecer comunicación entre servidores web y procesos batch mediante colas de mensajes.
+* Configurar el balanceador de carga y los nodos para desplegarlos en dos zonas de disponibilidad en GCP.
 
 ### **Funciones Técnicas Clave:**
 
@@ -69,6 +74,16 @@ _Nota: Dado que se debe evitar que el usuario se quede esperando a que sus video
  * [**Video Entrega 4 - Arquitectura de la Aplicación**]()
 
 
+##### Cambios y Mejoras Implementadas
+
+* **Optimización de Autoscaling:** Se implementaron nuevas reglas para el ajuste dinámico de servidores web y workers, asegurando que las instancias se escalen automáticamente en función del tráfico y la carga de trabajo. Esto permitió mantener la capacidad de respuesta sin sobredimensionar los recursos.
+
+* **Mejora en la Eficiencia de Workers:** Los workers ahora usan un algoritmo optimizado para gestionar la manipulación y el procesamiento de videos, lo que resultó en una reducción significativa del tiempo de procesamiento para archivos grandes. Además, se aumentaron las instancias disponibles para manejar más tareas concurrentes.
+
+* **Balanceo de Carga Mejorado:** La configuración del balanceador de carga se ajustó para distribuir de manera más equitativa el tráfico entre los servidores web, reduciendo la latencia de las solicitudes y evitando el sobrecargado de servidores individuales.
+
+* **Monitoreo Detallado:** Se habilitaron alertas personalizadas en Cloud Monitoring para identificar rápidamente puntos de congestión o cuellos de botella. Esto incluye el monitoreo del uso de CPU, memoria, tiempo de respuesta de la base de datos y las colas de procesamiento de mensajes.
+
 ##  Desarrollo e Implementación
 
 * **Modelo de Despliegue - Escalabilidad en el Backend**
@@ -83,17 +98,32 @@ _Nota: Dado que se debe evitar que el usuario se quede esperando a que sus video
   * [**Video de Escenario 2**]()
 
 ## Conclusiones derivadas de las pruebas de estrés ejecutadas
-
+Las pruebas de estrés revelaron que la aplicación pudo manejar satisfactoriamente los escenarios de carga previstos, procesando archivos de video de manera concurrente y manteniendo la respuesta ágil del API REST. Sin embargo, también se identificaron algunas áreas para mejorar:
+* **Rendimiento de los Workers:** Aunque el procesamiento de videos concurrentes mejoró, los workers aún presentan cierta lentitud al manejar archivos de video de gran tamaño. Esto sugiere la necesidad de un mayor enfoque en optimizar los algoritmos y posiblemente un ajuste de los umbrales de autoscaling para mejorar la concurrencia.
+* **Optimización de Base de Datos:** Se notó una ligera latencia en algunas solicitudes al acceder a la base de datos. Esto podría abordarse con índices adicionales, particionando datos históricos o eligiendo una instancia de mayor capacidad.
+* **Distribución de Tráfico:** Se necesita un ajuste fino en la configuración del balanceador para evitar un alto tráfico en zonas específicas.
 
 ## Consideraciones adicionales para continuar escalando la aplicación
-
+* **Escalabilidad Horizontal:** Evaluar la posibilidad de incrementar el número de servidores web y workers en función de la demanda futura. Este enfoque debería considerar tanto el tráfico previsto como las tendencias históricas.
+* **Redundancia:** Incluir redundancia en la capa de almacenamiento de datos y procesamiento de videos para garantizar la continuidad del servicio en caso de fallas.
+* **Optimización de Workers:** Mejorar la eficiencia del procesamiento de videos implementando técnicas de paralelismo o procesamiento distribuido, para reducir el tiempo total de ejecución.
 
 ## Modificaciones de las características de los recursos empleados
-
+* **Incremento de Instancias de Servidores Web:** Aumentar la cantidad máxima de servidores web configurados en el balanceador de carga, para manejar picos de tráfico.
+* **Escalamiento de Workers:** Ajustar los umbrales de autoscaling para el procesamiento batch y añadir nuevas instancias que puedan activarse en caso de una gran carga.
+* **Actualización de Base de Datos:** Usar una base de datos con mayor capacidad, almacenamiento y replicación para manejar el crecimiento de los datos y aumentar la disponibilidad.
 
 ### Características de los Recursos Empleados
-
+* **Compute Engine:** Instancias con 2 vCPUs, 2 GiB de RAM y 20 GiB de almacenamiento. Las configuraciones más grandes se implementarán en futuras iteraciones.
+* **Cloud SQL:** Base de datos relacional en una instancia de desarrollo para almacenar los metadatos de los videos, la información de usuarios y los resultados de votaciones.
+* **Cloud Storage:** Almacenamiento de videos originales y procesados en diferentes buckets para la recuperación rápida.
+* **Cloud Monitoring:** Monitoreo de las instancias y servicios empleados para generar alertas y análisis de rendimiento.
+* **Autoscaling:** Escalamiento automático de servidores web y workers, asegurando la disponibilidad de recursos bajo demanda.
+* **Load Balancer:** Distribución de carga entre servidores web mediante el balanceador global de GCP, usando HTTPS para conexiones seguras.
+* **Cloud Pub/Sub:** Intercambio de mensajes entre servidores web y workers para sincronizar el procesamiento batch.
 
 ## Limitaciones del desarrollo realizado
-
+* **Consumo de Recursos:** Algunas configuraciones de autoscaling pueden generar un alto consumo de créditos. Es importante ajustar las políticas de escalamiento para equilibrar el costo y el rendimiento.
+* **Complejidad de Configuración:** La configuración de los servicios de GCP puede ser compleja y requiere ajustes finos para un rendimiento óptimo. El ajuste inadecuado puede resultar en subutilización o sobreutilización de recursos.
+* **Integración de Componentes:** La comunicación entre los diferentes componentes puede presentar demoras si no se sincronizan correctamente, lo que exige un diseño cuidadoso de los mensajes y la estructura del flujo de datos. 
 
