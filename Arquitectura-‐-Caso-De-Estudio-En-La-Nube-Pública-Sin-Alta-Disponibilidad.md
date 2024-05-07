@@ -1,1 +1,0 @@
-# Arquitectura - Caso De Estudio En La Nube Pública Sin Alta Disponibilidad
