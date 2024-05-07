@@ -40,8 +40,13 @@ mensajes.
 - **Cumplimiento de requerimientos funcionales y despliegue del proyecto IDRL:**
     * La aplicación web debe satisfacer la totalidad de los requerimientos funcionales.
 
-* [Documento de Aplicación Escalable - Entrega 4]()
-* [Video Sustentación Semana 6: Entrega 4 - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública – Escalabilidad en el Background]()
+* **Entregables:** 
+  * [ Link Aplicación desplegada y en ejecución sobre GCP]()
+  * [Release del código fuente en Github]()
+  * [Actualización de Postman]()
+  * [Documentación de la aplicación Pagina Wiki: Escalabilidad de Proceso Asíncrono]()
+  * [Documentación del conjunto de instrucciones necesarias para su ejecución. Manual de Configuración]()
+  * [Video Sustentación Semana 6: Entrega 4 - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública – Escalabilidad en el Background]()
 
 
 ## Implementación de Autoscaling y Balanceadores de Carga
