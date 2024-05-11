@@ -138,7 +138,7 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
     * [**Pagina de la wiki Entrega 4: Escalabilidad en el Backend ‐ Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública en GCP**]()
     * [**Release API Entrega 4**]() 
     * [**Workspace de Colecciones Postman: IDRL API**](https://www.postman.com/speeding-sunset-217733/workspace/public-idrl-api-uniandes/collection/5831053-9e42e5ab-53d2-4fc6-9081-d4d3a481e191) 
-    * [**Video Entrega 4 - Sustentación - Aplicación Escalabilidad del Backend en GCP**]()
+    * [**Video Entrega 4 - Sustentación - Aplicación Escalabilidad del Backend en GCP**](https://www.loom.com/share/21bed97fa4bd46bf8f4097e307505747)
       
 * **Arquitectura de la Aplicación**
     * [**Página Wiki Entrega 4- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-4:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
