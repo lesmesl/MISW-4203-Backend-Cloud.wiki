@@ -46,7 +46,7 @@ mensajes.
   * [Actualización de Postman]()
   * [Documentación de la aplicación Pagina Wiki E4: Escalabilidad en el Backend](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-4:-Escalabilidad-en-el-Backend-%E2%80%90-Dise%C3%B1o-e-Implementaci%C3%B3n-de-una-Aplicaci%C3%B3n-Web-Escalable-en-la-Nube-P%C3%BAblica)
   * [Documentación del conjunto de instrucciones necesarias para su ejecución - Manual de Configuración](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Manual-de-Configuraci%C3%B3n-y-Despliegue-en-GCP-%E2%80%90-Escalabilidad-Backend-%E2%80%90-International-FPV-Drone-Racing-League-(IDRL))
-  * [Video Sustentación Semana 6: Entrega 4 - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública – Escalabilidad en el Background]()
+  * [Video Sustentación Semana 6: Entrega 4 - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública – Escalabilidad en el Background](https://www.loom.com/share/21bed97fa4bd46bf8f4097e307505747)
 
 
 ## Implementación de Autoscaling y Balanceadores de Carga
