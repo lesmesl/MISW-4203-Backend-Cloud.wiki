@@ -25,7 +25,7 @@ Antes de comenzar, asegúrate de cumplir con estos requisitos:
 
 ## 2. Configuración del Entorno
 
-* Documento Relacionado 
+* Documento Relacionado al Despliegue en GCP con Pub/Sub
   * [Documento PDF Manual Entrega 4 - Escalabilidad Backend](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15287833/Documento.de.manual.de.despliegue.pub.sub.pdf)
 
 ### 2.1 Iniciar un Proyecto
@@ -82,6 +82,8 @@ Antes de comenzar, asegúrate de cumplir con estos requisitos:
 2. Suscribe a los workers para activar el procesamiento en cuanto haya nuevos mensajes:
    - Navega a "Pub/Sub" y crea un nuevo tema.
    - Añade suscripciones para que los workers se activen automáticamente.
+   - Suscribe a los workers para activar el procesamiento en cuanto haya nuevos mensajes.
+
 
 ## 4. Autoscaling y Optimización
 
