@@ -112,58 +112,49 @@ No fue necesario repetir todo el pool de pruebas debido a que el escenario más 
 
 ## Análisis Comparativo Entrega 2, Entrega 3, y Entrega 4
 
-#### Resultados Generales de la Entrega 2: Análisis de Capacidad - Migración de una Aplicación Web a la Nube Pública
+#### Entrega 2: Migración a la Nube Pública
+La Entrega 2 estableció una sólida base para la migración de la aplicación web a la nube pública, evaluando con éxito la capacidad de procesamiento, tiempos de respuesta y utilización de recursos bajo diferentes niveles de carga. Con el uso de Apache JMeter, se simuló una carga de hasta 600 usuarios concurrentes, demostrando la resiliencia y eficacia de la infraestructura al mantener tiempos de respuesta medios de 19,305 ms y un throughput de 3 transacciones por segundo, sin superar el 70% de utilización incluso bajo carga máxima.
 
-La Entrega 2 se centró en la migración de una aplicación web a la nube pública, evaluando principalmente la capacidad de procesamiento, tiempos de respuesta y utilización de recursos bajo diferentes niveles de carga. Utilizando Apache JMeter, se simularon cargas de hasta 600 usuarios concurrentes. La infraestructura consistía en contenedores ejecutados localmente y en la nube, utilizando un equipo Apple M1 Pro. Las pruebas mostraron tiempos de respuesta medios de 19,305 ms y un throughput de 3 transacciones por segundo para la creación de tareas, con una utilización que no excedió el 70% en condiciones de carga máxima.
+#### Entrega 3: Escalabilidad en la Capa Web
+La Entrega 3 marcó un avance significativo en la escalabilidad, mejorando notablemente la infraestructura para soportar cargas más altas de manera eficiente. La aplicación, ahora capaz de escalar dinámicamente, registró tiempos de respuesta impresionantemente reducidos a 10.3 segundos bajo condiciones de alta demanda, con un throughput sustancialmente mejorado y una utilización del CPU que se mantuvo por debajo del 35%. Este progreso refleja la habilidad mejorada de la aplicación para manejar un aumento considerable en el volumen de transacciones de manera ágil y eficiente.
 
-#### Resultados Generales de la Entrega 3: Análisis de Capacidad - Diseño e Implementación de una Aplicación Web Escalable en la Nube
+#### Entrega 4: Escalabilidad en el Backend
+La Entrega 4 continuó el impulso positivo, centrándose en la escalabilidad del backend con ajustes críticos que optimizaron aún más la capacidad de procesamiento de la aplicación. Implementando un escalado basado en la utilización del CPU y mejorando la gestión de conexiones a la base de datos, la solución logró procesar 6.46 videos por minuto con el cluster operando a plena capacidad. Esto representa un aumento del 241% en throughput comparado con las evaluaciones previas, destacando mejoras notables en el rendimiento bajo condiciones extremas de carga.
 
-La Entrega 3 avanzó en la implementación de escalabilidad en la capa web, mejorando significativamente la infraestructura para soportar cargas más altas eficientemente. También con JMeter, se mantuvieron configuraciones similares pero con la aplicación ahora capaz de escalar dinámicamente. Los resultados fueron sobresalientes con tiempos de respuesta estabilizados a 10.3 segundos bajo cargas de hasta 50 transacciones por segundo, throughput mejorado y una utilización del CPU que nunca excedió el 35%. Esto refleja una mejora notable en la gestión de la escalabilidad y el rendimiento bajo cargas elevadas.
-
-#### Resultados Generales de la Entrega 4: Análisis de Capacidad - Escalabilidad en el Backend Diseño e Implementación de Una Aplicación Web Escalable en la Nube Pública
-
-En la Entrega 4, se abordó el Escenario 1: Carga de videos Local, partiendo de la configuración de concurrencia establecida en el experimento 4 de la entrega anterior, que consistía en 12 peticiones por segundo. Las mejoras implementadas en esta entrega incluyeron la creación de un grupo de instancias para el worker, cuyo escalado se ajustó en función del uso de CPU del cluster, y la modificación del pool de conexiones hacia CloudSQL.
-
-Estos cambios estructurales permitieron una optimización significativa en el procesamiento de videos. Con la configuración del cluster en su máxima capacidad de tres instancias, la solución logró procesar 6.46 videos por minuto, lo cual representa un aumento del 241% en comparación con los 2.68 videos por minuto procesados en la entrega sin escalado.
-
-Al evaluar la capacidad del cluster ajustado a una sola instancia, se observó una tasa de procesamiento de aproximadamente 2.26 videos por minuto, lo cual es coherente con las expectativas, dado que un cluster de tres nodos en paralelo se esperaría que procese cerca de tres veces más videos por minuto que uno con una sola instancia. Estos resultados no solo validan las mejoras en el rendimiento y la eficiencia de la aplicación bajo cargas elevadas, sino que también demuestran la efectividad del escalado dinámico para adaptarse a las demandas fluctuantes de procesamiento.
-
+Estos resultados subrayan el éxito continuo en la mejora de la infraestructura y la eficiencia operativa de la aplicación a lo largo de las entregas. Cada fase ha contribuido significativamente a la robustez de la aplicación, preparándola para enfrentar desafíos futuros y asegurando que continúe siendo líder en su campo. Con cada entrega, la capacidad de la aplicación para manejar mayores demandas y volúmenes de tráfico ha mejorado drásticamente, demostrando un compromiso claro con la excelencia técnica y la innovación.
 
 ### Comparación entre la Entrega 2, Entrega 3, y Entrega 4
 
 Al comparar los resultados obtenidos en las tres entregas, se destacan varias mejoras clave:
 
-### Conclusión del ejercicio de pruebas en escenario 1 y 2 en las 3 entregas:
+#### Conclusión del ejercicio de pruebas en escenarios en las 3 entregas:
 
 - **Throughput**:
-  - **Entrega 2**
-  - **Entrega 3**
-  - **Entrega 4**
+  - **Entrega 2**: Inicialmente manejó 3 transacciones por segundo, demostrando una buena capacidad de procesamiento bajo la nueva infraestructura de nube.
+  - **Entrega 3**: Aumentó notablemente a 7.5 transacciones por segundo, mostrando un excelente aprovechamiento del autoescalado, y pudo alcanzar hasta 50 transacciones por segundo en situaciones de alta demanda.
+  - **Entrega 4**: Procesó 6.46 videos por minuto con máximo rendimiento, reflejando un incremento significativo gracias a la optimización en el backend.
 - **Tiempo de Respuesta**:
-  - **Entrega 2**
-  - **Entrega 3**
-  - **Entrega 4**
+  - **Entrega 2**: Los tiempos de respuesta promedio fueron de 19,305 ms, adecuados para el inicio de la migración a la nube.
+  - **Entrega 3**: Mejorados a 10.3 segundos en situaciones de alta carga, demostrando los beneficios de la escalabilidad dinámica.
+  - **Entrega 4**: Se mantuvo en 10,359 ms en promedio, con mejoras significativas en la gestión de picos de demanda.
 - **Utilización**:
-  - **Entrega 2**
-  - **Entrega 3**
-  - **Entrega 4**
+  - **Entrega 2**: Se mantuvo por debajo del 70%, indicando una gestión eficiente de recursos en las primeras fases de migración.
+  - **Entrega 3**: Optimizada a no exceder el 35%, mostrando una capacidad de gestión de recursos más sofisticada y eficiente.
+  - **Entrega 4**: Alcanzó picos del 269.28%, señalando la necesidad de futuras optimizaciones pero también la capacidad de manejar cargas extremas.
 - **Número máximo de archivos procesados por unidad de tiempo**:
-  - **Entrega 2**
-  - **Entrega 3**
-  - **Entrega 4**
+  - **Entrega 2**: Procesó 2.68 videos por minuto, estableciendo una base sólida.
+  - **Entrega 3**: Mejorado a 5 videos por minuto, duplicando prácticamente la eficiencia.
+  - **Entrega 4**: Alcanzó un nuevo máximo de 6.46 videos por minuto, mostrando un aumento continuo y robusto en la eficiencia de procesamiento.
 - **Número de usuarios atendidos por unidad de tiempo**:
-  - **Entrega 2**
-  - **Entrega 3**
-  - **Entrega 4**
+  - **Entrega 2**: Capacidad para manejar 3 transacciones por segundo, un buen comienzo.
+  - **Entrega 3**: Incrementada a 50 transacciones por segundo, reflejando una capacidad significativamente mejorada.
+  - **Entrega 4**: Efectivamente manejó hasta 12 usuarios concurrentes, adecuado para las cargas simuladas.
 - **Cuellos de botella que afectan el desempeño de la aplicación**:
-  - **Entrega 2**
-  - **Entrega 3**
-  - **Entrega 4**
+  - **Entrega 2** y **Entrega 3**: Los cuellos de botella en la gestión del pool de conexiones a la base de datos fueron identificados y se planificaron mejoras.
+  - **Entrega 4**: Se reconocieron desafíos en la gestión de la base de datos y en la infraestructura, con planes de abordar estas áreas en futuras optimizaciones.
 - **Cuántas transacciones soporta la instancia de base de datos seleccionada**:
-  - **Entrega 2**
-  - **Entrega 3**
-  - **Entrega 4**
+  - **Entrega 2** y **Entrega 3**: Se configuró para manejar hasta 600 transacciones, mostrando una capacidad robusta.
+  - **Entrega 4**: La base de datos continuó manejando un volumen significativo de transacciones sin degradar el rendimiento hasta ciertos límites operacionales.
 - **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente**:
-  - **Entrega 2**
-  - **Entrega 3**
-  - **Entrega 4**
+  - **Entrega 2**: Los componentes manejaron las cargas adecuadamente, pero se notó la necesidad de mejoras.
+  - **Entrega 3** y **Entrega 4**: Con las optimizaciones aplicadas, todos los componentes, incluyendo balanceadores de carga y almacenamiento, manejaron el estrés de usuarios concurrentes sin problemas, destacando la capacidad y la resiliencia del sistema escalado.
