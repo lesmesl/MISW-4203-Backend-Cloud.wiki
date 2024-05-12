@@ -74,8 +74,7 @@ _Nota: Dado que se debe evitar que el usuario se quede esperando a que sus video
  * ![Diagrama de Despliegue de Aplicacion GCP (1)](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/5fbd2e07-ee27-4d56-9684-2ae411e9be10)
 
 El diagrama muestra la estructura actualizada para la versión de la aplicación de la International FPV Drone Racing League. Los clientes realizan solicitudes a través de un API Gateway que redirige al balanceador de carga de Google Cloud, optimizando la distribución del tráfico hacia múltiples instancias API autoescalables. Este sistema mejora la eficiencia y capacidad de respuesta. Los datos se manejan con Cloud SQL y el servicio de mensajería Rabbit, ambos con reglas de firewall para mayor seguridad. Se integra Cloud Pub/Sub para una comunicación efectiva entre los servicios, y los workers autoescalables procesan tareas, soportados por almacenamiento en Cloud Storage. Esta arquitectura garantiza escalabilidad, manejo eficiente de la carga y alta disponibilidad.
-
- * [**Video Entrega 4 - Arquitectura de la Aplicación**]()
+ * [**Video Entrega 4 - Arquitectura de la Aplicación**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EVM45HdGs6NJtkulXuZJBJIBWRR-Sy1BMXdSg-e65ZPUnA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fMc5BO)
 
 
 ##### Cambios y Mejoras Implementadas
