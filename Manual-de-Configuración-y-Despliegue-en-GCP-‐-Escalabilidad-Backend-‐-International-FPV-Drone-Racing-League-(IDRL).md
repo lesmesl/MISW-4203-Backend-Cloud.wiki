@@ -26,7 +26,7 @@ Antes de comenzar, asegúrate de cumplir con estos requisitos:
 ## 2. Configuración del Entorno
 
 * Documento Relacionado 
-  * [Documento PDF Manual Entrega 4 - Escalabilidad Backend]()
+  * [Documento PDF Manual Entrega 4 - Escalabilidad Backend](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15287833/Documento.de.manual.de.despliegue.pub.sub.pdf)
 
 ### 2.1 Iniciar un Proyecto
 
