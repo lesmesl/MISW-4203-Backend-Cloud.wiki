@@ -158,3 +158,5 @@ Al comparar los resultados obtenidos en las tres entregas, se destacan varias me
 - **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente**:
   - **Entrega 2**: Los componentes manejaron las cargas adecuadamente, pero se notó la necesidad de mejoras.
   - **Entrega 3** y **Entrega 4**: Con las optimizaciones aplicadas, todos los componentes, incluyendo balanceadores de carga y almacenamiento, manejaron el estrés de usuarios concurrentes sin problemas, destacando la capacidad y la resiliencia del sistema escalado.
+
+A lo largo de las entregas, se han evidenciado avances significativos en la escalabilidad, capacidad y eficiencia de nuestra aplicación. La optimización continua del backend y la infraestructura de escalado han incrementado notablemente el throughput y han mejorado el procesamiento bajo cargas intensas. Nuestros esfuerzos se centrarán en estos aspectos críticos para asegurar que la aplicación se mantenga resiliente y eficiente en un entorno altamente competitivo y de alta demanda. 
