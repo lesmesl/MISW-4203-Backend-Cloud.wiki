@@ -27,6 +27,7 @@ Antes de comenzar, asegúrate de cumplir con estos requisitos:
 
 * Documento Relacionado al Despliegue en GCP con Pub/Sub
   * [Documento PDF Manual Entrega 4 - Escalabilidad Backend](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15287833/Documento.de.manual.de.despliegue.pub.sub.pdf)
+  * [**Release API Entrega 4**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/releases/tag/v4.0) 
 
 ### 2.1 Iniciar un Proyecto
 
