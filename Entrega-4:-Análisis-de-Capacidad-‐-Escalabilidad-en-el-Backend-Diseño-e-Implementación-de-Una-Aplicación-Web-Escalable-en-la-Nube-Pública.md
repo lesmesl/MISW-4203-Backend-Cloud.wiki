@@ -79,6 +79,8 @@ Se determina que se partirá del experimento 4 del escenario 1 de la entrega pas
 
 Las modificaciones en el deployment permitieron que la solución prodesar 6,46 videos por minuto vez el cluster dispuso su máxima capacidad de 3 instancias en paralelo.  Esta medida de procesamiento es 241% más alta que la solución sin escalamiento de la entrega número 2 que se ubicaba en 2,68 videos por minuto. 
 
+Sobre la misma ejecución de las pruebas, se determinó configurar la capacidad máxima del cluster en 1, esto es pasando de 3 a 1, y validamos la rata de procesamiento de videos y se encontró que la capacidad era de aproximadamente 2,26 videos por minuto (la tercera parte).  Esta medición tiene sentido ya que se espera que un cluster de 3 nodos en paralelo ejecutando el worker procese cerca de 3 veces más video por minuto que un cluster que tenga únicamente 1 nodo. 
+
 #### Experimento 2
 - **Configuración de Concurrencia**:
 - **Throughput**:
