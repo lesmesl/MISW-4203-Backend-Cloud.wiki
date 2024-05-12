@@ -38,11 +38,39 @@ Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos d
 
 - [**Archivo JMX para JMeter**](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/ERDaEjy1PPNJuyncFd8P0VgBHHd7WUsKvweJbnYV7PjZ_Q?e=oUrpUg)
 
-#### Experimento 1
+Videos de sustentación:
+
+* [SustentacionAnalisisCapacidad_CargaVideos_Parte1.mov](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EfO3KAqFZB9KuwdnBx0XNKwBlMcj0RLPwjHr4Birxz4MeQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ixZAxd)
+
+* [SustentacionAnalisisCapacidad_Parte2.mov](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ERaiiTirk0BMsLoT5Q_f_jkByd6NYkNR1KA6AmzdXmfA6Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=gSir7c)
+
+En la entrega anterior se ubicó en el escenario 1 experimento 4 una configuración de concurrencia de 12 peticiones por segundo como escenario de borde para la creación de archivos. Teniendo en cuenta las modificaciones realizadas en esta entrega:
+
+- Despliegue: Creación de un grupo de instancia para el worker con escalamiento en función del uso de CPU del cluster
+- Modificación del pool de conexiones hacia CloudSQL
+
+Se determina que se partirá del experimento 4 del escenario 1 de la entrega pasada para validar el procesamiento de los videos por parte de la solución. 
+
 - **Configuración de Concurrencia**:
-- **Throughput**:
+
+<img width="233" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/e5509a93-dacd-4711-9274-acd611f7f038">
+
 - **Tiempo de Respuesta**:
+
+<img width="832" alt="Pasted Graphic 14" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/3eebcd86-1b2c-4de6-9079-f166c4078811">
+
+
+
 - **Ilustración de Resultados**:
+
+- **Comportamiento de escalado en el cluster**:
+
+<img width="1000" alt="Pasted Graphic 11" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/b6fd86e1-2f0c-4f2a-a2e6-a3091c3d881f">
+
+<img width="992" alt="Pasted Graphic 12" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/af848630-0918-4dcb-8b17-9e68479e38e9">
+
+
+
 - **Conclusiones**:
 
 #### Experimento 2
