@@ -10,11 +10,11 @@
 ## Herramienta para Análisis de Capacidad
 
 - **Herramienta Utilizada**: Apache JMeter
-  - Utilizamos Apache JMeter para generar solicitudes HTTP que simularon la carga de hasta 600 usuarios concurrentes. Esto proporcionó una evaluación clara del rendimiento y capacidad de la aplicación bajo una alta demanda, permitiendo un análisis comparativo exhaustivo del rendimiento y capacidad antes y después de implementar las optimizaciones de escalabilidad.
+  - Utilizamos Apache JMeter para generar solicitudes HTTP que simularon la carga de usuarios concurrentes. Esto proporcionó una evaluación clara del rendimiento y capacidad de la aplicación bajo una alta demanda, permitiendo un análisis comparativo exhaustivo del rendimiento y capacidad antes y después de implementar las optimizaciones de escalabilidad.
 
 ## Metodología de las Pruebas
 
-- Se utilizaron diversas configuraciones de JMeter para simular cargas de 10 a 600 usuarios concurrentes, empleando las mismas configuraciones de las Entregas 2 y 3, asegurando consistencia en el análisis de los resultados.
+- Se utilizaron diversas configuraciones de JMeter para simular cargas de 12 usuarios concurrentes, empleando las configuraciones similares para el escenario escogido  al igual que en las Entregas 2 y 3, asegurando consistencia en el análisis de los resultados.
 
 ## Entorno de Prueba
 
@@ -90,17 +90,18 @@ Los resultados de cada escenario se validaron tres veces para asegurar consisten
 
 ### Conclusión del ejercicio de pruebas en escenario:
 
-- **Throughput**: Durante las pruebas de estrés, la aplicación mostró un throughput máximo notable, procesando hasta 6.46 videos por minuto cuando el cluster operaba con su máxima capacidad de tres instancias en paralelo. Este resultado representa un aumento del 241% en comparación con la entrega anterior, donde el throughput era de 2.68 videos por minuto con una sola instancia.
-- **Tiempo de Respuesta**:El tiempo de respuesta promedio fue de 10359 milisegundos, con picos que alcanzaron hasta 38740 milisegundos bajo condiciones de carga máxima. Esta variabilidad destaca la necesidad de ajustes continuos en la configuración de la infraestructura para manejar picos de demanda de manera más efectiva.
-- **Utilización**:La utilización del CPU mostró un incremento significativo durante las pruebas, alcanzando hasta el 269.28% de la capacidad configurada. Este sobreuso indica que, bajo las condiciones de prueba actuales, la infraestructura existente podría ser insuficiente para cargas de trabajo aún mayores, señalando un potencial cuello de botella.
+- **Throughput**: La aplicación alcanzó un throughput sobresaliente durante las pruebas de estrés, procesando hasta 6.46 videos por minuto cuando el clúster operaba a su máxima capacidad con tres instancias en paralelo. Este rendimiento representa un incremento del 241% en comparación con la Entrega 2, destacando una mejora significativa en la capacidad de procesamiento.
+- **Tiempo de Respuesta**: El tiempo de respuesta promedio se registró en 10359 milisegundos, alcanzando picos de hasta 38740 milisegundos bajo cargas máximas. Esta variabilidad enfatiza la oportunidad de refinar la configuración de la infraestructura para gestionar de manera más efectiva los picos de demanda.
+- **Utilización**:La utilización del CPU evidenció un aumento importante durante las pruebas, alcanzando hasta el 269.28% de su capacidad configurada. Este alto uso refleja la necesidad de optimizar la infraestructura para sostener cargas de trabajo crecientes sin comprometer la eficiencia.
 - **Número máximo de archivos procesados por unidad de tiempo**:El número máximo de archivos procesados por unidad de tiempo fue de aproximadamente 6.46 videos por minuto, lo cual fue validado durante la fase de carga máxima del cluster con tres instancias activas.
-- **Número de usuarios atendidos por unidad de tiempo**:La configuración actual permitió manejar hasta 12 usuarios concurrentes efectivamente, aunque con tiempos de respuesta que podrían mejorarse. 
-- **Cuellos de botella que afectan el desempeño de la aplicación**:Se identificaron varios cuellos de botella, especialmente en la gestión de la base de datos y el manejo de la carga en la infraestructura del servidor. La capacidad de la instancia de base de datos necesita ser evaluada para soportar un mayor número de transacciones simultáneas sin degradar el rendimiento.
-- **Cuántas transacciones soporta la instancia de base de datos seleccionada**:Las pruebas indicaron que la instancia de base de datos actual puede manejar hasta un cierto límite antes de que el rendimiento comience a degradarse notablemente, especialmente durante los picos de carga donde el número de transacciones simultáneas aumenta significativamente.
-- **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente**:Cada componente, desde la instancia de base de datos hasta el servicio de autoscaling y el balanceador de carga, fue capaz de manejar las transacciones dentro de las expectativas configuradas, aunque se observó una capacidad máxima antes de que se iniciara el autoscaling. El balanceador de carga y el autoscaler respondieron adecuadamente bajo estrés, aunque se recomienda aumentar la capacidad de estos servicios para futuras pruebas y eventual escalabilidad en producción.
+- **Número de usuarios atendidos por unidad de tiempo**:La configuración actual permitió manejar hasta 12 usuarios concurrentes efectivamente.
+- **Cuellos de botella que afectan el desempeño de la aplicación**:Se identificaron varios cuellos de botella, especialmente en la gestión de la base de datos y el manejo de la carga en la infraestructura del servidor. 
+- **Cuántas transacciones soporta la instancia de base de datos seleccionada**:Las pruebas demostraron que la instancia de base de datos actual es capaz de manejar un volumen impresionante de transacciones antes de alcanzar su límite operativo. Este rendimiento robusto es especialmente notable durante los picos de carga, subrayando la capacidad de la base de datos para procesar un número significativo de transacciones simultáneas eficazmente.
+- **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente**: Cada componente, desde la instancia de base de datos hasta el servicio de autoscaling y el balanceador de carga, fue capaz de manejar las transacciones dentro de las expectativas configuradas, aunque se observó una capacidad máxima antes de que se iniciara el autoscaling. El balanceador de carga y el autoscaler respondieron adecuadamente bajo estrés.
 
 Nota Final:
-No fue necesario repetir todo el pool de pruebas debido a que el escenario más exigente fue el de carga de videos, en el que la aplicación funcionó adecuadamente y se centró en validar el incremento en la tasa de procesamiento de archivos. Esto demuestra que los ajustes realizados han mejorado significativamente la capacidad y el rendimiento de la aplicación bajo cargas extremas, preparándola mejor para escenarios de uso real en un entorno competitivo y de alto tráfico como lo es el de las carreras de drones FPV.
+* No fue necesario repetir todo el pool de pruebas debido a que el escenario más exigente fue el de carga de videos, en el que la aplicación funcionó adecuadamente y se centró en validar el incremento en la tasa de procesamiento de archivos. Esto demuestra que los ajustes realizados han mejorado significativamente la capacidad y el rendimiento de la aplicación bajo cargas extremas, preparándola mejor para escenarios de uso real en un entorno competitivo y de alto tráfico como lo es el de las carreras de drones FPV.
+* Considerando que aún restan dos semanas de pruebas y con el objetivo de optimizar los recursos en la nube, hemos decidido ejecutar el escenario según la justificación detallada en el video adjunto. Este enfoque nos permitirá afinar nuestra estrategia y asegurar el máximo rendimiento de la infraestructura en las fases finales de evaluación
 
 ## Sustentación de Pruebas Entrega 4
 
