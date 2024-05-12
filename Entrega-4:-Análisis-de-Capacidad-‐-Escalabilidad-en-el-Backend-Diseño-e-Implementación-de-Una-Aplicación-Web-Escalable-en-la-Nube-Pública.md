@@ -30,7 +30,7 @@ Las pruebas de estrés realizadas evaluaron la capacidad de carga, los tiempos d
 
 - **Capacidad de Procesamiento (Throughput)**: Se midió el número de transacciones por unidad de tiempo con videos de 5,68 MB.
 - **Tiempo de Respuesta (Response Time)**: Se calculó el tiempo promedio de respuesta durante la carga de videos de 5 MB.
-- **Utilización (Utilization)**: Se observó la ocupación de recursos críticos del sistema,  monitoreamos el uso de recursos críticos para asegurar que el consumo de CPU no excediera el 35% durante las pruebas de carga máxima.
+- **Utilización (Utilization)**: Se observó la ocupación de recursos críticos del sistema,  monitoreamos el uso de recursos críticos para asegurar el consumo de CPU durante las pruebas de carga máxima.
 
 ## Escenarios de Pruebas y Ejecución de Pruebas de Estrés
 
