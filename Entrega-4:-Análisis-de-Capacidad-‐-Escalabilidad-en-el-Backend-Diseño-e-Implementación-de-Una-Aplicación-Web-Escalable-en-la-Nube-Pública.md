@@ -62,7 +62,6 @@ Se determina que se partirá del experimento 4 del escenario 1 de la entrega pas
 <img width="832" alt="Pasted Graphic 14" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/3eebcd86-1b2c-4de6-9079-f166c4078811">
 
 
-
 - **Ilustración de Resultados**:
 
 <img width="973" alt="Pasted Graphic 19" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/bff3b89d-09f7-4544-ad7c-241f99f68470">
@@ -74,103 +73,14 @@ Se determina que se partirá del experimento 4 del escenario 1 de la entrega pas
 
 <img width="992" alt="Pasted Graphic 12" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/af848630-0918-4dcb-8b17-9e68479e38e9">
 
-
-
-
 - **Conclusiones**:
 
 Las modificaciones en el deployment permitieron que la solución prodesar 6,46 videos por minuto vez el cluster dispuso su máxima capacidad de 3 instancias en paralelo.  Esta medida de procesamiento es 241% más alta que la solución sin escalamiento de la entrega número 2 que se ubicaba en 2,68 videos por minuto. 
 
-Sobre la misma ejecución de las pruebas, se determinó configurar la capacidad máxima del cluster en 1, esto es pasando de 3 a 1, y validamos la rata de procesamiento de videos y se encontró que la capacidad era de aproximadamente 2,26 videos por minuto (la tercera parte).  Esta medición tiene sentido ya que se espera que un cluster de 3 nodos en paralelo ejecutando el worker procese cerca de 3 veces más video por minuto que un cluster que tenga únicamente 1 nodo.  Se recomienda ver el video de sustentación parte 3: [Video Sustentación Entrega 4 Parte 3](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EYZ1f2PteedHp2krJeCvAzQBR-zccGvViWyAVuvqYfH57w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7DhVQr)
+Sobre la misma ejecución de las pruebas, se determinó configurar la capacidad máxima del cluster en 1, esto es pasando de 3 a 1, y validamos la rata de procesamiento de videos y se encontró que la capacidad era de aproximadamente 2,26 videos por minuto (la tercera parte).  Esta medición tiene sentido ya que se espera que un cluster de 3 nodos en paralelo ejecutando el worker procese cerca de 3 veces más video por minuto que un cluster que tenga únicamente 1 nodo.  
 
-#### Experimento 2
-- **Configuración de Concurrencia**:
-- **Throughput**:
-- **Tiempo de Respuesta**:
-- **Ilustración de Resultados**:
-- **Conclusiones**:
+* Se recomienda ver el video de sustentación parte 3: [Video Sustentación Entrega 4 Parte 3](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EYZ1f2PteedHp2krJeCvAzQBR-zccGvViWyAVuvqYfH57w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7DhVQr)
 
-#### Experimento 3
-- **Configuración de Concurrencia**:
-- **Throughput**:
-- **Tiempo de Respuesta**:
-- **Ilustración de Resultados**:
-- **Conclusiones**:
-
-#### Experimento 4
-- **Configuración de Concurrencia**:
-- **Throughput**:
-- **Tiempo de Respuesta**:
-- **Ilustración de Resultados**:
-- **Conclusiones**:
-
-### Escenario 2: Consulta de Videos Local
-
-- [**Archivo JMX para JMeter**](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/EZ2kWETHYHxIhrwweDltgeABjyEt1dzDhBzkdG0q0GQ8iQ?e=5BX7pk)
-
-#### Experimento 1
-- **Configuración de Concurrencia**:
-- **Throughput**:
-- **Tiempo de Respuesta**:
-- **Ilustración de Resultados**:
-- **Conclusiones**:
-
-#### Experimento 2
-- **Configuración de Concurrencia**:
-- **Throughput**:
-- **Tiempo de Respuesta**:
-- **Ilustración de Resultados**:
-- **Conclusiones**:
-
-### Escenario 3: Carga de videos en la Nube
-
-- **Archivo JMX para JMeter**
-
-#### Experimento 1
-- **Configuración de Concurrencia**:
-- **Throughput**:
-- **Tiempo de Respuesta**:
-- **Ilustración de Resultados**:
-- **Conclusiones**:
-
-#### Experimento 2
-- **Configuración de Concurrencia**:
-- **Throughput**:
-- **Tiempo de Respuesta**:
-- **Ilustración de Resultados**:
-- **Conclusiones**:
-
-#### Experimento 3
-- **Configuración de Concurrencia**:
-- **Throughput**:
-- **Tiempo de Respuesta**:
-- **Ilustración de Resultados**:
-- **Conclusiones**:
-
-### Escenario 4: Consulta de Videos en la Nube
-
-- **Archivo JMX para JMeter**
-
-#### Experimento 1
-- **Configuración de Concurrencia**:
-- **Throughput**:
-- **Tiempo de Respuesta**:
-- **Ilustración de Resultados**:
-- **Conclusiones**:
-
-#### Experimento 2
-- **Configuración de Concurrencia**:
-- **Throughput**:
-- **Tiempo de Respuesta**:
-- **Ilustración de Resultados**:
-- **Conclusiones**:
-
-#### Experimento 3
-- **Configuración de Concurrencia**:
-- **Throughput**:
-- **Tiempo de Respuesta**:
-- **Ilustración de Resultados**:
-- **Conclusiones**:
 
 ## Ratificación de Resultados
 
@@ -178,29 +88,46 @@ Los resultados de cada escenario se validaron tres veces para asegurar consisten
 
 ## Análisis de Resultados y Conclusiones Entrega 4
 
-### Conclusión del ejercicio de pruebas en escenario 1 y 2:
+### Conclusión del ejercicio de pruebas en escenario:
 
-- **Throughput**:
-- **Tiempo de Respuesta**:
-- **Utilización**:
-- **Número máximo de archivos procesados por unidad de tiempo**:
-- **Número de usuarios atendidos por unidad de tiempo**:
-- **Cuellos de botella que afectan el desempeño de la aplicación**:
-- **Cuántas transacciones soporta la instancia de base de datos seleccionada**:
-- **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente**:
+- **Throughput**: Durante las pruebas de estrés, la aplicación mostró un throughput máximo notable, procesando hasta 6.46 videos por minuto cuando el cluster operaba con su máxima capacidad de tres instancias en paralelo. Este resultado representa un aumento del 241% en comparación con la entrega anterior, donde el throughput era de 2.68 videos por minuto con una sola instancia.
+- **Tiempo de Respuesta**:El tiempo de respuesta promedio fue de 10359 milisegundos, con picos que alcanzaron hasta 38740 milisegundos bajo condiciones de carga máxima. Esta variabilidad destaca la necesidad de ajustes continuos en la configuración de la infraestructura para manejar picos de demanda de manera más efectiva.
+- **Utilización**:La utilización del CPU mostró un incremento significativo durante las pruebas, alcanzando hasta el 269.28% de la capacidad configurada. Este sobreuso indica que, bajo las condiciones de prueba actuales, la infraestructura existente podría ser insuficiente para cargas de trabajo aún mayores, señalando un potencial cuello de botella.
+- **Número máximo de archivos procesados por unidad de tiempo**:El número máximo de archivos procesados por unidad de tiempo fue de aproximadamente 6.46 videos por minuto, lo cual fue validado durante la fase de carga máxima del cluster con tres instancias activas.
+- **Número de usuarios atendidos por unidad de tiempo**:La configuración actual permitió manejar hasta 12 usuarios concurrentes efectivamente, aunque con tiempos de respuesta que podrían mejorarse. 
+- **Cuellos de botella que afectan el desempeño de la aplicación**:Se identificaron varios cuellos de botella, especialmente en la gestión de la base de datos y el manejo de la carga en la infraestructura del servidor. La capacidad de la instancia de base de datos necesita ser evaluada para soportar un mayor número de transacciones simultáneas sin degradar el rendimiento.
+- **Cuántas transacciones soporta la instancia de base de datos seleccionada**:Las pruebas indicaron que la instancia de base de datos actual puede manejar hasta un cierto límite antes de que el rendimiento comience a degradarse notablemente, especialmente durante los picos de carga donde el número de transacciones simultáneas aumenta significativamente.
+- **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente**:Cada componente, desde la instancia de base de datos hasta el servicio de autoscaling y el balanceador de carga, fue capaz de manejar las transacciones dentro de las expectativas configuradas, aunque se observó una capacidad máxima antes de que se iniciara el autoscaling. El balanceador de carga y el autoscaler respondieron adecuadamente bajo estrés, aunque se recomienda aumentar la capacidad de estos servicios para futuras pruebas y eventual escalabilidad en producción.
+
+Nota Final:
+No fue necesario repetir todo el pool de pruebas debido a que el escenario más exigente fue el de carga de videos, en el que la aplicación funcionó adecuadamente y se centró en validar el incremento en la tasa de procesamiento de archivos. Esto demuestra que los ajustes realizados han mejorado significativamente la capacidad y el rendimiento de la aplicación bajo cargas extremas, preparándola mejor para escenarios de uso real en un entorno competitivo y de alto tráfico como lo es el de las carreras de drones FPV.
 
 ## Sustentación de Pruebas Entrega 4
 
-- [**Video de Escenario 1**]()
-- [**Video de Escenario 2**]()
+* [SustentacionAnalisisCapacidad_CargaVideos_Parte1.mov](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EfO3KAqFZB9KuwdnBx0XNKwBlMcj0RLPwjHr4Birxz4MeQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ixZAxd)
+
+* [SustentacionAnalisisCapacidad_Parte2.mov](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ERaiiTirk0BMsLoT5Q_f_jkByd6NYkNR1KA6AmzdXmfA6Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=gSir7c)
+
+* [SustentacionAnalisisCapacidad_Parte3.mov](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EYZ1f2PteedHp2krJeCvAzQBR-zccGvViWyAVuvqYfH57w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7DhVQr)
 
 ## Análisis Comparativo Entrega 2, Entrega 3, y Entrega 4
 
-### Resultados Generales de la Entrega 2: Análisis de Capacidad - Migración de una Aplicación Web a la Nube Pública
+#### Resultados Generales de la Entrega 2: Análisis de Capacidad - Migración de una Aplicación Web a la Nube Pública
 
-### Resultados Generales de la Entrega 3: Análisis de Capacidad - Diseño e Implementación de una Aplicación Web Escalable en la Nube
+La Entrega 2 se centró en la migración de una aplicación web a la nube pública, evaluando principalmente la capacidad de procesamiento, tiempos de respuesta y utilización de recursos bajo diferentes niveles de carga. Utilizando Apache JMeter, se simularon cargas de hasta 600 usuarios concurrentes. La infraestructura consistía en contenedores ejecutados localmente y en la nube, utilizando un equipo Apple M1 Pro. Las pruebas mostraron tiempos de respuesta medios de 19,305 ms y un throughput de 3 transacciones por segundo para la creación de tareas, con una utilización que no excedió el 70% en condiciones de carga máxima.
 
-### Resultados Generales de la Entrega 4:
+#### Resultados Generales de la Entrega 3: Análisis de Capacidad - Diseño e Implementación de una Aplicación Web Escalable en la Nube
+
+La Entrega 3 avanzó en la implementación de escalabilidad en la capa web, mejorando significativamente la infraestructura para soportar cargas más altas eficientemente. También con JMeter, se mantuvieron configuraciones similares pero con la aplicación ahora capaz de escalar dinámicamente. Los resultados fueron sobresalientes con tiempos de respuesta estabilizados a 10.3 segundos bajo cargas de hasta 50 transacciones por segundo, throughput mejorado y una utilización del CPU que nunca excedió el 35%. Esto refleja una mejora notable en la gestión de la escalabilidad y el rendimiento bajo cargas elevadas.
+
+#### Resultados Generales de la Entrega 4: Análisis de Capacidad - Escalabilidad en el Backend Diseño e Implementación de Una Aplicación Web Escalable en la Nube Pública
+
+En la Entrega 4, se abordó el Escenario 1: Carga de videos Local, partiendo de la configuración de concurrencia establecida en el experimento 4 de la entrega anterior, que consistía en 12 peticiones por segundo. Las mejoras implementadas en esta entrega incluyeron la creación de un grupo de instancias para el worker, cuyo escalado se ajustó en función del uso de CPU del cluster, y la modificación del pool de conexiones hacia CloudSQL.
+
+Estos cambios estructurales permitieron una optimización significativa en el procesamiento de videos. Con la configuración del cluster en su máxima capacidad de tres instancias, la solución logró procesar 6.46 videos por minuto, lo cual representa un aumento del 241% en comparación con los 2.68 videos por minuto procesados en la entrega sin escalado.
+
+Al evaluar la capacidad del cluster ajustado a una sola instancia, se observó una tasa de procesamiento de aproximadamente 2.26 videos por minuto, lo cual es coherente con las expectativas, dado que un cluster de tres nodos en paralelo se esperaría que procese cerca de tres veces más videos por minuto que uno con una sola instancia. Estos resultados no solo validan las mejoras en el rendimiento y la eficiencia de la aplicación bajo cargas elevadas, sino que también demuestran la efectividad del escalado dinámico para adaptarse a las demandas fluctuantes de procesamiento.
+
 
 ### Comparación entre la Entrega 2, Entrega 3, y Entrega 4
 
