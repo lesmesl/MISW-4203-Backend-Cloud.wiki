@@ -63,6 +63,9 @@ Se determina que se partirá del experimento 4 del escenario 1 de la entrega pas
 
 - **Ilustración de Resultados**:
 
+<img width="973" alt="Pasted Graphic 19" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/bff3b89d-09f7-4544-ad7c-241f99f68470">
+
+
 - **Comportamiento de escalado en el cluster**:
 
 <img width="1000" alt="Pasted Graphic 11" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/b6fd86e1-2f0c-4f2a-a2e6-a3091c3d881f">
@@ -71,7 +74,10 @@ Se determina que se partirá del experimento 4 del escenario 1 de la entrega pas
 
 
 
+
 - **Conclusiones**:
+
+Las modificaciones en el deployment permitieron que la solución prodesar 6,46 videos por minuto vez el cluster dispuso su máxima capacidad de 3 instancias en paralelo.  Esta medida de procesamiento es 241% más alta que la solución sin escalamiento de la entrega número 2 que se ubicaba en 2,68 videos por minuto. 
 
 #### Experimento 2
 - **Configuración de Concurrencia**:
