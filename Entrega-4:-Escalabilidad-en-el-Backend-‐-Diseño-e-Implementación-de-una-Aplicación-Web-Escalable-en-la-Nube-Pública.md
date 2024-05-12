@@ -69,8 +69,9 @@ Implementamos Cloud Pub/Sub para manejar la comunicación asincrónica entre los
 En la pagina de la Wiki `E4-Arquitectura de la aplicación`, que detalla la arquitectura refinada, incluyendo todas las configuraciones y componentes implementados para la escalabilidad. 
 
 * **Arquitectura de la Aplicación**
-   * [Página Wiki E4- Arquitectura de la Aplicación]()
-   * [E4 - Arquitectura de la Aplicación.pdf]()
+ * [**Pagina de la Wiki - Entrega 4: Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-4:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
+ * [**Diagrama de Despliegue Semana 6 - Link Imagen**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/5fbd2e07-ee27-4d56-9684-2ae411e9be10)
+ * [**Video Entrega 4 - Arquitectura de la Aplicación**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EVM45HdGs6NJtkulXuZJBJIBWRR-Sy1BMXdSg-e65ZPUnA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fMc5BO)
 
 ## Análisis de Capacidad
 
@@ -86,7 +87,6 @@ En la pagina de la Wiki `E4-Arquitectura de la aplicación`, que detalla la arqu
 
 ## Conclusiones
 
-La implementación de autoscaling y balanceadores de carga ha sido fundamental para mejorar la escalabilidad y la eficiencia de la aplicación. La infraestructura en la nube ha demostrado ser flexible y robusta, capaz de adaptarse a las necesidades cambiantes de nuestra base de usuarios en crecimiento.
 
 
 
