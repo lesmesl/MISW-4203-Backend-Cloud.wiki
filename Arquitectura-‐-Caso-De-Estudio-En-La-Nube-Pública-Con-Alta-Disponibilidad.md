@@ -12,7 +12,8 @@
 
 ### Documento PDF de Arquitectura e Imagen 
 * [**Arquitectura - Caso De Estudio En La Nube Pública Con Alta Disponibilidad - Grupo 16.pdf**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15288912/Arquitectura.-.Caso.De.Estudio.En.La.Nube.Publica.Con.Alta.Disponibilidad.-.Grupo.16.pdf)
-* [**Diagrama Despliegue Alta Disponibilidad**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/4f68276d-05b9-45a5-a705-582b94752a21)
+* [**Diagrama Despliegue Alta Disponibilidad**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/002ce05e-38f7-4548-9504-db6ccb3d988d)
+* [**Video de Sustentación Alta Disponibilidad**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EcapS9g4EsZBru2Tv6V7fxoBflga1R7oC7E28CgYN6e8uQ?e=HU7RuB)
 
 ## Tabla de Contenido
 1. [Descripción y Contexto del Escenario de Caso de Estudio](#descripción-y-contexto-del-escenario-de-caso-de-estudio)
