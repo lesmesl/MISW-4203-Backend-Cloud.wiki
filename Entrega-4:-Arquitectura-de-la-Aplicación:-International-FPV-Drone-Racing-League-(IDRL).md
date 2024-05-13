@@ -76,7 +76,7 @@ _Nota: Dado que se debe evitar que el usuario se quede esperando a que sus video
 
 La arquitectura de la aplicación desplegada en Google Cloud Platform se centra en la eficiencia y escalabilidad para manejar altas demandas de usuario. Un balanceador de carga distribuye las solicitudes entrantes a múltiples instancias API autoescalables, que interactúan con servicios como Cloud SQL para gestión de datos y Cloud Storage para almacenamiento multimedia. Cloud Pub/Sub facilita la comunicación entre la API y workers autoescalables que procesan tareas asíncronas, como la edición de videos. Las reglas de firewall integradas garantizan la seguridad, permitiendo sólo tráfico autorizado. Este diseño asegura una gestión eficaz de la carga, alta disponibilidad y respuesta rápida a las necesidades del usuario.
 
- * [**Video Entrega 4 - Arquitectura de la Aplicación**]()
+ * [**Video Entrega 4 - Arquitectura de la Aplicación**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EVmEeCKRlv5Pi0TYBabZ7tYBVAl3yDI5p_HGdWi9Z2xuxQ?e=ozxHwc)
 
 
 ##### Cambios y Mejoras Implementadas
