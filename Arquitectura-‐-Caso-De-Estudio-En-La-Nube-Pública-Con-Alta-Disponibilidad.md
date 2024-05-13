@@ -141,7 +141,7 @@ Utilizamos Cloud Storage para el almacenamiento seguro y duradero de archivos mu
 Adicionalmente, integramos servicios complementarios de GCP para reforzar la arquitectura como son Cloud CDN para acelerar la entrega de contenido estático a los usuarios, Cloud IAM para gestionar accesos y permisos de forma segura, Memorystore para caché de sesiones y datos frecuentemente accedidos, Cloud Spanner para reduciendo la carga en las bases de datos y otros que nos permiten proporcionar una plataforma disponible para el aprendizaje online.
 
 ## Diagrama de Despliegue Con Alta Disponibilidad
-Para más detalle consulte en el Siguiente [**Link**](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EZNpvJTUHpxDmR4ugdMzJZQBzIJsBqZkSG-hPZMDCjSqJg?e=ZcYzFy)
+Para más detalle consulte en el Siguiente [**Link**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/002ce05e-38f7-4548-9504-db6ccb3d988d)
 * ![Diagrama Despliegue Alta Disponibilidad](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/002ce05e-38f7-4548-9504-db6ccb3d988d)
 La arquitectura de alta disponibilidad propuesta para el despliegue en Google Cloud Platform (GCP) integra componentes clave para optimizar la gestión y la escalabilidad de las solicitudes. El API Gateway funciona como punto de entrada, canalizando el tráfico hacia los servicios pertinentes, mientras que Cloud IAM se encarga de la autenticación y autorización, garantizando el acceso exclusivo a usuarios autorizados. El Balanceador de Carga Global distribuye las solicitudes de forma equitativa entre múltiples zonas de disponibilidad, mejorando así la fiabilidad y la respuesta del sistema.
 
