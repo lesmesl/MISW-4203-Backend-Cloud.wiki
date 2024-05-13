@@ -142,7 +142,7 @@ Adicionalmente, integramos servicios complementarios de GCP para reforzar la arq
 
 ## Diagrama de Despliegue Con Alta Disponibilidad
 Para más detalle consulte en el Siguiente [**Link**](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EZNpvJTUHpxDmR4ugdMzJZQBzIJsBqZkSG-hPZMDCjSqJg?e=ZcYzFy)
-* ![Diagrama Despliegue Alta Disponibilidad (7)](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/ab1f4142-c6ce-4f6f-ace7-911d073be790)
+* ![Diagrama Despliegue Alta Disponibilidad](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/002ce05e-38f7-4548-9504-db6ccb3d988d)
 La arquitectura de alta disponibilidad propuesta para el despliegue en Google Cloud Platform (GCP) integra componentes clave para optimizar la gestión y la escalabilidad de las solicitudes. El API Gateway funciona como punto de entrada, canalizando el tráfico hacia los servicios pertinentes, mientras que Cloud IAM se encarga de la autenticación y autorización, garantizando el acceso exclusivo a usuarios autorizados. El Balanceador de Carga Global distribuye las solicitudes de forma equitativa entre múltiples zonas de disponibilidad, mejorando así la fiabilidad y la respuesta del sistema.
 
 Los Módulos Autoescalables, ubicados en las zonas us-central1-a, us-central1-b y us-central1-c, ajustan automáticamente su capacidad según la demanda, optimizando recursos y costos. La gestión de datos se centraliza en Cloud SQL, que soporta bases de datos MySQL replicadas en varias zonas para asegurar la disponibilidad y la resistencia de los datos. Además, Filestore (NFS) y Redis/MemCache Memorystore ofrecen soluciones de almacenamiento y caché de sesión distribuidos, mejorando el rendimiento y la velocidad de acceso.
