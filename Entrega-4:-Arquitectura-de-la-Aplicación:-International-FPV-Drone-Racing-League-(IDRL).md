@@ -93,24 +93,24 @@ El diagrama muestra la estructura actualizada para la versión de la aplicación
 
 * **Modelo de Despliegue - Escalabilidad en el Backend**
   * **Actividades requeridas para Despliegue de la Aplicación Web con Escalabilidad en el Backend**
-    * [Pagina de la wiki Entrega 4: Escalabilidad en el Backend ‐ Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública en GCP](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-4:-Escalabilidad-en-el-Backend-%E2%80%90-Dise%C3%B1o-e-Implementaci%C3%B3n-de-una-Aplicaci%C3%B3n-Web-Escalable-en-la-Nube-P%C3%BAblica)
+    * [**Pagina de la wiki Entrega 4: Escalabilidad en el Backend ‐ Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública en GCP**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-4:-Escalabilidad-en-el-Backend-%E2%80%90-Dise%C3%B1o-e-Implementaci%C3%B3n-de-una-Aplicaci%C3%B3n-Web-Escalable-en-la-Nube-P%C3%BAblica)
     * [**Release API Entrega 4**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/releases/tag/v4.0) 
     * [**Workspace de Colecciones Postman: IDRL API**](https://www.postman.com/speeding-sunset-217733/workspace/public-idrl-api-uniandes/collection/5831053-9e42e5ab-53d2-4fc6-9081-d4d3a481e191) 
-    * [Documento PDF Manual Despliegue Entrega 4 - Escalabilidad Backend](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15287833/Documento.de.manual.de.despliegue.pub.sub.pdf)
-    * [Video Sustentación Semana 6: Entrega 4 - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública – Escalabilidad en el Backend](https://www.loom.com/share/21bed97fa4bd46bf8f4097e307505747)
+    * [**Documento PDF Manual Despliegue Entrega 4 - Escalabilidad Backend**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15287833/Documento.de.manual.de.despliegue.pub.sub.pdf)
+    * [**Video Sustentación Semana 6: Entrega 4 - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública – Escalabilidad en el Backend**](https://www.loom.com/share/21bed97fa4bd46bf8f4097e307505747)
 
 ## Pruebas de Carga y Escalabilidad
 * **Análisis de Capacidad**
-  * [Pagina de la Wiki de Documentación - E4: Analisis de Capacidad](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-4:-An%C3%A1lisis-de-Capacidad-%E2%80%90-Escalabilidad-en-el-Backend-Dise%C3%B1o-e-Implementaci%C3%B3n-de-Una-Aplicaci%C3%B3n-Web-Escalable-en-la-Nube-P%C3%BAblica)
-     * [Sustentación Análisis Capacidad Carga Videos Parte 1 - Entrega 4](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EfO3KAqFZB9KuwdnBx0XNKwBlMcj0RLPwjHr4Birxz4MeQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ixZAxd)
-    * [Sustentación Análisis Capacidad Carga Videos Parte 2 - Entrega 4](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ERaiiTirk0BMsLoT5Q_f_jkByd6NYkNR1KA6AmzdXmfA6Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=gSir7c)
-    * [Sustentación Análisis Capacidad Carga Videos Parte 3 - Entrega 4](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EYZ1f2PteedHp2krJeCvAzQBR-zccGvViWyAVuvqYfH57w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7DhVQr) 
+  * [**Pagina de la Wiki de Documentación - E4: Analisis de Capacidad**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-4:-An%C3%A1lisis-de-Capacidad-%E2%80%90-Escalabilidad-en-el-Backend-Dise%C3%B1o-e-Implementaci%C3%B3n-de-Una-Aplicaci%C3%B3n-Web-Escalable-en-la-Nube-P%C3%BAblica)
+     * [**Sustentación Análisis Capacidad Carga Videos Parte 1 - Entrega 4**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EfO3KAqFZB9KuwdnBx0XNKwBlMcj0RLPwjHr4Birxz4MeQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ixZAxd)
+    * [**Sustentación Análisis Capacidad Carga Videos Parte 2 - Entrega 4**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/ERaiiTirk0BMsLoT5Q_f_jkByd6NYkNR1KA6AmzdXmfA6Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=gSir7c)
+    * [**Sustentación Análisis Capacidad Carga Videos Parte 3 - Entrega 4**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EYZ1f2PteedHp2krJeCvAzQBR-zccGvViWyAVuvqYfH57w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7DhVQr) 
 
 ## Conclusiones derivadas de las pruebas de estrés ejecutadas
 Las pruebas de estrés revelaron que la aplicación pudo manejar satisfactoriamente los escenarios de carga previstos, procesando archivos de video de manera concurrente y manteniendo la respuesta ágil del API REST. Sin embargo, también se identificaron algunas áreas para mejorar:
-* **Rendimiento de los Workers:** Aunque el procesamiento de videos concurrentes mejoró, los workers aún presentan cierta lentitud al manejar archivos de video de gran tamaño. Esto sugiere la necesidad de un mayor enfoque en optimizar los algoritmos y posiblemente un ajuste de los umbrales de autoscaling para mejorar la concurrencia.
+* **Rendimiento de los Workers:** el procesamiento de videos concurrentes mejoró, los workers logran manejar archivos de video ante altas cargas de trabajo.  
 * **Optimización de Base de Datos:** Se notó una ligera latencia en algunas solicitudes al acceder a la base de datos. Esto podría abordarse con índices adicionales, particionando datos históricos o eligiendo una instancia de mayor capacidad.
-* **Distribución de Tráfico:** Se necesita un ajuste fino en la configuración del balanceador para evitar un alto tráfico en zonas específicas.
+
 
 ## Consideraciones adicionales para continuar escalando la aplicación
 * **Escalabilidad Horizontal:** Evaluar la posibilidad de incrementar el número de servidores web y workers en función de la demanda futura. Este enfoque debería considerar tanto el tráfico previsto como las tendencias históricas.
