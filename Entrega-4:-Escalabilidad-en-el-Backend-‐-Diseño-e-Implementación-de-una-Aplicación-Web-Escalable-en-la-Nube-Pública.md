@@ -27,18 +27,17 @@ Para asegurar que nuestra aplicación web pueda escalar eficientemente y manejar
 
 ## Actividades Requeridas
 - **Configuración del Balanceador de Carga:**
-    * Configurar el servicio de balanceo de carga para poder desplegar varios servidores web. Actividad completada en la entrega anterior.
+    * Se configuró el servicio de balanceo de carga para poder desplegar varios servidores web. Esta actividad se completó en la entrega anterior.
 - **Estrategia de Autoscaling para Servidores Web:**
-    * Definir e implementar una estrategia para que los servidores web escalen de manera automática. Se deberán establecer las condiciones de escalamiento mediante los servicios de monitoreo, autoscaling y de balanceo de cargas. Actividad completada en la entrega anterior.
+    * Se definió e implementó una estrategia para que los servidores web escalen de manera automática. Las condiciones de escalamiento se establecieron utilizando los servicios de monitoreo, autoscaling y balanceo de cargas. Esta actividad se completó en la entrega anterior.
 - **Estrategia de Autoscaling para Workers:**
-    * Diseñar e implementar una estrategia para que los servidores de procesamiento de archivos (workers) puedan escalar de manera automática. Se deberán establecer las condiciones de escalamiento utilizando los servicios de monitoreo, autoscaling y cola de
-mensajes. 
+    * Se diseñó e implementó una estrategia para que los servidores de procesamiento de archivos (workers) escalen de manera automática. Las condiciones de escalamiento se establecieron utilizando los servicios de monitoreo, autoscaling y sistema de colas de mensajes.
 - **Configuración de Cloud Pub/Sub:**
-    * Configurar el servicio de mensajes Cloud Pub/Sub, el cual actuará como sistema de comunicación entre los servidores web y los procesos workers. Se deberán efectuar las Universidad de los Andes modificaciones necesarias para que ahora los servidores web coloquen las solicitudes para procesar nuevos videos en una Cloud Pub/Sub y los workers extraigan los archivos de ella. 
+    * Se configuró el servicio de mensajes Cloud Pub/Sub, que ahora actúa como sistema de comunicación entre los servidores web y los procesos workers. Se realizaron las modificaciones necesarias para que los servidores web coloquen las solicitudes para procesar nuevos videos en una Cloud Pub/Sub y los workers extraigan los archivos de ella.
 - **Alta Disponibilidad de la Capa Web:**
-    * Configurar la capa web (API REST) de la aplicación en alta disponibilidad. Para esto configure el balanceador de carga y los nodos tal que se desplieguen sobre dos zonas de disponibilidad de GCP. 
+    * Se configuró la capa web (API REST) de la aplicación en alta disponibilidad. Para esto, se configuró el balanceador de carga y los nodos de manera que se despliegan sobre dos zonas de disponibilidad de GCP.
 - **Cumplimiento de requerimientos funcionales y despliegue del proyecto IDRL:**
-    * La aplicación web debe satisfacer la totalidad de los requerimientos funcionales.
+    * La aplicación web ahora satisface la totalidad de los requerimientos funcionales, garantizando su funcionalidad completa y adecuada para los usuarios finales.
 
 * **Entregables:** 
   * [Release del código - Entrega 4](https://github.com/lesmesl/MISW-4203-Backend-Cloud/releases/tag/v4.0)
@@ -66,7 +65,7 @@ Implementamos Cloud Pub/Sub para manejar la comunicación asincrónica entre los
 
 ## Documento de Arquitectura
 
-En la pagina de la Wiki `E4-Arquitectura de la aplicación`, que detalla la arquitectura refinada, incluyendo todas las configuraciones y componentes implementados para la escalabilidad. 
+En la pagina de la Wiki `E4-Arquitectura de la aplicación`, Se datallan la arquitectura refinada, incluyendo todas las configuraciones y componentes implementados para la escalabilidad. 
 
 * **Arquitectura de la Aplicación**
  * [**Pagina de la Wiki - Entrega 4: Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-4:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
@@ -87,8 +86,7 @@ En la pagina de la Wiki `E4-Arquitectura de la aplicación`, que detalla la arqu
 
 ## Conclusiones
 
-
-
+El despliegue realizazado, las políticas de autoscaling, balanceo de carga  e implementacion de procesos con pub/sub han demostrado ser efectivas para soportar las demandas actuales y futuras de la aplicación. Este enfoque asegura que la IDRL pueda continuar expandiéndose y mejorando su servicio sin comprometer la calidad o la disponibilidad, preparándola para futuros retos y escalabilidad.
 
 
 
