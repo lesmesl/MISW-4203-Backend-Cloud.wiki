@@ -70,11 +70,13 @@ _Nota: Dado que se debe evitar que el usuario se quede esperando a que sus video
 
 ### [**Arquitectura Semana 6  - Entrega 4**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-4:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL)) 
  * [**Pagina de la Wiki - Entrega 4: Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-4:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
- * [**Diagrama de Despliegue Semana 6 - Link Imagen**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/5fbd2e07-ee27-4d56-9684-2ae411e9be10)
- * ![Diagrama de Despliegue de Aplicacion GCP (1)](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/5fbd2e07-ee27-4d56-9684-2ae411e9be10)
+ * [**Diagrama de Despliegue Semana 6 - Link Imagen**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/245f2c6c-3bb5-4149-be82-ed8de4cdbe6f)
+* ![Diagrama de Despliegue de Aplicacion GCP (2)](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/245f2c6c-3bb5-4149-be82-ed8de4cdbe6f)
 
-El diagrama muestra la estructura actualizada para la versión de la aplicación de la International FPV Drone Racing League. Los clientes realizan solicitudes a través de un API Gateway que redirige al balanceador de carga de Google Cloud, optimizando la distribución del tráfico hacia múltiples instancias API autoescalables. Este sistema mejora la eficiencia y capacidad de respuesta. Los datos se manejan con Cloud SQL y el servicio de mensajería Rabbit, ambos con reglas de firewall para mayor seguridad. Se integra Cloud Pub/Sub para una comunicación efectiva entre los servicios, y los workers autoescalables procesan tareas, soportados por almacenamiento en Cloud Storage. Esta arquitectura garantiza escalabilidad, manejo eficiente de la carga y alta disponibilidad.
- * [**Video Entrega 4 - Arquitectura de la Aplicación**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EVM45HdGs6NJtkulXuZJBJIBWRR-Sy1BMXdSg-e65ZPUnA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fMc5BO)
+
+La arquitectura de la aplicación desplegada en Google Cloud Platform se centra en la eficiencia y escalabilidad para manejar altas demandas de usuario. Un balanceador de carga distribuye las solicitudes entrantes a múltiples instancias API autoescalables, que interactúan con servicios como Cloud SQL para gestión de datos y Cloud Storage para almacenamiento multimedia. Cloud Pub/Sub facilita la comunicación entre la API y workers autoescalables que procesan tareas asíncronas, como la edición de videos. Las reglas de firewall integradas garantizan la seguridad, permitiendo sólo tráfico autorizado. Este diseño asegura una gestión eficaz de la carga, alta disponibilidad y respuesta rápida a las necesidades del usuario.
+
+ * [**Video Entrega 4 - Arquitectura de la Aplicación**]()
 
 
 ##### Cambios y Mejoras Implementadas
