@@ -143,8 +143,8 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
       
 * **Arquitectura de la Aplicación**
     * [**Página Wiki Entrega 4- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-4:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
-    * [**Diagrama de Despliegue Semana 6 - Link Imagen**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/5fbd2e07-ee27-4d56-9684-2ae411e9be10)
-    * [**Video Entrega 4 - Arquitectura de la Aplicación**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EVM45HdGs6NJtkulXuZJBJIBWRR-Sy1BMXdSg-e65ZPUnA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fMc5BO)
+    * [Diagrama de Despliegue de Aplicacion GCP (2)](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/245f2c6c-3bb5-4149-be82-ed8de4cdbe6f)
+    * [**Video Entrega 4 - Arquitectura de la Aplicación**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EVmEeCKRlv5Pi0TYBabZ7tYBVAl3yDI5p_HGdWi9Z2xuxQ?e=ozxHwc)
 
 * **Análisis de Capacidad**
   * **Ejecución pruebas de estrés sobre el modelo de despliegue Semana 6**
