@@ -175,9 +175,9 @@ Los resultados de cada escenario se validaron tres veces para asegurar consisten
 
 ### Resultados Generales de la Entrega 3: Análisis de Capacidad - Diseño e Implementación de una Aplicación Web Escalable en la Nube
 
-### Resultados Generales de la Entrega 4: Análisis de Capacidad - Despliegue en Google Cloud Run
+### Resultados Generales de la Entrega 4: Análisis de Capacidad - Escalabilidad en Backend 
 
-### Resultados Generales de la Entrega 5
+### Resultados Generales de la Entrega 5: Análisis de Capacidad - Despliegue en Google Cloud Run
 
 ### Comparación entre la Entrega 2, Entrega 3, Entrega 4, y Entrega 5
 Al comparar los resultados obtenidos en las cuatro entregas, se destacan varias mejoras clave:
