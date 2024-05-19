@@ -195,4 +195,4 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
 * [**Manual de Despliegue - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública**]()
 
 * **Otros**
-  * [** Documento de Comparación de soluciones SaaS**]()
+  * [**Documento de Comparación de soluciones SaaS**]()
