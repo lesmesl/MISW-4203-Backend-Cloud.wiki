@@ -157,3 +157,42 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
 
 * **Otros**
   * [**Documento Arquitectura - Caso De Estudio En La Nube Pública COn Alta Disponibilidad**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Arquitectura-%E2%80%90-Caso-De-Estudio-En-La-Nube-P%C3%BAblica-Con-Alta-Disponibilidad)
+
+
+## Semanas 7 – 8: Entrega 5 - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública
+
+### Actividades Previas - Entregas 1, 3 y 4:
+* **Aplicación web con funcionalidades básicas implementadas**
+    * [**Código API.py Inicial**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/api.py)
+    * [**Release API Entrega 3**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/releases/tag/v3.0) 
+    * [**Release API Entrega 4**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/releases/tag/v4.0) 
+    * [**Pagina WIKI Entrega 1: Backend REST + Procesamiento Asíncrono**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-1:-Backend-REST---Procesamiento-As%C3%ADncrono)
+    * [**Página WIKI Entrega 1: Documentación en Postman**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Documentaci%C3%B3n-en-Postman-de-la-API-REST)
+    * [**Pagina de la wiki Entrega 3: Escalabilidad en la Capa Web - Diseño e Implementación de una Aplicación Web Escalable en Nube Pública en GCP**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-3:-Escalabilidad-en-la-Capa-Web-%E2%80%90-Dise%C3%B1o-e-Implementaci%C3%B3n-de-una-Aplicaci%C3%B3n-Web-Escalabre-en-Nube-P%C3%BAblica)
+    * [**Pagina de la wiki Entrega 4: Escalabilidad en el Backend ‐ Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública en GCP**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-4:-Escalabilidad-en-el-Backend-%E2%80%90-Dise%C3%B1o-e-Implementaci%C3%B3n-de-una-Aplicaci%C3%B3n-Web-Escalable-en-la-Nube-P%C3%BAblica)
+
+
+### **Entregables Semana 7-8 - Entrega 5**:
+* **Modelo de Despliegue - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública**
+  * **Actividades requeridas para Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública**
+    * [**Pagina de la wiki Entrega 5: en la Nube Pública en GCP**]()
+    * [**Release API Entrega 5**]() 
+    * [**Workspace de Colecciones Postman: IDRL API**](https://www.postman.com/speeding-sunset-217733/workspace/public-idrl-api-uniandes/collection/5831053-9e42e5ab-53d2-4fc6-9081-d4d3a481e191)
+    * [**Documento PDF Manual Despliegue - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública Entrega 5**]() 
+    * [**Video Entrega 4 - Sustentación - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública**]()
+      
+* **Arquitectura de la Aplicación**
+    * [**Página Wiki Entrega 5- Arquitectura de la Aplicación**]()
+    * [**Diagrama de Despliegue - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública**]()
+    * [**Video Entrega 5 - Arquitectura de la Aplicación**]()
+
+* **Análisis de Capacidad**
+  * **Ejecución pruebas de estrés sobre el modelo de despliegue Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública Semana 7-8**
+     * [**Pagina Wiki Entrega 5 - Análisis de Capacidad**]()
+     * [**Video de Pruebas Escenario 2 - Entrega 5**]() 
+     * [**Video de Pruebas Escenario 2 - Entrega 5**]() 
+
+* [**Manual de Despliegue - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública**]()
+
+* **Otros**
+  * [** Documento de Comparación de soluciones SaaS**]()
