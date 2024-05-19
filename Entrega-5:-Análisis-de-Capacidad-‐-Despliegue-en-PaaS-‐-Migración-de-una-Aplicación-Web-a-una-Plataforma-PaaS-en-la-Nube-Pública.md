@@ -47,3 +47,187 @@ Los resultados de las pruebas de estrés se documentaron con gráficas que ilust
 
 Identificamos los cuellos de botella que afectan el desempeño de la aplicación, evaluando la capacidad de los componentes y servicios de nube integrados en la solución.
 
+
+# Escenarios de Pruebas y Ejecución de Pruebas de Estrés
+
+## Escenario 1: Carga de Videos Local
+
+### Archivo JMX para JMeter
+
+### Experimento 1
+- **Configuración de Concurrencia**:
+- **Throughput**:
+- **Tiempo de Respuesta**:
+- **Ilustración de Resultados**:
+- **Conclusiones**:
+
+### Experimento 2
+- **Configuración de Concurrencia**:
+- **Throughput**:
+- **Tiempo de Respuesta**:
+- **Ilustración de Resultados**:
+- **Conclusiones**:
+
+### Experimento 3
+- **Configuración de Concurrencia**:
+- **Throughput**:
+- **Tiempo de Respuesta**:
+- **Ilustración de Resultados**:
+- **Conclusiones**:
+
+### Experimento 4
+- **Configuración de Concurrencia**:
+- **Throughput**:
+- **Tiempo de Respuesta**:
+- **Ilustración de Resultados**:
+- **Conclusiones**:
+
+## Escenario 2: Consulta de Videos Local
+
+### Archivo JMX para JMeter
+
+### Experimento 1
+- **Configuración de Concurrencia**:
+- **Throughput**:
+- **Tiempo de Respuesta**:
+- **Ilustración de Resultados**:
+- **Conclusiones**:
+
+### Experimento 2
+- **Configuración de Concurrencia**:
+- **Throughput**:
+- **Tiempo de Respuesta**:
+- **Ilustración de Resultados**:
+- **Conclusiones**:
+
+## Escenario 3: Carga de Videos en la Nube
+
+### Archivo JMX para JMeter
+
+### Experimento 1
+- **Configuración de Concurrencia**:
+- **Throughput**:
+- **Tiempo de Respuesta**:
+- **Ilustración de Resultados**:
+- **Conclusiones**:
+
+### Experimento 2
+- **Configuración de Concurrencia**:
+- **Throughput**:
+- **Tiempo de Respuesta**:
+- **Ilustración de Resultados**:
+- **Conclusiones**:
+
+### Experimento 3
+- **Configuración de Concurrencia**:
+- **Throughput**:
+- **Tiempo de Respuesta**:
+- **Ilustración de Resultados**:
+- **Conclusiones**:
+
+## Escenario 4: Consulta de Videos en la Nube
+
+### Archivo JMX para JMeter
+
+### Experimento 1
+- **Configuración de Concurrencia**:
+- **Throughput**:
+- **Tiempo de Respuesta**:
+- **Ilustración de Resultados**:
+- **Conclusiones**:
+
+### Experimento 2
+- **Configuración de Concurrencia**:
+- **Throughput**:
+- **Tiempo de Respuesta**:
+- **Ilustración de Resultados**:
+- **Conclusiones**:
+
+### Experimento 3
+- **Configuración de Concurrencia**:
+- **Throughput**:
+- **Tiempo de Respuesta**:
+- **Ilustración de Resultados**:
+- **Conclusiones**:
+
+## Ratificación de Resultados
+Los resultados de cada escenario se validaron tres veces para asegurar consistencia y evitar sesgos estacionales.
+
+## Análisis de Resultados y Conclusiones Entrega 5
+
+### Conclusión del Ejercicio de Pruebas en Escenario 1 y 2:
+- **Throughput**:
+- **Tiempo de Respuesta**:
+- **Utilización**:
+- **Número máximo de archivos procesados por unidad de tiempo**:
+- **Número de usuarios atendidos por unidad de tiempo**:
+- **Cuellos de botella que afectan el desempeño de la aplicación**:
+- **Cuántas transacciones soporta la instancia de base de datos seleccionada**:
+- **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente**:
+
+## Sustentación de Pruebas Entrega 5
+- **Video de Escenario 1**
+- **Video de Escenario 2**
+
+## Análisis Comparativo Entrega 2, Entrega 3, Entrega 4, y Entrega 5
+
+### Resultados Generales de la Entrega 2: Análisis de Capacidad - Migración de una Aplicación Web a la Nube Pública
+
+### Resultados Generales de la Entrega 3: Análisis de Capacidad - Diseño e Implementación de una Aplicación Web Escalable en la Nube
+
+### Resultados Generales de la Entrega 4: Análisis de Capacidad - Despliegue en Google Cloud Run
+
+### Resultados Generales de la Entrega 5
+
+### Comparación entre la Entrega 2, Entrega 3, Entrega 4, y Entrega 5
+Al comparar los resultados obtenidos en las cuatro entregas, se destacan varias mejoras clave:
+
+#### Conclusión del Ejercicio de Pruebas en Escenario 1 y 2 en las 4 Entregas:
+
+- **Throughput**:
+  - Entrega 2:
+  - Entrega 3:
+  - Entrega 4:
+  - Entrega 5:
+  
+- **Tiempo de Respuesta**:
+  - Entrega 2:
+  - Entrega 3:
+  - Entrega 4:
+  - Entrega 5:
+
+- **Utilización**:
+  - Entrega 2:
+  - Entrega 3:
+  - Entrega 4:
+  - Entrega 5:
+
+- **Número máximo de archivos procesados por unidad de tiempo**:
+  - Entrega 2:
+  - Entrega 3:
+  - Entrega 4:
+  - Entrega 5:
+
+- **Número de usuarios atendidos por unidad de tiempo**:
+  - Entrega 2:
+  - Entrega 3:
+  - Entrega 4:
+  - Entrega 5:
+
+- **Cuellos de botella que afectan el desempeño de la aplicación**:
+  - Entrega 2:
+  - Entrega 3:
+  - Entrega 4:
+  - Entrega 5:
+
+- **Cuántas transacciones soporta la instancia de base de datos seleccionada**:
+  - Entrega 2:
+  - Entrega 3:
+  - Entrega 4:
+  - Entrega 5:
+
+- **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente**:
+  - Entrega 2:
+  - Entrega 3:
+  - Entrega 4:
+  - Entrega 5:
