@@ -27,6 +27,9 @@ Este manual tiene como objetivo guiarte a través del proceso de migración de u
 - **Modificación de la Aplicación**: Se modificó la aplicación para que guarde y recupere archivos desde Cloud Storage.
 
 
+## Manual de despliegue PaaS.pdf
+* [Documento de manual de despliegue PaaS.pdf](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15444574/Manual.de.despliegue.semana.8.pdf)
+
 ## Pasos Principales del Despliegue 
 
 1. Debemos tener configurado el proyecto en la plataforma de Google Cloud Platform.
