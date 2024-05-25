@@ -10,4 +10,4 @@
  * Documentos PDF Semana 6: Entrega 4 - Diseño e Implementación de una Aplicación Web Escalable en la Nube Pública – Escalabilidad en el Background
     * [Documento de manual de despliegue pub sub.pdf](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15287830/Documento.de.manual.de.despliegue.pub.sub.pdf)
  * Documentos PDF Semanas 7 – 8: Entrega 5 - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública
-
+    * [Documento de manual de despliegue PaaS.pdf](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15444574/Manual.de.despliegue.semana.8.pdf)
