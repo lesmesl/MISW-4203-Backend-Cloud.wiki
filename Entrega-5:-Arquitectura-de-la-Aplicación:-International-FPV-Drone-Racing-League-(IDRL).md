@@ -67,14 +67,14 @@ _Nota: Dado que se debe evitar que el usuario se quede esperando a que sus video
 
 
 
-### [**Arquitectura Semana 7-8  - Entrega 5**]() 
-    * [**Página Wiki Entrega 5- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-5:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
-    * [**Diagrama de Despliegue - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública - Link Imagen**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/e0a7eed8-2cba-41ba-a07f-763dbcec9874)
-    * ![**Diagrama de Despliegue - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/e0a7eed8-2cba-41ba-a07f-763dbcec9874)
-    * [**Video Entrega 5 - Arquitectura de la Aplicación**](https://uniandes-my.sharepoint.com/:v:/g/personal/c_lesmesl_uniandes_edu_co/EXlqqxFtbHRCsMGZdqPWSo4BJfmf5ziyFSFOAn-srFxeZw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=IXzSf8)
+### [**Arquitectura Semana 7-8  - Entrega 5**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-5:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL) 
+* [**Página Wiki Entrega 5- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-5:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
+  * [**Diagrama de Despliegue - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública - Link Imagen**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/e0a7eed8-2cba-41ba-a07f-763dbcec9874)
+  * ![**Diagrama de Despliegue - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/e0a7eed8-2cba-41ba-a07f-763dbcec9874)
+  * [**Video Entrega 5 - Arquitectura de la Aplicación**](https://uniandes-my.sharepoint.com/:v:/g/personal/c_lesmesl_uniandes_edu_co/EXlqqxFtbHRCsMGZdqPWSo4BJfmf5ziyFSFOAn-srFxeZw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=IXzSf8)
 
 
-##### Cambios y Mejoras Implementadas
+### Cambios y Mejoras Implementadas
 
 1. **Optimización del Dockerfile**:
     - Se optimizó el Dockerfile de la aplicación para reducir el tamaño de la imagen y mejorar los tiempos de despliegue.
@@ -120,8 +120,14 @@ _Nota: Dado que se debe evitar que el usuario se quede esperando a que sus video
 
 ##  Desarrollo e Implementación
 
-* **Modelo de Despliegue - Despliegue PaaS**
-
+**Modelo de Despliegue - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública**
+  * **Actividades requeridas para Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública**
+    * [**Pagina de la wiki Entrega 5: Despliegue en PaaS ‐ Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-5:-Despliegue-en-PaaS-%E2%80%90-Migraci%C3%B3n-de-una-Aplicaci%C3%B3n-Web-a-una-Plataforma-PaaS-en-la-Nube-P%C3%BAblica)
+    * [**Release API Entrega 5**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/releases/tag/v5.0) 
+    * [**Workspace de Colecciones Postman: IDRL API**](https://www.postman.com/speeding-sunset-217733/workspace/public-idrl-api-uniandes/collection/5831053-9e42e5ab-53d2-4fc6-9081-d4d3a481e191)
+    * [**Documento PDF Manual Despliegue - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública Entrega 5**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15444574/Manual.de.despliegue.semana.8.pdf) 
+    * [**Video Entrega 5 - Sustentación - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública - Parte 1**](https://uniandes-my.sharepoint.com/:v:/g/personal/c_lesmesl_uniandes_edu_co/EXlqqxFtbHRCsMGZdqPWSo4BJfmf5ziyFSFOAn-srFxeZw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=IXzSf8)
+    * [**Video Entrega 5 - Sustentación - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública - Parte 2**](https://uniandes-my.sharepoint.com/:v:/g/personal/c_lesmesl_uniandes_edu_co/EXlqqxFtbHRCsMGZdqPWSo4BJfmf5ziyFSFOAn-srFxeZw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=IXzSf8)
 
 ## Pruebas de Carga y Escalabilidad
 * **Análisis de Capacidad**
