@@ -2,6 +2,8 @@
 
 Este manual tiene como objetivo guiarte a través del proceso de migración de una aplicación web a una plataforma PaaS (Platform as a Service) en la nube pública, utilizando Google Cloud Run como proveedor. A continuación, se detallan las actividades necesarias para lograr un despliegue exitoso y las consideraciones técnicas a tener en cuenta.
 
+## Configuraciones de Entregas Previas 
+
 ### Configuración y Despliegue de la Capa Web en Google Cloud Run
 - **Cuenta y Proyecto en GCP**: Se creó una cuenta en Google Cloud Platform (GCP) y se configuró un nuevo proyecto.
 - **Google Cloud SDK**: Se configuró Google Cloud SDK en las máquinas locales.
