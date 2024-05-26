@@ -26,7 +26,7 @@ Para implementar el modelo en Google Cloud Run y GCP, se realizaron las siguient
 1. **Configurar y desplegar la capa web en Google Cloud Run.**: Se configura y desplega la capa web en Google Cloud Run.
 2. **Configurar y desplegar la capa worker en Google Cloud Run.**: Se Configura y desplega la capa worker en Google Cloud Run.
 3. **Configurar un servicio de almacenamiento SQL en GCP**: Se implementa un servicio de almacenamiento SQL en GCP para gestionar la base de datos de la aplicación web. Se llevan a cabo los cambios necesarios en la aplicación web y el worker para que todos los datos se guarden en el sistema de base de datos SQL utilizado. 
-4. **Configurar un servicio de mensajería en GCP**: Se configuramos Cloud Pub/Sub para el sistema de comunicación entre servidores web y workers**: Se efectúan los ajustes requeridos para que el servidor web coloque las solicitudes para procesar nuevos videos en una Cloud Pub/Sub y el worker extraiga los archivos de ella.
+4. **Configurar un servicio de mensajería en GCP**: Se configuramos Cloud Pub/Sub para el sistema de comunicación entre servidores web y workers: Se efectúan los ajustes requeridos para que el servidor web coloque las solicitudes para procesar nuevos videos en una Cloud Pub/Sub y el worker extraiga los archivos de ella.
 5. **Configurar el servicio de almacenamiento de objetos (Cloud Storage) en GCP**: Se configuramos Cloud Storage para almacenar los videos originales y procesados. 
 6. **La aplicación web satisface la totalidad de los requerimientos funcionales**: Aseguramos que la aplicación cumple con todos los requerimientos funcionales estipulados. 
 
