@@ -58,10 +58,18 @@ Identificamos los cuellos de botella que afectan el desempeño de la aplicación
 
 ### Experimento 1
 - **Configuración de Concurrencia**:
-- **Throughput**:
-- **Tiempo de Respuesta**:
+- **Throughput** y Tiempo de respuesta
+
+<img width="755" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/2c630e66-107a-46ed-a249-1e0d63775408">
+
+
 - **Ilustración de Resultados**:
+
+<img width="749" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/1ca27355-8899-4114-b17a-a2f78f4ce71c">
+
+
 - **Conclusiones**:
+Gracias al nuevo deployment se evidenciaron mejoras significativas en los tiempos de respuesta y el throughput del API. Con relación al procesamiento de los archivos 4.42 archivos por minuto lo cuál representa una reducción cercana al 30% respecto al deployment anterior. 
 
 ### Experimento 2
 - **Configuración de Concurrencia**:
