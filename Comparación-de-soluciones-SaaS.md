@@ -243,6 +243,4 @@ El análisis evidencia que cada proveedor tiene sus fortalezas particulares: Sla
 
 
 ## Soportes 
-* [**Documento Comparación de soluciones SaaS _Comunicaciones Empresariales_Grupo 16.pdf**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15447499/Comparacion.de.soluciones.SaaS._Comunicaciones.Empresariales_Grupo.16.pdf)
-
-
+* [**Documento Comparación de soluciones SaaS _Comunicaciones Empresariales_Grupo 16.pdf**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15447522/Comparacion.de.soluciones.SaaS._Comunicaciones.Empresariales_Grupo.16.pdf)
