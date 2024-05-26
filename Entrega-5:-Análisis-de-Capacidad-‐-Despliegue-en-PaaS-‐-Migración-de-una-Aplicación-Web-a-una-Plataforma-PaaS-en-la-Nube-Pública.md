@@ -58,6 +58,9 @@ Identificamos los cuellos de botella que afectan el desempeño de la aplicación
 
 ### Experimento 1
 - **Configuración de Concurrencia**:
+<img width="222" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/85abf649-14dd-4f61-9958-f81014672c0b">
+
+
 - **Throughput** y Tiempo de respuesta
 
 <img width="755" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/2c630e66-107a-46ed-a249-1e0d63775408">
@@ -73,17 +76,35 @@ Gracias al nuevo deployment se evidenciaron mejoras significativas en los tiempo
 
 ### Experimento 2
 - **Configuración de Concurrencia**:
-- **Throughput**:
+<img width="231" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/316eb99f-bd74-4deb-92bf-34569bfe2718">
+
 - **Tiempo de Respuesta**:
-- **Ilustración de Resultados**:
+<img width="756" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/accb6ebb-942f-4730-887d-364b346fad1b">
+
+- **Ilustración de Resultados** - **Throughput**::
+
+<img width="756" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/4ff0338d-d6bc-4894-bcf6-8f15e3cde112">
+
+
 - **Conclusiones**:
+El throughput se duplicó con respecto al experimento número 1 y los tiempos promedio se mantuvieron similares. Con relación al procesamiento de los archivos se mantuvo la medida del primer experimento. 
 
 ### Experimento 3
 - **Configuración de Concurrencia**:
-- **Throughput**:
+<img width="232" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/a9fa0007-f41b-4a16-882b-4b0e667daffb">
+
+- **Throughput** **Ilustración de Resultados**:
+
+<img width="765" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/b572a48a-251c-4e31-864d-8109cf766e32">
+
+
 - **Tiempo de Respuesta**:
-- **Ilustración de Resultados**:
+
+<img width="833" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/b57791fc-d3f9-4eab-aa3d-8b0a9886d0cb">
+
+
 - **Conclusiones**:
+El incremento de la carga generó errores inferiores al 2% respecto al total de peticiones, así mismo se impactó negativamente el tiempo de respuesta del api y el throughput. Con respecto a la rata de procesamiento de archivos encontramos que se redujo en un 7% ubicándose en 4.1 archivos por minuto. 
 
 ## Escenario 2: Consulta de Videos en la Nube
 
