@@ -6,15 +6,14 @@ Entrega 5: Análisis de Capacidad - Despliegue en PaaS ‐ Migración de una Apl
 * Ejecutar las pruebas de estrés que permitan dimensionar la capacidad de una aplicación y su infraestructura de soporte con base al plan de pruebas.
 * Ejecutar pruebas de estrés de la aplicación Desplegada en PaaS. 
 
-
 ## Herramienta para Análisis de Capacidad
 
 - **Herramienta Utilizada**: Apache JMeter
   - Utilizamos Apache JMeter para generar solicitudes HTTP que simularon la carga de usuarios concurrentes. Esto proporcionó una evaluación clara del rendimiento y capacidad de la aplicación bajo una alta demanda, permitiendo un análisis comparativo exhaustivo del rendimiento y capacidad antes y después de implementar las optimizaciones de escalabilidad.
 
-## Metodología de las Pruebas
 
-- Se utilizaron diversas configuraciones de JMeter para simular cargas de 12 usuarios concurrentes, empleando las configuraciones similares para el escenario escogido  al igual que en las Entregas 2 y 3, asegurando consistencia en el análisis de los resultados.
+## Metodología de las Pruebas
+- Se utilizaron diversas configuraciones de JMeter para simular cargas de  usuarios concurrentes, empleando las configuraciones similares para el escenario escogido al igual que en las Entregas 2 y 3, asegurando consistencia en el análisis de los resultados.
 
 ## Entorno de Prueba
 
