@@ -48,17 +48,16 @@
    * **[Documentos PDF del Proyecto](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Documentos-PDF-del-Proyecto--IDRL)**
 
  * Páginas de la wiki de Documentación 7 – 8: Entrega 5 - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública
-### **Entregables Semana 7-8 - Entrega 5**:
     * [**README**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/README.md)
     * [**WIKI**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki) 
-    * [**Pagina de la wiki Entrega 5: Despliegue en PaaS ‐ Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-5:-Despliegue-en-PaaS-%E2%80%90-Migraci%C3%B3n-de-una-Aplicaci%C3%B3n-Web-a-una-Plataforma-PaaS-en-la-Nube-P%C3%BAblica)
+    * [**Pagina de la wiki Entrega 5: Despliegue en PaaS ‐ Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública**] (https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-5:-Despliegue-en-PaaS-%E2%80%90-Migraci%C3%B3n-de-una-Aplicaci%C3%B3n-Web-a-una-Plataforma-PaaS-en-la-Nube-P%C3%BAblica)
     * [**Release API Entrega 5**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/releases/tag/v5.0) 
     * [**Manual**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/blob/main/Cloud_Despliegue_PaaS.md)
     * [**Workspace de Colecciones Postman: IDRL API**](https://www.postman.com/speeding-sunset-217733/workspace/public-idrl-api-uniandes/collection/5831053-9e42e5ab-53d2-4fc6-9081-d4d3a481e191)
     * [**Página Wiki Entrega 5- Arquitectura de la Aplicación**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-5:-Arquitectura-de-la-Aplicaci%C3%B3n:-International-FPV-Drone-Racing-League-(IDRL))
     * [**Diagrama de Despliegue - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142732610/e0a7eed8-2cba-41ba-a07f-763dbcec9874)
-     * [**Pagina Wiki Entrega 5 - Análisis de Capacidad**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-5:-An%C3%A1lisis-de-Capacidad-%E2%80%90-Despliegue-en-PaaS-%E2%80%90-Migraci%C3%B3n-de-una-Aplicaci%C3%B3n-Web-a-una-Plataforma-PaaS-en-la-Nube-P%C3%BAblica)
-     * [**Manual de Despliegue - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Manual-de-Despliegue-%E2%80%90-Migraci%C3%B3n-de-una-Aplicaci%C3%B3n-Web-a-una-Plataforma-PaaS-en-la-Nube-P%C3%BAblica)
+    * [**Pagina Wiki Entrega 5 - Análisis de Capacidad**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Entrega-5:-An%C3%A1lisis-de-Capacidad-%E2%80%90-Despliegue-en-PaaS-%E2%80%90-Migraci%C3%B3n-de-una-Aplicaci%C3%B3n-Web-a-una-Plataforma-PaaS-en-la-Nube-P%C3%BAblica)
+    * [**Manual de Despliegue - Migración de una Aplicación Web a una Plataforma PaaS en la Nube Pública**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/wiki/Manual-de-Despliegue-%E2%80%90-Migraci%C3%B3n-de-una-Aplicaci%C3%B3n-Web-a-una-Plataforma-PaaS-en-la-Nube-P%C3%BAblica)
 
 
 
