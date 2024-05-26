@@ -123,10 +123,19 @@ El incremento de la carga generó errores inferiores al 2% respecto al total de 
 
 ### Experimento 1
 - **Configuración de Concurrencia**:
-- **Throughput**:
+<img width="249" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/ec216a82-4ad9-448f-a572-50bf73669395">
+
+- **Throughput** - **Ilustración de Resultados**:
+
+<img width="975" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/01e2b7e7-b7ad-4000-89a0-396427d4a8c9">
+
+
 - **Tiempo de Respuesta**:
-- **Ilustración de Resultados**:
+<img width="967" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/fb4948fa-b33c-4e7a-957a-42de6a1a579c">
+
+
 - **Conclusiones**:
+Con respecto a las pruebas de este escenario en la entrega 3, se encuentra un impacto positivo en términos de throughput pasando de 4.2 a 9.2 por segundo. Así mismo el tiempo de respuesta se redujo a la mitad.  Vale la pena mencionar que la base de datos cuenta con un número de registros similar que oscila los 3K registros.
 
 ### Experimento 2
 - **Configuración de Concurrencia**:
