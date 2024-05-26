@@ -104,6 +104,8 @@ Identificamos los cuellos de botella que afectan el desempeño de la aplicación
 
 ### Archivo JMX para JMeter
 
+* [Archivo JMX para JMeter](https://uniandes-my.sharepoint.com/:u:/g/personal/i_sinning_uniandes_edu_co/ERDaEjy1PPNJuyncFd8P0VgBHHd7WUsKvweJbnYV7PjZ_Q?e=oUrpUg)
+
 ### Experimento 1
 - **Configuración de Concurrencia**:
 - **Throughput**:
