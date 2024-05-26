@@ -222,56 +222,40 @@ En la Entrega 5, se observó una mejora significativa en el rendimiento general 
 Al comparar los resultados obtenidos en las cuatro entregas, se destacan varias mejoras clave:
 
 #### Conclusión del Ejercicio de Pruebas en Escenario 1 y 2 en las Entregas 2, 3 , 4 y 5:
-
 - **Throughput**:
   - **Entrega 2**: Inicialmente manejó 3 transacciones por segundo, demostrando una buena capacidad de procesamiento bajo la nueva infraestructura de nube.
   - **Entrega 3**: Aumentó notablemente a 7.5 transacciones por segundo, mostrando un excelente aprovechamiento del autoescalado, y pudo alcanzar hasta 50 transacciones por segundo en situaciones de alta demanda.
   - **Entrega 4**: Procesó 6.46 videos por minuto con máximo rendimiento, reflejando un incremento significativo gracias a la optimización en el backend.
   - **Entrega 5**: Alcanzó un throughput de 6.6 solicitudes por segundo, duplicando el rendimiento observado en experimentos anteriores.
-
-
 - **Tiempo de Respuesta**:
   - **Entrega 2**: Los tiempos de respuesta promedio fueron de 19,305 ms, adecuados para el inicio de la migración a la nube.
   - **Entrega 3**: Mejorados a 10.3 segundos en situaciones de alta carga, demostrando los beneficios de la escalabilidad dinámica.
   - **Entrega 4**: Se mantuvo en 10,359 ms en promedio, con mejoras significativas en la gestión de picos de demanda.
   - **Entrega 5**: Oscilaron entre 2,000 y 11,645 ms, mostrando una notable mejora en la capacidad de respuesta bajo diferentes niveles de carga.
-
-
 - **Utilización**:
   - **Entrega 2**: Se mantuvo por debajo del 70%, indicando una gestión eficiente de recursos en las primeras fases de migración.
   - **Entrega 3**: Optimizada a no exceder el 35%, mostrando una capacidad de gestión de recursos más sofisticada y eficiente.
   - **Entrega 4**: Alcanzó picos del 269.28%, señalando la necesidad de futuras optimizaciones pero también la capacidad de manejar cargas extremas.
   - **Entrega 5**: La utilización de recursos críticos, incluyendo CPU y memoria, mostró mejoras sustanciales, asegurando una eficiencia operativa bajo cargas incrementadas.
-
-
-
 - **Número máximo de archivos procesados por unidad de tiempo**:
   - **Entrega 2**: Procesó 2.68 videos por minuto, estableciendo una base sólida.
   - **Entrega 3**: Mejorado a 5 videos por minuto, duplicando prácticamente la eficiencia.
   - **Entrega 4**: Alcanzó un nuevo máximo de 6.46 videos por minuto, mostrando un aumento continuo y robusto en la eficiencia de procesamiento.
   - **Entrega 5**: Mantuvo una tasa de procesamiento de 4.42 a 4.1 archivos por minuto, destacando la consistencia en el rendimiento bajo diferentes cargas de prueba.
-
-
 - **Número de usuarios atendidos por unidad de tiempo**:
   - **Entrega 2**: Capacidad para manejar 3 transacciones por segundo, un buen comienzo.
   - **Entrega 3**: Incrementada a 50 transacciones por segundo, reflejando una capacidad significativamente mejorada.
   - **Entrega 4**: Efectivamente manejó hasta 12 usuarios concurrentes, adecuado para las cargas simuladas.
- - **Entrega 5**: Soportó hasta 84 usuarios concurrentes antes de observar una degradación notable en el rendimiento.
-
-
-
+  - **Entrega 5**: Soportó hasta 84 usuarios concurrentes antes de observar una degradación notable en el rendimiento.
 - **Cuellos de botella que afectan el desempeño de la aplicación**:
   - **Entrega 2** y **Entrega 3**: Los cuellos de botella en la gestión del pool de conexiones a la base de datos fueron identificados y se planificaron mejoras.
   - **Entrega 4**: Se reconocieron desafíos en la gestión de la base de datos y en la infraestructura, con planes de abordar estas áreas en futuras optimizaciones.
   - **Entrega 5**: Identificó cuellos de botella en la gestión de concurrencia y procesamiento de solicitudes, sugiriendo la necesidad de optimizaciones adicionales en estos componentes.
-
-
 - **Cuántas transacciones soporta la instancia de base de datos seleccionada**:
   - **Entrega 2** y **Entrega 3**: Se configuró para manejar hasta 600 transacciones, mostrando una capacidad robusta.
   - **Entrega 4**: La base de datos continuó manejando un volumen significativo de transacciones sin degradar el rendimiento hasta ciertos límites operacionales.
   - **Entrega 5**: La instancia de base de datos soportó hasta 91,704 transacciones, mostrando una capacidad robusta pero identificando la necesidad de ajustes para mejorar la escalabilidad bajo cargas extremas.
-
 - **Cuantas transacciones para cada componente o servicio de nube que integra la solución en la entrega vigente**:
   - **Entrega 2**: Los componentes manejaron las cargas adecuadamente, pero se notó la necesidad de mejoras.
   - **Entrega 3** y **Entrega 4**: Con las optimizaciones aplicadas, todos los componentes, incluyendo balanceadores de carga y almacenamiento, manejaron el estrés de usuarios concurrentes sin problemas, destacando la capacidad y la resiliencia del sistema escalado.
-- **Entrega 5**: Los servicios de nube integrados demostraron una mejora en la gestión de transacciones, asegurando un rendimiento consistente y eficiente bajo condiciones de alta demanda.
+  - **Entrega 5**: Los servicios de nube integrados demostraron una mejora en la gestión de transacciones, asegurando un rendimiento consistente y eficiente bajo condiciones de alta demanda.
