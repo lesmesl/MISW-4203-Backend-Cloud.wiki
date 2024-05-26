@@ -60,6 +60,14 @@ Identificamos los cuellos de botella que afectan el desempeño de la aplicación
 
 [Escenario 1 - Experimento 3](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/Ef1lvovpLUBCmB2H_eb52bkBrTxPQonXg5tJxHQTuT1JgQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4vOVgC)
 
+[Escenario 2 - Experimento 1](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EXn3RQzcnhROia_5nzX3fMgBPZs-XPkhyL4QcBNo5Sy87Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ityARm)
+
+[Escenario 2 - Experimento 2](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/Ea0nbFCHCgdCrNfozYBqPZ4Bj0m3o2fGJK83eP6o0DwwDw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=DOEyed)
+
+[Escenario 2 - Experimento 3](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/Edpk9aELc3tJoQwkiowwt9kBE1TchKpps1dWEzhsa898fA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=FiReiY)
+
+
+
 
 ## Escenario 1: Carga de Videos en la Nube
 
@@ -139,17 +147,43 @@ Con respecto a las pruebas de este escenario en la entrega 3, se encuentra un im
 
 ### Experimento 2
 - **Configuración de Concurrencia**:
-- **Throughput**:
+
+
+- **Throughput** - **Ilustración de Resultados**: 
+<img width="969" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/f92836e2-0e84-4b58-a417-34f1e2feb8ea">
+
 - **Tiempo de Respuesta**:
-- **Ilustración de Resultados**:
+<img width="969" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/98a29844-5c69-4396-b592-a72b4c800142">
+
+
 - **Conclusiones**:
+El throughput se mantuvo respecto al experimento anterior sin embargo los tiempos de respuesta aumentaron en mas de un 100%. Es importante destacar que NO se generó el cuello de botella de la entrega número 3. 
 
 ### Experimento 3
 - **Configuración de Concurrencia**:
-- **Throughput**:
+<img width="230" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/fb7f8d06-cc9b-4319-ada3-492f3984ed59">
+
+
+- **Throughput** - **Ilustración de Resultados**:
+<img width="976" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/9564b746-fe91-4528-a0e2-3eed423b2140">
+
 - **Tiempo de Respuesta**:
-- **Ilustración de Resultados**:
+<img width="1186" alt="image" src="https://github.com/lesmesl/MISW-4203-Backend-Cloud/assets/142738381/76bcf596-bad2-4330-9bd2-48138b427b07">
+
+
 - **Conclusiones**:
+En los registros de cloud run asociados con el API no se encuentran errores asociados con este experimento. Los errores encontrados se tratan de errores de máximo número de peticiones
+
+HTTP/1.1 429 Too Many Requests
+X-Cloud-Trace-Context: 3edf29934cd5832827891bbcf32adfac
+Date: Sun, 26 May 2024 05:14:21 GMT
+Content-Type: text/html
+Server: Google Frontend
+Content-Length: 14
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+
+
+
 
 ## Ratificación de Resultados
 Los resultados de cada escenario se validaron tres veces para asegurar consistencia y evitar sesgos estacionales.
