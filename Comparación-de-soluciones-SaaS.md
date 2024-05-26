@@ -25,6 +25,11 @@
   - [Proveedor 3: Zoom](#proveedor-3-zoom)
   - [Proveedor 4: Microsoft Teams](#proveedor-4-microsoft-teams)
 
+
+## Soportes 
+* [**Documento Comparación de soluciones SaaS _Comunicaciones Empresariales_Grupo 16.pdf**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15447522/Comparacion.de.soluciones.SaaS._Comunicaciones.Empresariales_Grupo.16.pdf)
+* [**Sustentación Comparación de soluciones SaaS _Comunicaciones Empresariales_Grupo 16**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EY-fHTEo-plAh58QHuo_B5UBxnu5Ag9dskMoQRnOiDEy0w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4R9BQv )
+
 ## Objetivos
 - Identificar los aspectos que se deben evaluar al momento de implementar y adoptar soluciones de Software como Servicio.
 - Comparar la oferta de diferentes proveedores de Software como Servicio (SaaS) en una categoría específica.
@@ -242,5 +247,4 @@ El análisis comparativo de las soluciones SaaS en la categoría de Comunicacion
 El análisis evidencia que cada proveedor tiene sus fortalezas particulares: Slack destaca en la integración de herramientas y comunicación en equipos pequeños y ágiles; Google Workspace es ideal para instituciones educativas y grandes corporaciones gracias a su suite integrada; Zoom sobresale en videoconferencias de alta calidad, ideal para diversos sectores incluyendo salud y educación; y Microsoft Teams ofrece una experiencia cohesiva para usuarios de Microsoft 365, beneficiando a grandes empresas y sectores gubernamentales. Estas características aseguran que cualquier elección entre estas soluciones será beneficiosa para mejorar la colaboración y eficiencia en las comunicaciones empresariales.
 
 
-## Soportes 
-* [**Documento Comparación de soluciones SaaS _Comunicaciones Empresariales_Grupo 16.pdf**](https://github.com/lesmesl/MISW-4203-Backend-Cloud/files/15447522/Comparacion.de.soluciones.SaaS._Comunicaciones.Empresariales_Grupo.16.pdf)
+
